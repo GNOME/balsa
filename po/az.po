@@ -162,7 +162,7 @@ msgstr "“%s” ünvan kitabçasının kimlik məlumatlarını Secret Service-d
 
 #: libbalsa/address-book-carddav.c:527 libbalsa/gmime-gpgme-signature.c:239 libbalsa/imap/imap-handle.c:46 libbalsa/libbalsa-carddav.c:543 libbalsa/libbalsa-gpgme.c:173 libbalsa/rfc3156.c:568 libbalsa/rfc6350.c:169 libbalsa/server-config.c:566 src/folder-conf.c:443 src/sendmsg-window.c:5387
 msgid "unknown"
-msgstr "namə'lum"
+msgstr "naməlum"
 
 #. The extern database doesn't support Id's, sorry!
 #: libbalsa/address-book-extern.c:189 libbalsa/address-book-ldif.c:243
@@ -6446,7 +6446,7 @@ msgstr "Sıralama və mövzular"
 
 #: src/pref-manager.c:3226 src/print-gtk.c:610
 msgid "Message"
-msgstr "İsmarış"
+msgstr "Mesaj"
 
 #: src/pref-manager.c:3230
 msgid "Colors"

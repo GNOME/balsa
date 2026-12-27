@@ -134,6 +134,8 @@ imap_auth_gssapi(ImapMboxHandle* handle)
     	return IMAP_AUTH_CANCELLED;
     }
 
+    handle->has_capabilities = FALSE;		/* the server may offer more capabilities iff the connection is authenticated */
+
     /* try to create the context */
     gss_ctx = net_client_gss_ctx_new("imap", handle->host, auth_data[0], &error);
     if (gss_ctx == NULL) {

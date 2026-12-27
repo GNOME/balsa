@@ -69,6 +69,10 @@ imap_authenticate(ImapMboxHandle* handle)
 
   if (r == IMAP_SUCCESS) {
 	  imap_mbox_handle_set_state(handle, IMHS_AUTHENTICATED);
+	  if (!handle->has_capabilities) {
+		  /* the authentication response did not include the (possibly updated) capabilities, so explicitly request them */
+		  imap_cmd_exec(handle, "CAPABILITY");
+	  }
   } else if (r == IMAP_AUTH_UNAVAIL) {
 	  imap_mbox_handle_set_msg(handle, _("No way to authenticate is known"));
   }
@@ -94,6 +98,8 @@ imap_auth_login(ImapMboxHandle* handle)
 	g_strfreev(auth_data);
     return IMAP_AUTH_CANCELLED;
   }
+
+  handle->has_capabilities = FALSE;		/* the server may offer more capabilities iff the connection is authenticated */
 
   /* RFC 6855, Sect. 5, explicitly forbids UTF-8 usernames or passwords */
   if (!g_str_is_ascii(auth_data[0]) || !g_str_is_ascii(auth_data[1])) {
@@ -139,12 +145,14 @@ imap_auth_sasl(ImapMboxHandle* handle, ImapCapability cap,
   if (!imap_mbox_handle_can_do(handle, cap))
     return IMAP_AUTH_UNAVAIL;
   sasl_ir = imap_mbox_handle_can_do(handle, IMCAP_SASLIR);
-  
+
   if(!getmsg(handle, &msg64, &msglen)) {
     imap_mbox_handle_set_msg(handle, _("Authentication cancelled"));
     return IMAP_AUTH_CANCELLED;
   }
-  
+
+  handle->has_capabilities = FALSE;		/* the server may offer more capabilities iff the connection is authenticated */
+
   if(sasl_ir) { /* save one RTT */
     ImapCmdTag tag;
     if(IMAP_MBOX_IS_DISCONNECTED(handle))

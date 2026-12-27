@@ -49,6 +49,8 @@ imap_auth_cram(ImapMboxHandle* handle)
     return IMAP_AUTH_CANCELLED;
   }
 
+  handle->has_capabilities = FALSE;		/* the server may offer more capabilities iff the connection is authenticated */
+
   /* start the interaction */
   if(imap_cmd_start(handle, "AUTHENTICATE CRAM-MD5", &cmdno) <0)
     return IMAP_AUTH_FAILURE;

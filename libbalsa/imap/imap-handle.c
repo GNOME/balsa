@@ -4520,7 +4520,7 @@ imap_server_probe(const gchar *host, guint timeout_secs, NetClientProbeResult *r
 				resp = imap_cmd_exec(handle, "StartTLS");
 				if (resp == IMR_OK) {
 					if (net_client_start_tls(NET_CLIENT(handle->sio), NULL)) {
-						handle->has_capabilities = 0;
+						handle->has_capabilities = FALSE;
 						can_starttls = TRUE;
 					}
 				}

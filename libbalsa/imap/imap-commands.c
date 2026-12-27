@@ -123,7 +123,6 @@ imap_mbox_handle_can_do(ImapMboxHandle* handle, ImapCapability cap)
     /* If we request CAPABILITY, we have the definitive answer
      * regardless of the response.
      */
-    handle->has_capabilities = TRUE;
     imap_cmd_exec(handle, "CAPABILITY");
     if (!(handle->capabilities[IMCAP_IMAP4] ||
           handle->capabilities[IMCAP_IMAP4REV1])) {

@@ -58,7 +58,7 @@ imap_handle_starttls(ImapMboxHandle *handle, GError **error)
 		return rc;
 	}
 	if (net_client_start_tls(NET_CLIENT(handle->sio), error)) {
-		handle->has_capabilities = 0;
+		handle->has_capabilities = FALSE;		/* the server may offer more capabilities iff the connection is encrypted */
 		return IMR_OK;
 	} else {
 		/* ssl is owned now by sio, no need to free it SSL_free(ssl); */

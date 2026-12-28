@@ -86,7 +86,6 @@ libbalsa_a_sources = [
   'libbalsa_private.h',
   'libbalsa-vfs.c',
   'libbalsa-vfs.h',
-  'mailbackend.h',
   'mailbox-filter.c',
   'mailbox-filter.h',
   'mailbox.c',

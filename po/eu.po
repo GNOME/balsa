@@ -4,14 +4,14 @@
 #
 # Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2008, 2009, 2010.
 # Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.com>, 2008.
-# Asier Sarasua Garmendia <asiersarasua@ni.eus>, 2020, 2021, 2022, 2023.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2020, 2021, 2022, 2023, 2027.
 #
 msgid ""
 msgstr "Project-Id-Version: eu_to_be_translate\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/balsa/issues\n"
-"POT-Creation-Date: 2023-10-15 11:57+0000\n"
-"PO-Revision-Date: 2023-10-21 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/balsa/-/issues\n"
+"POT-Creation-Date: 2026-10-24 17:19+0000\n"
+"PO-Revision-Date: 2027-01-01 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -19,65 +19,102 @@ msgstr "Project-Id-Version: eu_to_be_translate\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: balsa.appdata.xml.in:6 org.desktop.Balsa.desktop.in.in:3
-#: balsa-mailto-handler.desktop.in.in:3 libbalsa/system-tray.c:102
+#: org.desktop.Balsa.desktop.in.in:2 org.desktop.Balsa.metainfo.xml.in:6
+#: balsa-mailto-handler.desktop.in.in:2 libbalsa/system-tray.c:102
 msgid "Balsa"
 msgstr "Balsa"
 
-#: balsa.appdata.xml.in:7 org.desktop.Balsa.desktop.in.in:4
-#: balsa-mailto-handler.desktop.in.in:4
+#: org.desktop.Balsa.desktop.in.in:3 org.desktop.Balsa.metainfo.xml.in:7
+#: balsa-mailto-handler.desktop.in.in:3
 msgid "Email utility"
 msgstr "Posta elektronikoen utilitatea"
 
-#: balsa.appdata.xml.in:10
-msgid ""
-"Balsa is a graphical mail client. While it is in active development, Balsa "
-"has many features such as:"
-msgstr "Balsa posta-bezero grafikoa da. Oraindik garapen-bidean badago ere, Balsak dagoeneko eginbide asko ditu, adibidez:"
-
-#: balsa.appdata.xml.in:13
-msgid "IMAP and POP3 support;"
-msgstr "IMAP eta POP3 euskarria;"
-
-#: balsa.appdata.xml.in:14
-msgid "sendmail or direct SMTP support;"
-msgstr "sendmail edo SMTP euskarri zuzena;"
-
-#: balsa.appdata.xml.in:15
-msgid "end-to-end encryption using GnuPG or S/MIME;"
-msgstr "muturretik muturrerako zifratzea GnuPG edo S/MIME erabiliz;"
-
-#: balsa.appdata.xml.in:16
-msgid "multi-threaded retrieval and sending of messages;"
-msgstr "mezuak hari anitzetan atzitu eta bidaltzea;"
-
-#: balsa.appdata.xml.in:17
-msgid "support for all configurations of local mail folders;"
-msgstr "posta-karpeta lokalen konfigurazio guztien euskarria;"
-
-#: balsa.appdata.xml.in:18
-msgid "automatic mail checking;"
-msgstr "posta-egiaztatze automatikoa;"
-
-#: balsa.appdata.xml.in:19
-msgid "mail printing;"
-msgstr "mezuen inprimatzea;"
-
-#: balsa.appdata.xml.in:20
-msgid "inline attachment viewing;"
-msgstr "eranskinak mezuen barnean bistaratzea;"
-
-#: balsa.appdata.xml.in:22
-msgid "and the proverbial much, much more."
-msgstr "eta askoz gehiago."
-
-#: org.desktop.Balsa.desktop.in.in:5 balsa-mailto-handler.desktop.in.in:5
+#: org.desktop.Balsa.desktop.in.in:4 balsa-mailto-handler.desktop.in.in:4
 msgid "Mail Client"
 msgstr "Posta-bezeroa"
 
 #: org.desktop.Balsa.desktop.in.in:15
 msgid "Mail;E-mail;Email;IMAP"
 msgstr "posta;posta elektronikoa;emaila;IMAP"
+
+#: org.desktop.Balsa.metainfo.xml.in:11
+msgid ""
+"Balsa is a graphical mail client. While it is in active development, Balsa "
+"has many features such as:"
+msgstr "Balsa posta-bezero grafiko bat da. Oraindik garapen-bidean badago ere, Balsak dagoeneko eginbide asko ditu, adibidez:"
+
+#: org.desktop.Balsa.metainfo.xml.in:14
+msgid "IMAP and POP3 support;"
+msgstr "IMAP eta POP3 euskarria;"
+
+#: org.desktop.Balsa.metainfo.xml.in:15
+msgid "sendmail or direct SMTP support;"
+msgstr "sendmail edo SMTP euskarri zuzena;"
+
+#: org.desktop.Balsa.metainfo.xml.in:16
+msgid "end-to-end encryption using GnuPG or S/MIME;"
+msgstr "muturretik muturrerako zifratzea GnuPG edo S/MIME erabiliz;"
+
+#: org.desktop.Balsa.metainfo.xml.in:17
+msgid "multi-threaded retrieval and sending of messages;"
+msgstr "mezuak hari anitzetan atzitu eta bidaltzea;"
+
+#: org.desktop.Balsa.metainfo.xml.in:18
+msgid "support for all configurations of local mail folders;"
+msgstr "posta-karpeta lokalen konfigurazio guztien euskarria;"
+
+#: org.desktop.Balsa.metainfo.xml.in:19
+msgid "automatic mail checking;"
+msgstr "posta-egiaztatze automatikoa;"
+
+#: org.desktop.Balsa.metainfo.xml.in:20
+msgid "mail printing;"
+msgstr "mezuen inprimatzea;"
+
+#: org.desktop.Balsa.metainfo.xml.in:21
+msgid "inline attachment viewing;"
+msgstr "eranskinak mezuen barnean bistaratzea;"
+
+#: org.desktop.Balsa.metainfo.xml.in:23
+msgid "and the proverbial much, much more."
+msgstr "eta askoz gehiago."
+
+#: org.desktop.Balsa.metainfo.xml.in:27
+msgid "Main Window"
+msgstr "Leiho nagusia"
+
+#: org.desktop.Balsa.metainfo.xml.in:31
+msgid "Filter Edition"
+msgstr "Iragazi edizioa"
+
+#: org.desktop.Balsa.metainfo.xml.in:35 libinit_balsa/assistant_init.c:93
+#: libinit_balsa/assistant_init.c:101 src/ab-window.c:243
+msgid "Address Book"
+msgstr "Helbide-liburua"
+
+#: org.desktop.Balsa.metainfo.xml.in:39
+msgid "GPG capabilities"
+msgstr "GPG gaitasunak"
+
+#: org.desktop.Balsa.metainfo.xml.in:43
+msgid "Multithread capabilities"
+msgstr "Hari anitz erabiltzeko gaitasuna"
+
+#: org.desktop.Balsa.metainfo.xml.in:47
+msgid "Preferences"
+msgstr "Hobespenak"
+
+#: org.desktop.Balsa.metainfo.xml.in:51
+msgid "Tabbed View"
+msgstr "Fitxen ikuspegia"
+
+#: org.desktop.Balsa.metainfo.xml.in:55
+msgid "Automatic GPG key import"
+msgstr "GPG gakoen inportazio automatikoa"
+
+#: org.desktop.Balsa.metainfo.xml.in:59
+msgid "Spell Checker"
+msgstr "Ortografia-egiaztatzailea"
 
 #: libbalsa/address-book.c:308 libbalsa/filter-error.c:45
 msgid "No error"
@@ -108,37 +145,37 @@ msgid "Cannot find address in address book"
 msgstr "Ezin izan da helbidea aurkitu helbide-liburuan"
 
 #: libbalsa/address-book.c:317 libbalsa/html.c:95 src/ab-window.c:438
-#: src/balsa-message.c:1910 src/balsa-mime-widget.c:222
+#: src/balsa-message.c:1916 src/balsa-mime-widget.c:222
 #: src/balsa-mime-widget-callbacks.c:50 src/balsa-mime-widget-callbacks.c:176
 #: src/balsa-mime-widget-callbacks.c:208 src/balsa-mime-widget-crypto.c:78
-#: src/balsa-mime-widget-crypto.c:84 src/balsa-mime-widget-message.c:362
-#: src/balsa-mime-widget-text.c:255 src/main-window.c:3059
-#: src/main-window.c:4265 src/sendmsg-window.c:1446 src/sendmsg-window.c:2992
-#: src/sendmsg-window.c:3952
+#: src/balsa-mime-widget-crypto.c:84 src/balsa-mime-widget-message.c:365
+#: src/balsa-mime-widget-text.c:251 src/main-window.c:3071
+#: src/main-window.c:4277 src/sendmsg-window.c:1443 src/sendmsg-window.c:2989
+#: src/sendmsg-window.c:3949
 msgid "Unknown error"
 msgstr "Errore ezezaguna"
 
-#: libbalsa/address-book-carddav.c:405 libbalsa/address-book-ldap.c:950
-#: libbalsa/server.c:340
+#: libbalsa/address-book-carddav.c:455 libbalsa/address-book-ldap.c:1012
+#: libbalsa/server.c:342
 msgid "Balsa passwords"
 msgstr "Balsaren pasahitzak"
 
 #. Translators: #1 address book name; #2 error message
-#: libbalsa/address-book-carddav.c:411
+#: libbalsa/address-book-carddav.c:462 libbalsa/address-book-ldap.c:1019
 #, c-format
-msgid "Error saving CardDAV credentials for address book “%s”: %s"
-msgstr "Errorea CardDAV kredentzialak gordetzen “%s” helbide-libururako: %s"
+msgid "Error saving credentials for address book “%s” in Secret Service: %s"
+msgstr "Errorea kredentzialak gordetzean “%s” helbide-libururako zerbitzu sekretuan: %s"
 
 #. Translators: #1 address book name; #2 error message
-#: libbalsa/address-book-carddav.c:452
+#: libbalsa/address-book-carddav.c:491 libbalsa/address-book-ldap.c:1048
 #, c-format
-msgid "Error loading CardDAV credentials for address book “%s”: %s"
-msgstr "Errorea CardDAV kredentzialak kargatzen “%s” helbide-libururako: %s"
+msgid "Error loading credentials for address book “%s” from Secret Service: %s"
+msgstr "Errorea kredentzialak kargatzean “%s” helbide-libururako zerbitzu sekretutik: %s"
 
-#: libbalsa/address-book-carddav.c:490 libbalsa/gmime-gpgme-signature.c:239
+#: libbalsa/address-book-carddav.c:527 libbalsa/gmime-gpgme-signature.c:239
 #: libbalsa/imap/imap-handle.c:46 libbalsa/libbalsa-carddav.c:543
-#: libbalsa/libbalsa-gpgme.c:186 libbalsa/rfc3156.c:546 libbalsa/rfc6350.c:169
-#: libbalsa/server-config.c:561 src/folder-conf.c:412 src/sendmsg-window.c:5382
+#: libbalsa/libbalsa-gpgme.c:173 libbalsa/rfc3156.c:568 libbalsa/rfc6350.c:169
+#: libbalsa/server-config.c:566 src/folder-conf.c:443 src/sendmsg-window.c:5387
 msgid "unknown"
 msgstr "ezezaguna"
 
@@ -148,7 +185,7 @@ msgid "No-Id"
 msgstr "Identifikaziorik ez"
 
 #: libbalsa/address-book-extern.c:191 libbalsa/address-book-extern.c:349
-#: libbalsa/address-book-ldap.c:577 libbalsa/address-book-ldif.c:189
+#: libbalsa/address-book-ldap.c:579 libbalsa/address-book-ldif.c:189
 #: libbalsa/address-book-ldif.c:227 libbalsa/address-book-ldif.c:270
 #: libbalsa/address-book-ldif.c:274 libbalsa/address-book-vcard.c:142
 #: libbalsa/address-book-vcard.c:249 libbalsa/address.c:393
@@ -157,39 +194,29 @@ msgid "No-Name"
 msgstr "Izenik ez"
 
 #. very unlikely...
-#: libbalsa/address-book-ldap.c:356
+#: libbalsa/address-book-ldap.c:358
 msgid "Host not found"
 msgstr "Ostalaria ez da aurkitu"
 
-#: libbalsa/address-book-ldap.c:368
+#: libbalsa/address-book-ldap.c:370
 #, c-format
 msgid "The LDAP server “%s” does not support LDAPv3, interaction may fail."
 msgstr "“%s” LDAP zerbitzariak ez du onartzen LDAPv3 bertsioa, elkarrekintzak huts egin dezake."
 
-#: libbalsa/address-book-ldap.c:393
+#: libbalsa/address-book-ldap.c:395
 msgid "TLS requested but not compiled in"
 msgstr "TLS behar da, baina balsa ez da aukera horrekin konpilatu"
 
-#: libbalsa/address-book-ldap.c:418
+#: libbalsa/address-book-ldap.c:420
 #, c-format
 msgid "Cannot open LDAP address book %s: %s"
 msgstr "Ezin da %s LDAP helbide-liburua ireki: %s"
 
-#: libbalsa/address-book-ldap.c:694
+#: libbalsa/address-book-ldap.c:696
 msgid "Undefined location of user address book"
 msgstr "Erabiltzailearen helbide-liburuaren kokalekua definitu gabe"
 
-#: libbalsa/address-book-ldap.c:955
-#, c-format
-msgid "Error saving LDAP credentials for address book %s: %s"
-msgstr "Errorea LDAP kredentzialak gordetzen %s helbide-libururako: %s"
-
-#: libbalsa/address-book-ldap.c:1006
-#, c-format
-msgid "Error loading LDAP credentials for address book %s: %s"
-msgstr "Errorea LDAP kredentzialak kargatzen %s helbide-libururako: %s"
-
-#: libbalsa/address-book-ldap.c:1168
+#: libbalsa/address-book-ldap.c:1207
 #, c-format
 msgid "LDAP server %s down, next attempt will try to reconnect."
 msgstr "%s LDAP zerbitzaria erorita dago, hurrengo saialdian berriro konektatzeko saioa egingo da."
@@ -227,20 +254,20 @@ msgstr "_Helbide elektronikoa:"
 msgid "A_dd"
 msgstr "G_ehitu"
 
-#: libbalsa/address-view.c:193 src/balsa-mime-widget-message.c:738
-#: src/balsa-print-object-header.c:146 src/sendmsg-window.c:670
-#: src/sendmsg-window.c:3647
+#: libbalsa/address-view.c:193 src/balsa-mime-widget-message.c:742
+#: src/balsa-print-object-header.c:147 src/sendmsg-window.c:670
+#: src/sendmsg-window.c:3644
 msgid "To:"
 msgstr "Nori:"
 
-#: libbalsa/address-view.c:194 src/balsa-mime-widget-message.c:740
-#: src/balsa-print-object-header.c:148 src/sendmsg-window.c:670
-#: src/sendmsg-window.c:3655
+#: libbalsa/address-view.c:194 src/balsa-mime-widget-message.c:744
+#: src/balsa-print-object-header.c:149 src/sendmsg-window.c:670
+#: src/sendmsg-window.c:3652
 msgid "CC:"
 msgstr "CC:"
 
-#: libbalsa/address-view.c:195 src/balsa-mime-widget-message.c:742
-#: src/balsa-print-object-header.c:150 src/sendmsg-window.c:670
+#: libbalsa/address-view.c:195 src/balsa-mime-widget-message.c:746
+#: src/balsa-print-object-header.c:151 src/sendmsg-window.c:670
 msgid "BCC:"
 msgstr "BCC:"
 
@@ -315,13 +342,13 @@ msgid "public key available, click to show it"
 msgstr "Gako publikoa erabilgarrri, egin klik erakusteko"
 
 #. Translators: #1 database file; #2 error message
-#: libbalsa/autocrypt.c:199
+#: libbalsa/autocrypt.c:197
 #, c-format
 msgid "cannot initialise Autocrypt database “%s”: %s"
 msgstr "Ezin da hasieratu “%s” Autocrypt datu-basea: %s"
 
 #. Translators: #1 sender's email address
-#: libbalsa/autocrypt.c:326
+#: libbalsa/autocrypt.c:324
 #, c-format
 msgid ""
 "No usable private key for “%s” found! Please create a key or disable "
@@ -331,92 +358,341 @@ msgstr "Ez da aurkitu gako pribatu erabilgarririk honentzako: “%s”. Sortu ga
 #. Translators: #1 GPG key fingerprint; #2 error message
 #. Translators: #1 mailbox; #2 error message
 #. Translators: #1 email address (mailbox); #2 error message
-#: libbalsa/autocrypt.c:395 libbalsa/autocrypt.c:404 libbalsa/autocrypt.c:728
-#: libbalsa/autocrypt.c:735 libbalsa/autocrypt.c:1133 libbalsa/autocrypt.c:1155
+#: libbalsa/autocrypt.c:393 libbalsa/autocrypt.c:402 libbalsa/autocrypt.c:726
+#: libbalsa/autocrypt.c:733 libbalsa/autocrypt.c:1131 libbalsa/autocrypt.c:1153
 #, c-format
 msgid "error reading Autocrypt data for “%s”: %s"
 msgstr "Errorea Autocrypt datuak irakurtzen honentzako: “%s”: %s"
 
-#: libbalsa/autocrypt.c:489
+#: libbalsa/autocrypt.c:487
 msgid "Autocrypt database"
 msgstr "Autocrypt datu-basea"
 
-#: libbalsa/autocrypt.c:491 libbalsa/html.c:459 libbalsa/html-pref-db.c:141
+#: libbalsa/autocrypt.c:489 libbalsa/html.c:460 libbalsa/html-pref-db.c:141
 #: libbalsa/identity.c:1650 libbalsa/libbalsa-gpgme-widgets.c:840
-#: libbalsa/server-config.c:554 src/ab-window.c:148 src/folder-conf.c:334
-#: src/mailbox-node.c:1048 src/main-window.c:3938 src/toolbar-prefs.c:125
+#: libbalsa/server-config.c:559 src/ab-window.c:148 src/folder-conf.c:334
+#: src/mailbox-node.c:1042 src/main-window.c:3950 src/toolbar-prefs.c:125
 #: ui/main-window.ui:374 ui/message-window.ui:21 ui/sendmsg-window.ui:67
 #: ui/source-viewer.ui:8
 msgid "_Close"
 msgstr "_Itxi"
 
-#: libbalsa/autocrypt.c:564 src/balsa-mblist.c:322
+#: libbalsa/autocrypt.c:562 src/balsa-mblist.c:322
 msgid "Mailbox"
 msgstr "Postontzia"
 
-#: libbalsa/autocrypt.c:570
+#: libbalsa/autocrypt.c:568
 msgid "Last seen"
 msgstr "Ikusitako azkena"
 
-#: libbalsa/autocrypt.c:576
+#: libbalsa/autocrypt.c:574
 msgid "Last Autocrypt message"
 msgstr "Azken Autocrypt mezua"
 
-#: libbalsa/autocrypt.c:582
+#: libbalsa/autocrypt.c:580
 msgid "Prefer encryption"
 msgstr "Hobetsi zifratzea"
 
 #. Translators: #1 email address; #2 error message
-#: libbalsa/autocrypt.c:832 libbalsa/autocrypt.c:854
+#: libbalsa/autocrypt.c:830 libbalsa/autocrypt.c:852
 #, c-format
 msgid "update user “%s” failed: %s"
 msgstr "“%s” erabiltzailea eguneratzeak huts egin du: %s"
 
-#: libbalsa/autocrypt.c:832
+#: libbalsa/autocrypt.c:830
 #, c-format
 msgid "insert user “%s” failed: %s"
 msgstr "“%s” erabiltzailea txertatzeak huts egin du: %s"
 
-#: libbalsa/autocrypt.c:930
+#: libbalsa/autocrypt.c:928
 msgid "_Show details…"
 msgstr "Erakutsi xehetasunak…"
 
-#: libbalsa/autocrypt.c:933 libbalsa/html-pref-db.c:457 src/balsa-index.c:2005
-#: src/mailbox-node.c:1040 src/mailbox-node.c:1056 src/pref-manager.c:2018
-#: src/pref-manager.c:2103 src/pref-manager.c:2826 ui/ab-main.ui:44
+#: libbalsa/autocrypt.c:931 libbalsa/html-pref-db.c:455 src/balsa-index.c:2008
+#: src/mailbox-node.c:1034 src/mailbox-node.c:1050 src/pref-manager.c:2000
+#: src/pref-manager.c:2085 src/pref-manager.c:2808 ui/ab-main.ui:44
 #: ui/main-window.ui:348
 msgid "_Delete"
 msgstr "_Ezabatu"
 
 #. Translators: #1 email address
-#: libbalsa/autocrypt.c:1009
+#: libbalsa/autocrypt.c:1007
 #, c-format
 msgid "The database entry for “%s” does not contain a key."
 msgstr "“%s” elementurako datu-baseko sarrerak ez du gakorik."
 
-#: libbalsa/autocrypt.c:1031
+#: libbalsa/autocrypt.c:1029
 #, c-format
 msgid "cannot show key details: %s"
 msgstr "Ezin dira gakoaren xehetasunak erakutsi: %s"
 
 #. Translators: #1 email address
-#: libbalsa/autocrypt.c:1093
+#: libbalsa/autocrypt.c:1091
 #, c-format
 msgid "Delete the Autocrypt key for “%s” from the database?"
 msgstr "Ezabatu Autocrypt gakoa “%s” elementurako datu-basetik?"
 
-#: libbalsa/body.c:145 libbalsa/mailbox_local.c:1884 libbalsa/message.c:949
+#: libbalsa/body.c:147 libbalsa/mailbox_local.c:1884 libbalsa/message.c:950
 msgid "(No subject)"
 msgstr "(Gairik ez)"
 
-#: libbalsa/body.c:473
+#: libbalsa/body.c:475
 #, c-format
 msgid "Cannot open %s: %s"
 msgstr "Ezin izan da %s ireki: %s"
 
-#: libbalsa/body.c:601
+#: libbalsa/body.c:603
+#, c-format
 msgid "Could not read embedded message"
 msgstr "Ezin izan da kapsulatutako mezua irakurri"
+
+#. Translators: #1 DMARC domain; please do not translate DKIM
+#: libbalsa/dkim.c:371
+#, c-format
+msgid "DKIM signature for sender domain “%s”: missing"
+msgstr "DKIM sinadura bidaltzailearen “%s” domeinurako: falta da"
+
+#. Translators: #1 DMARC domain; please do not translate DKIM
+#: libbalsa/dkim.c:375
+#, c-format
+msgid "DKIM signature for sender domain “%s”: %s"
+msgstr "DKIM sinadura bidaltzailearen “%s” domeinurako: %s"
+
+#. Translators: please do not translate DKIM
+#: libbalsa/dkim.c:405
+msgid "no DKIM signature"
+msgstr "ez dago DKIM sinadurarik"
+
+#. Translators: please do not translate DKIM
+#: libbalsa/dkim.c:409
+msgid "DKIM signature"
+msgstr "DKIM sinadura"
+
+#: libbalsa/dkim.c:409
+msgid "DKIM signatures"
+msgstr "DKIM sinadurak"
+
+#. Translators: #1 reason for signature verification failure
+#: libbalsa/dkim.c:548
+#, c-format
+msgid "signature verification failed: %s"
+msgstr "sinadura egiaztatzeak huts egin du: %s"
+
+#. Translators: #1 date end time of signature expiry
+#: libbalsa/dkim.c:558
+#, c-format
+msgid "the signature is valid, but has expired on %s"
+msgstr "sinadura baliozkoa da, baina honako datan iraungi da: %s"
+
+#: libbalsa/dkim.c:860
+msgid "body hash mismatch"
+msgstr "gorputz-hasha ez dator bat"
+
+#: libbalsa/dkim.c:862
+msgid "the body hash does not cover the complete body"
+msgstr "gorputz-hashak ez du gorputz osoa estaltzen"
+
+#: libbalsa/dkim.c:900
+#, c-format
+msgid "malformed header element “%s”"
+msgstr "gaizki osatutako goiburu-elementua: “%s”"
+
+#: libbalsa/dkim.c:912 libbalsa/dkim.c:1623
+#, c-format
+msgid "duplicated tag “%s”"
+msgstr "etiketa bikoiztua: “%s”"
+
+#: libbalsa/dkim.c:953
+#, c-format
+msgid "wrong version “%s”, expect 1"
+msgstr "“%s” bertsio okerra, 1 espero zen"
+
+#: libbalsa/dkim.c:978
+msgid "malformed header: required tag missing"
+msgstr "gaizki osatutako goiburua: beharrezkoa den etiketa bat falta da"
+
+#: libbalsa/dkim.c:987
+msgid "malformed header: From field not signed"
+msgstr "gaizki osatutako goiburua: 'Nork' eremua ez dago sinatuta"
+
+#: libbalsa/dkim.c:997
+msgid "malformed “i” header tag"
+msgstr "gaizki osatutako \"i\" goiburu-etiketa"
+
+#: libbalsa/dkim.c:1003
+msgid "malformed header: domain mismatch"
+msgstr "gaizki osatutako goiburua: domeinua ez dator bat"
+
+#: libbalsa/dkim.c:1032
+#, c-format
+msgid "empty Base64 encoded element"
+msgstr "Base64 kodetuta elementua hutsik"
+
+#: libbalsa/dkim.c:1063
+#, c-format
+msgid "unsupported algorithm “%s”"
+msgstr "onartzen ez den algoritmoa: “%s”"
+
+#: libbalsa/dkim.c:1090 libbalsa/dkim.c:1100
+#, c-format
+msgid "unsupported  canonicalization mode “%s”"
+msgstr "onartzen ez den kanonikalizazio-modua: “%s”"
+
+#: libbalsa/dkim.c:1124
+#, c-format
+msgid "bad numerical value “%s”"
+msgstr "zenbakizko balio okerra:  “%s”"
+
+#. Translators: please do not translate DMARC
+#: libbalsa/dkim.c:1218
+msgid "DMARC signature:"
+msgstr "DMARC sinadura:"
+
+#. Translators: please do not translate DKIM
+#: libbalsa/dkim.c:1224
+#, c-format
+msgid ""
+"\n"
+"%u additional DKIM signature:"
+msgid_plural ""
+"\n"
+"%u additional DKIM signatures:"
+msgstr[0] "\n"
+"DKIM sinadura %u gehiago:"
+msgstr[1] "\n"
+"%u DKIM sinadura gehiago:"
+
+#. Translators: please do not translate DKIM
+#: libbalsa/dkim.c:1236
+msgid "No DKIM signatures"
+msgstr "Ez dago DKIM sinadurarik"
+
+#. Translators: #1 DKIM Signing Domain Identifier (SDID), #2 signature status
+#: libbalsa/dkim.c:1254
+#, c-format
+msgid "• Signing domain “%s”: %s"
+msgstr "• Sinatzeko “%s” domeinua: %s"
+
+#: libbalsa/dkim.c:1259
+#, c-format
+msgid ", created on %s"
+msgstr ", %s egunean sortua"
+
+#: libbalsa/dkim.c:1269
+#, c-format
+msgid ", expired on %s"
+msgstr ", %s egunean iraungia"
+
+#: libbalsa/dkim.c:1271
+#, c-format
+msgid ", expires on %s"
+msgstr ", %s egunean iraungitzen da"
+
+#: libbalsa/dkim.c:1291
+msgid "valid"
+msgstr "baliozkoa"
+
+#: libbalsa/dkim.c:1292
+msgid "warning"
+msgstr "abisua"
+
+#: libbalsa/dkim.c:1293 libbalsa/libbalsa-gpgme-widgets.c:461
+msgid "invalid"
+msgstr "baliogabea"
+
+#. Translators: please do not translate "DMARC DNS TXT"
+#: libbalsa/dkim.c:1433
+#, c-format
+msgid "malformed DMARC DNS TXT record"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa"
+
+#. Translators: please do not translate "DMARC DNS TXT"
+#: libbalsa/dkim.c:1442
+#, c-format
+msgid "malformed DMARC DNS TXT record: bad version"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa: bertsio okerra"
+
+#. Translators: please do not translate "DMARC DNS TXT"
+#: libbalsa/dkim.c:1453 libbalsa/dkim.c:1506
+#, c-format
+msgid "malformed DMARC DNS TXT record: duplicated “%s” tag"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa: “%s” etiketa bikoiztuta dago"
+
+#. Translators: please do not translate "DMARC DNS TXT"
+#: libbalsa/dkim.c:1458
+#, c-format
+msgid "malformed DMARC DNS TXT record: duplicated “x” tag value “%s”"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa: “%s” balioa duen \"x\" etiketa bikoiztuta dago"
+
+#. Translators: please do not translate "DMARC DNS TXT"
+#: libbalsa/dkim.c:1474
+#, c-format
+msgid "malformed DMARC DNS TXT record: mandatory tag “p” missing"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa: derrigorrezko \"p\" etiketa falta da"
+
+#: libbalsa/dkim.c:1517
+#, c-format
+msgid "malformed DMARC DNS TXT record: bad policy “%s”"
+msgstr "gaizki osatutako DMARC DNS TXT erregistroa: “%s” politika okerra"
+
+#. Translators: please do not translate "DKIM"
+#: libbalsa/dkim.c:1567
+#, c-format
+msgid "DKIM public key lookup failed: %s"
+msgstr "DKIM gako publikoaren kontsultak huts egin du: %s"
+
+#. Translators: please do not translate "DKIM DNS TXT"
+#: libbalsa/dkim.c:1610
+#, c-format
+msgid "malformed DKIM DNS TXT record"
+msgstr "gaizki osatutako DKIM DNS TXT erregistroa"
+
+#. Translators: please do not translate "DKIM DNS TXT"
+#: libbalsa/dkim.c:1634
+#, c-format
+msgid "malformed DKIM DNS TXT record: bad version"
+msgstr "gaizki osatutako DKIM DNS TXT erregistroa: bertsio okerra"
+
+#: libbalsa/dkim.c:1645
+#, c-format
+msgid "bad key hash algorithm"
+msgstr "gakoaren hash algoritmo okerra"
+
+#: libbalsa/dkim.c:1654
+#, c-format
+msgid "bad key crypto algorithm “%s”"
+msgstr "gakoaren zifratze-algoritmo okerra: “%s”"
+
+#: libbalsa/dkim.c:1662
+#, c-format
+msgid "public key has been revoked"
+msgstr "gako publikoa errebokatu egin da"
+
+#: libbalsa/dkim.c:1676
+#, c-format
+msgid "unsupported service type “%s”"
+msgstr "onartzen ez den zerbitzu mota: “%s”"
+
+#. Translators: please do not translate "DKIM DNS TXT"
+#: libbalsa/dkim.c:1698
+#, c-format
+msgid "malformed DKIM DNS TXT record: pubkey missing"
+msgstr "gaizki osatutako DKIM DNS TXT erregistroa: gako publikoa falta da"
+
+#: libbalsa/dkim.c:1702
+#, c-format
+msgid "bad key crypto algorithm"
+msgstr "gakoaren zifratze-algoritmo okerra"
+
+#: libbalsa/dkim.c:1712
+#, c-format
+msgid "cannot initialize public key buffer: %s"
+msgstr "ezin da gako publikoaren bufferra hasieratu: %s"
+
+#: libbalsa/dkim.c:1721
+#, c-format
+msgid "cannot load public key: %s"
+msgstr "ezin da gako publikoa kargatu: %s"
 
 #: libbalsa/filter.c:123 libbalsa/mailbox_local.c:880
 msgid "Unable to load message body to match filter"
@@ -477,7 +753,7 @@ msgstr "Nori"
 msgid "From"
 msgstr "Nork"
 
-#: libbalsa/filter-funcs.c:383 src/balsa-index.c:423 src/pref-manager.c:220
+#: libbalsa/filter-funcs.c:383 src/balsa-index.c:423 src/pref-manager.c:209
 msgid "Subject"
 msgstr "Gaia"
 
@@ -536,12 +812,13 @@ msgid "Could not connect to “%s”"
 msgstr "Ezin izan da “%s”(r)ekin konektatu"
 
 #: libbalsa/gmime-application-pkcs7.c:121
+#, c-format
 msgid "Failed to decrypt MIME part: parse error"
 msgstr "Huts egin du MIME zatia deszifratzean: analisi-errorea"
 
 #: libbalsa/gmime-gpgme-signature.c:147 libbalsa/libbalsa-gpgme-widgets.c:371
-#: libbalsa/libbalsa-gpgme-widgets.c:744 libbalsa/rfc3156.c:550
-#: src/address-book-config.c:208
+#: libbalsa/libbalsa-gpgme-widgets.c:744 libbalsa/rfc3156.c:572
+#: src/address-book-config.c:290
 msgid "never"
 msgstr "inoiz ere ez"
 
@@ -637,18 +914,18 @@ msgstr "Ezin izan da HTMLren zati bat eskuratu: %s"
 msgid "Could not convert HTML part to text: %s"
 msgstr "Ezin da HTML zatia testu bihurtu: %s"
 
-#: libbalsa/html.c:452
+#: libbalsa/html.c:453
 msgid ""
 "This message part references content on one or more external servers. To "
 "protect your privacy, Balsa has not downloaded it. You may choose to "
 "download it if you trust the sender of the message."
 msgstr "Mezu-zati honek kanpoko zerbitzari bateko edo gehiagotako edukiari egiten dio erreferrentzia. Zure pribatutasuna babesteko, Balsak ez ditu deskargatu. Haiek deskargatzea aukera dezakezu baldin eta mezuaren bidaltzaileaz fidatzen bazara."
 
-#: libbalsa/html.c:457
+#: libbalsa/html.c:458
 msgid "_Download external content"
 msgstr "_Deskargatu kanpoko edukia"
 
-#: libbalsa/html.c:719
+#: libbalsa/html.c:722
 #, c-format
 msgid ""
 "Balsa's external HTML resources filter web extension is not available in the "
@@ -660,7 +937,7 @@ msgstr "Balsaren kanpoko HTML baliabideen iragazkiaren web-hedapena ez dago erab
 msgid "HTML preferences"
 msgstr "HTML hobespenak"
 
-#: libbalsa/html-pref-db.c:192 src/pref-manager.c:223
+#: libbalsa/html-pref-db.c:192 src/pref-manager.c:212
 msgid "Sender"
 msgstr "Bidaltzailea"
 
@@ -673,38 +950,38 @@ msgid "Auto-load external content"
 msgstr "Automatikoki kargatu kanpoko edukia"
 
 #. Translators: #1 database path; #2 error message
-#: libbalsa/html-pref-db.c:275
+#: libbalsa/html-pref-db.c:273
 #, c-format
 msgid "Cannot initialise HTML preferences database “%s”: %s"
 msgstr "Ezin da hasieratu HTML hobespenen “%s” datu-basea: %s"
 
 #. Translators: #1 message sender address; #2 error message
-#: libbalsa/html-pref-db.c:322
+#: libbalsa/html-pref-db.c:320
 #, c-format
 msgid "Cannot read HTML preferences for “%s”: %s"
 msgstr "Ezin dira HTML hobespenak irakurri honetarako: “%s”: %s"
 
 #. Translators: #1 message sender address; #2 error message
-#: libbalsa/html-pref-db.c:376
+#: libbalsa/html-pref-db.c:374
 #, c-format
 msgid "Cannot save HTML preferences for “%s”: %s"
 msgstr "Ezin dira HTML hobespenak gorde honetarako: “%s”: %s"
 
 #. Translators: #1 error message
-#: libbalsa/html-pref-db.c:486
+#: libbalsa/html-pref-db.c:484
 #, c-format
 msgid "Cannot delete database entry: %s"
 msgstr "Ezin da datu-baseko sarrera ezabatu: %s"
 
 #. should "re" be localized ?
 #: libbalsa/identity.c:105 libbalsa/mailbox_local.c:2007
-#: libbalsa/mailbox_local.c:2009 src/sendmsg-window.c:3900
-#: src/sendmsg-window.c:3902
+#: libbalsa/mailbox_local.c:2009 src/sendmsg-window.c:3897
+#: src/sendmsg-window.c:3899
 msgid "Re:"
 msgstr "Re:"
 
-#: libbalsa/identity.c:106 src/sendmsg-window.c:3839 src/sendmsg-window.c:3840
-#: src/sendmsg-window.c:3841
+#: libbalsa/identity.c:106 src/sendmsg-window.c:3836 src/sendmsg-window.c:3837
+#: src/sendmsg-window.c:3838
 msgid "Fwd:"
 msgstr "Fwd:"
 
@@ -732,34 +1009,31 @@ msgstr "Ezin da “%s” sinadura-fitxategia irakurri: "
 msgid "Signature in “%s” is not a UTF-8 text."
 msgstr "“%s”(e)ko sinadura ez da UTF-8 testua."
 
-#: libbalsa/identity.c:364 libbalsa/libbalsa-gpgme-cb.c:181
-#: libbalsa/libbalsa-gpgme-cb.c:357 libbalsa/smtp-server.c:330
-#: src/ab-main.c:822 src/ab-window.c:141 src/address-book-config.c:275
-#: src/address-book-config.c:387 src/address-book-config.c:430
-#: src/balsa-app.c:90 src/balsa-app.c:157 src/balsa-index.c:2796
-#: src/balsa-mblist.c:1894 src/balsa-message.c:1786
+#: libbalsa/identity.c:364 libbalsa/libbalsa-gpgme-cb.c:122
+#: libbalsa/smtp-server.c:336 src/ab-main.c:825 src/ab-window.c:141
+#: src/address-book-config.c:341 src/address-book-config.c:452
+#: src/balsa-app.c:91 src/balsa-app.c:164 src/balsa-index.c:2799
+#: src/balsa-mblist.c:1893 src/balsa-message.c:1792
 #: src/balsa-mime-widget-callbacks.c:89 src/filter-edit-callbacks.c:1257
 #: src/filter-edit-dialog.c:399 src/filter-edit-dialog.c:575
 #: src/filter-export-dialog.c:81 src/filter-run-dialog.c:302
-#: src/folder-conf.c:340 src/folder-conf.c:473 src/folder-conf.c:873
-#: src/folder-conf.c:1122 src/mailbox-conf.c:203 src/mailbox-conf.c:225
+#: src/folder-conf.c:340 src/folder-conf.c:504 src/folder-conf.c:908
+#: src/folder-conf.c:1154 src/mailbox-conf.c:203 src/mailbox-conf.c:225
 #: src/mailbox-conf.c:241 src/mailbox-conf.c:726 src/mailbox-conf.c:780
-#: src/pref-manager.c:3326 src/sendmsg-window.c:489 src/sendmsg-window.c:1541
-#: src/sendmsg-window.c:2011 src/sendmsg-window.c:3398
-#: src/sendmsg-window.c:4838 src/sendmsg-window.c:5144
-#: src/sendmsg-window.c:5237 src/spell-check.c:392 src/store-address.c:204
+#: src/pref-manager.c:3311 src/sendmsg-window.c:489 src/sendmsg-window.c:1538
+#: src/sendmsg-window.c:2008 src/sendmsg-window.c:3395
+#: src/sendmsg-window.c:4843 src/sendmsg-window.c:5149
+#: src/sendmsg-window.c:5242 src/spell-check.c:392 src/store-address.c:204
 msgid "_Cancel"
 msgstr "_Utzi"
 
-#: libbalsa/identity.c:365 libbalsa/libbalsa-gpgme-cb.c:180
-#: libbalsa/libbalsa-gpgme-cb.c:356 libbalsa/smtp-server.c:329
-#: src/ab-window.c:140 src/balsa-app.c:91 src/balsa-app.c:156
-#: src/balsa-message.c:1787 src/balsa-mime-widget-callbacks.c:90
-#: src/filter-edit-callbacks.c:1256 src/filter-edit-dialog.c:574
-#: src/filter-export-dialog.c:80 src/filter-run-dialog.c:301
-#: src/folder-conf.c:341 src/main-window.c:4046 src/pref-manager.c:3324
-#: src/sendmsg-window.c:1540 src/sendmsg-window.c:2012
-#: src/sendmsg-window.c:3397 src/sendmsg-window.c:4839 src/store-address.c:205
+#: libbalsa/identity.c:365 libbalsa/libbalsa-gpgme-cb.c:121 src/ab-window.c:140
+#: src/balsa-app.c:92 src/balsa-app.c:163 src/balsa-message.c:1793
+#: src/balsa-mime-widget-callbacks.c:90 src/filter-edit-callbacks.c:1256
+#: src/filter-edit-dialog.c:574 src/filter-export-dialog.c:80
+#: src/filter-run-dialog.c:301 src/folder-conf.c:341 src/main-window.c:4058
+#: src/pref-manager.c:3309 src/sendmsg-window.c:1537 src/sendmsg-window.c:2009
+#: src/sendmsg-window.c:3394 src/sendmsg-window.c:4844 src/store-address.c:205
 msgid "_OK"
 msgstr "_Ados"
 
@@ -941,7 +1215,7 @@ msgid "Face header file %s contains binary data."
 msgstr "Datu bitarrak ditu %s(e)k, Face-ren goiburu-fitxategiak."
 
 #. Translators: please do not translate Face.
-#: libbalsa/identity.c:1181 src/balsa-message.c:1592
+#: libbalsa/identity.c:1181 src/balsa-message.c:1598
 #, c-format
 msgid "Error loading Face: %s"
 msgstr "Errorea gertatu da Face kargatzean: %s"
@@ -967,13 +1241,13 @@ msgstr "Errorea identitateen laguntza bistaratzean: %s"
 msgid "Manage Identities"
 msgstr "Kudeatu identitateak"
 
-#: libbalsa/identity.c:1646 libbalsa/smtp-server.c:331
-#: src/address-book-config.c:276 src/address-book-config.c:385
-#: src/address-book-config.c:428 src/filter-edit-callbacks.c:1258
-#: src/filter-edit-dialog.c:576 src/filter-export-dialog.c:82
-#: src/filter-run-dialog.c:303 src/folder-conf.c:474 src/folder-conf.c:874
-#: src/main-window.c:3937 src/pref-manager.c:3327 src/toolbar-prefs.c:126
-#: ui/ab-main.ui:70 ui/main-window.ui:543
+#: libbalsa/identity.c:1646 libbalsa/smtp-server.c:337
+#: src/address-book-config.c:342 src/address-book-config.c:450
+#: src/filter-edit-callbacks.c:1258 src/filter-edit-dialog.c:576
+#: src/filter-export-dialog.c:82 src/filter-run-dialog.c:303
+#: src/folder-conf.c:505 src/folder-conf.c:909 src/main-window.c:3949
+#: src/pref-manager.c:3312 src/toolbar-prefs.c:126 ui/ab-main.ui:70
+#: ui/main-window.ui:548
 msgid "_Help"
 msgstr "_Laguntza"
 
@@ -983,7 +1257,7 @@ msgctxt "identity"
 msgid "_New"
 msgstr "_Berria"
 
-#: libbalsa/identity.c:1649 src/ab-main.c:818 src/filter-edit-callbacks.c:1076
+#: libbalsa/identity.c:1649 src/ab-main.c:821 src/filter-edit-callbacks.c:1076
 #: src/filter-edit-dialog.c:316
 msgid "_Remove"
 msgstr "_Kendu"
@@ -1012,25 +1286,25 @@ msgstr "GnuPG-ren OpenPGP modua"
 msgid "GpgSM S/MIME mode"
 msgstr "GpgSM-ren S/MIME modua"
 
-#: libbalsa/imap/auth-cram.c:47 libbalsa/imap/imap-auth.c:92
-#: libbalsa/imap/imap-auth.c:143
+#: libbalsa/imap/auth-cram.c:47 libbalsa/imap/imap-auth.c:93
+#: libbalsa/imap/imap-auth.c:144
 msgid "Authentication cancelled"
 msgstr "Autentifikazioa bertan behera utzi da"
 
-#: libbalsa/imap/auth-gssapi.c:130
+#: libbalsa/imap/auth-gssapi.c:132
 msgid "User name required, authentication cancelled"
 msgstr "Erabiltzaile-izena behar da, autentifikazioa bertan behera utzi da"
 
-#: libbalsa/imap/auth-gssapi.c:162
+#: libbalsa/imap/auth-gssapi.c:164
 #, c-format
 msgid "GSSAPI authentication failed: %s"
 msgstr "GSSAPI autentifikazioak huts egin du: %s"
 
-#: libbalsa/imap/imap-auth.c:72
+#: libbalsa/imap/imap-auth.c:73
 msgid "No way to authenticate is known"
 msgstr "Ez da ezagutzen autentifikatzeko modurik"
 
-#: libbalsa/imap/imap-auth.c:99
+#: libbalsa/imap/imap-auth.c:100
 msgid "Cannot LOGIN with UTF-8 username or password"
 msgstr "Ezin da SAIOA HASI (LOGIN) erabiltzaile-izenak edo pasahitzak UTF-8 kodeketa badu"
 
@@ -1063,7 +1337,7 @@ msgstr "TLS behar da baina ez dago erabilgarri"
 msgid "IMAP response: %s"
 msgstr "IMAP erantzuna: %s"
 
-#: libbalsa/imap/imap-handle.c:4539
+#: libbalsa/imap/imap-handle.c:4561
 #, c-format
 msgid "the server %s does not offer the IMAP service at port 993 or 143"
 msgstr "%s zerbitzariak ez du IMAP zerbitzurik eskaintzen 993 edo 143 atakan"
@@ -1112,27 +1386,27 @@ msgstr "“%s”(e)ko harpidetza bertan behera uzteak huts egin du"
 msgid "do not show again"
 msgstr "ez erakutsi berriro"
 
-#: libbalsa/libbalsa.c:407
+#: libbalsa/libbalsa.c:339
 msgid "broken TLS certificate"
 msgstr "TLS ziurtagiri hautsia"
 
-#: libbalsa/libbalsa.c:411
+#: libbalsa/libbalsa.c:343
 msgid "SSL/TLS certificate"
 msgstr "SSL/TLS ziurtagiria"
 
-#: libbalsa/libbalsa.c:415
+#: libbalsa/libbalsa.c:347
 msgid "_Accept Once"
 msgstr "On_artu behin"
 
-#: libbalsa/libbalsa.c:416
+#: libbalsa/libbalsa.c:348
 msgid "Accept & _Save"
 msgstr "Onartu eta _gorde"
 
-#: libbalsa/libbalsa.c:417
+#: libbalsa/libbalsa.c:349
 msgid "_Reject"
 msgstr "_Ezetsi"
 
-#: libbalsa/libbalsa.c:423
+#: libbalsa/libbalsa.c:355
 #, c-format
 msgid ""
 "<big><b>Authenticity of this certificate could not be verified.</b></big>\n"
@@ -1140,64 +1414,68 @@ msgid ""
 msgstr "<big><b>Ziurtagiri honen benetakotasuna ezin izan da egiaztatu.</b></big>\n"
 "Arrazoia: %s"
 
-#: libbalsa/libbalsa.c:464
+#: libbalsa/libbalsa.c:396
 msgid "the signing certificate authority is not known"
 msgstr "sinaduraren ziurtagiri-emailea ez da ezaguna"
 
-#: libbalsa/libbalsa.c:465
+#: libbalsa/libbalsa.c:397
 msgid ""
 "the certificate does not match the expected identity of the site that it was "
 "retrieved from"
 msgstr "ziurtagiria ez dator bat hura eskuratu zeneko gunean espero zen identitatearekin"
 
-#: libbalsa/libbalsa.c:466
+#: libbalsa/libbalsa.c:398
 msgid "the certificate’s activation time is still in the future"
 msgstr "ziurtagiria aktibatzeko data oraindik etorkizunekoa da"
 
-#: libbalsa/libbalsa.c:467
+#: libbalsa/libbalsa.c:399
 msgid "the certificate has expired"
 msgstr "ziurtagiria iraungi da"
 
-#: libbalsa/libbalsa.c:468
+#: libbalsa/libbalsa.c:400
 msgid "the certificate has been revoked"
 msgstr "ziurtagiria errebokatu da"
 
-#: libbalsa/libbalsa.c:469
+#: libbalsa/libbalsa.c:401
 msgid "the certificate’s algorithm is considered insecure"
 msgstr "ziurtagiriaren algoritmoa ez da segurutzat jotzen"
 
-#: libbalsa/libbalsa.c:470
+#: libbalsa/libbalsa.c:402
 msgid "an error occurred validating the certificate"
 msgstr "errorea gertatu da ziurtagiria balioztatzean"
 
-#: libbalsa/libbalsa.c:486
+#: libbalsa/libbalsa.c:418
 #, c-format
 msgid "unknown certificate validation error %u"
 msgstr "ziurtagiriaren balioztatze-errore ezezaguna, %u"
 
-#: libbalsa/libbalsa.c:565
+#: libbalsa/libbalsa.c:491
+#, c-format
 msgid "No image data"
 msgstr "Irudi-daturik ez"
 
-#: libbalsa/libbalsa.c:599
+#: libbalsa/libbalsa.c:525
+#, c-format
 msgid "Invalid input format"
 msgstr "Sarrera-formatu baliogabea"
 
-#: libbalsa/libbalsa.c:603
+#: libbalsa/libbalsa.c:529
+#, c-format
 msgid "Internal buffer overrun"
 msgstr "Barneko bufferrak gainezka egin du"
 
 #. Translators: please do not translate Face.
-#: libbalsa/libbalsa.c:620
+#: libbalsa/libbalsa.c:546
+#, c-format
 msgid "Bad X-Face data"
 msgstr "X-Face-ren datu okerrak"
 
-#: libbalsa/libbalsa.c:719
+#: libbalsa/libbalsa.c:645
 #, c-format
 msgid "Cannot play sound event “%s”: %s"
 msgstr "Ezin da “%s” soinu-gertaera erreproduzitu: %s"
 
-#: libbalsa/libbalsa.c:735
+#: libbalsa/libbalsa.c:661
 #, c-format
 msgid "Cannot play sound file “%s”: %s"
 msgstr "Ezin da “%s” soinu-fitxategia erreproduzitu: %s"
@@ -1225,119 +1503,129 @@ msgstr "CardDAV errorea “%s” helbide-libururako (%s URLa):\n"
 msgid "CardDAV error: %s"
 msgstr "CardDAV errorea: %s"
 
-#: libbalsa/libbalsa-conf.c:139
-msgid "Your Balsa configuration is now stored in “~/.balsa/config”."
-msgstr "Zure Balsa konfigurazioa “~/.balsa/config” direktorioan gorde da."
-
-#: libbalsa/libbalsa-gpgme.c:182
+#: libbalsa/libbalsa-gpgme.c:169
 msgid "OpenPGP"
 msgstr "OpenPGP"
 
-#: libbalsa/libbalsa-gpgme.c:184 src/balsa-message.c:3041
+#: libbalsa/libbalsa-gpgme.c:171 src/balsa-message.c:3045
 msgid "S/MIME"
 msgstr "S/MIME"
 
-#: libbalsa/libbalsa-gpgme.c:252
+#: libbalsa/libbalsa-gpgme.c:236
 msgid "could not create context"
 msgstr "ezin izan da testuingurua sortu"
 
-#: libbalsa/libbalsa-gpgme.c:256
+#: libbalsa/libbalsa-gpgme.c:240
 #, c-format
 msgid "could not set protocol “%s”"
 msgstr "ezin izan da “%s” protokoloa ezarri"
 
-#: libbalsa/libbalsa-gpgme.c:301
+#: libbalsa/libbalsa-gpgme.c:282
+#, c-format
 msgid "failed to create a temporary folder"
 msgstr "huts egin du aldi baterako karpeta batek sortzeak"
 
-#: libbalsa/libbalsa-gpgme.c:321
+#: libbalsa/libbalsa-gpgme.c:302
 #, c-format
 msgid "could not set folder “%s” for engine “%s”"
 msgstr "ezin da “%s” karpeta ezarri “%s” motorrerako"
 
 #. paranoid - should *never* happen
-#: libbalsa/libbalsa-gpgme.c:326
+#: libbalsa/libbalsa-gpgme.c:307
 #, c-format
 msgid "no crypto engine for “%s” available"
 msgstr "Ez dago '%s'(r)en zifratze-motorrik erabilgarri"
 
-#: libbalsa/libbalsa-gpgme.c:392 libbalsa/libbalsa-gpgme.c:403
-#: libbalsa/libbalsa-gpgme.c:504 libbalsa/libbalsa-gpgme.c:627
-#: libbalsa/libbalsa-gpgme.c:720
+#: libbalsa/libbalsa-gpgme.c:373 libbalsa/libbalsa-gpgme.c:384
+#: libbalsa/libbalsa-gpgme.c:485 libbalsa/libbalsa-gpgme.c:608
+#: libbalsa/libbalsa-gpgme.c:701
 msgid "could not get data from stream"
 msgstr "ezin izan dira korrontetik datuak eskuratu"
 
-#: libbalsa/libbalsa-gpgme.c:416 libbalsa/rfc3156.c:241 libbalsa/rfc3156.c:246
-#: libbalsa/rfc3156.c:402 libbalsa/rfc3156.c:408
+#: libbalsa/libbalsa-gpgme.c:397 libbalsa/rfc3156.c:241 libbalsa/rfc3156.c:246
+#: libbalsa/rfc3156.c:425 libbalsa/rfc3156.c:431
 msgid "signature verification failed"
 msgstr "huts egin du sinadura egiaztatzean"
 
-#: libbalsa/libbalsa-gpgme.c:512 libbalsa/libbalsa-gpgme.c:636
-#: libbalsa/libbalsa-gpgme.c:728
+#: libbalsa/libbalsa-gpgme.c:493 libbalsa/libbalsa-gpgme.c:617
+#: libbalsa/libbalsa-gpgme.c:709
 msgid "could not create new data object"
 msgstr "Ezin izan da datu-objektu berria sortu"
 
-#: libbalsa/libbalsa-gpgme.c:521
+#: libbalsa/libbalsa-gpgme.c:502
 msgid "signing failed"
 msgstr "huts egin du sinatzeak"
 
-#: libbalsa/libbalsa-gpgme.c:595
+#: libbalsa/libbalsa-gpgme.c:576
+#, c-format
 msgid "combined signing and encryption is defined only for RFC 2440"
 msgstr "RFC 2440-en soilik erabiltzen da sinatze eta zifratze konbinatua"
 
-#: libbalsa/libbalsa-gpgme.c:663
+#: libbalsa/libbalsa-gpgme.c:644
 msgid "signing and encryption failed"
 msgstr "huts egin du sinatzeak eta zifratzeak"
 
-#: libbalsa/libbalsa-gpgme.c:665
+#: libbalsa/libbalsa-gpgme.c:646
 msgid "encryption failed"
 msgstr "huts egin du zifratzeak"
 
-#: libbalsa/libbalsa-gpgme.c:738 libbalsa/rfc3156.c:310 libbalsa/rfc3156.c:315
+#: libbalsa/libbalsa-gpgme.c:719 libbalsa/rfc3156.c:311 libbalsa/rfc3156.c:316
 msgid "decryption failed"
 msgstr "huts egin du deszifratzeak"
 
-#: libbalsa/libbalsa-gpgme.c:845
+#: libbalsa/libbalsa-gpgme.c:826
 #, c-format
 msgid "No private key for protocol %s is available for the signer “%s”"
 msgstr "Ez dago gako pribaturik erabilgarri %s protokolorako, “%s” sinatzailearentzako"
 
-#: libbalsa/libbalsa-gpgme.c:995
+#: libbalsa/libbalsa-gpgme.c:897
+msgid "accessing the GPG agent failed"
+msgstr "GPG agentea atzitzeak huts egin du"
+
+#: libbalsa/libbalsa-gpgme.c:905
+#, c-format
+msgid ""
+"Signing or decrypting GPG or S/MIME messages may fail, please check the GPG "
+"agent: %s"
+msgstr "GPG edo S/MIME mezuak sinatzeak edo deszifratzeak huts egin dezake, begiratu GPG agentea: %s"
+
+#: libbalsa/libbalsa-gpgme.c:1015
 #, c-format
 msgid ""
 "A key for “%s” is present, but it is expired, disabled, revoked or invalid"
-msgstr "Badago gako bat “%s”(e)rako, baina iraundi da, desgaitu da, errebokatu da edo baliogabea da"
+msgstr "Badago gako bat “%s”(e)rako, baina iraungita dago, desgaitu da, errebokatu da edo baliogabea da"
 
-#: libbalsa/libbalsa-gpgme.c:998
+#: libbalsa/libbalsa-gpgme.c:1018
 #, c-format
 msgid "Could not find a key for “%s”"
 msgstr "Ezin da gakoa aurkitu “%s”(e)rako"
 
-#: libbalsa/libbalsa-gpgme.c:1013
+#: libbalsa/libbalsa-gpgme.c:1033
 #, c-format
 msgid "Multiple keys for “%s”"
 msgstr "Gako anitz “%s”(e)rako"
 
-#: libbalsa/libbalsa-gpgme.c:1035
+#: libbalsa/libbalsa-gpgme.c:1055
+#, c-format
 msgid "Insufficient key validity"
 msgstr "Gako-baliozkotasuna ez da nahikoa"
 
 #. FIXME: create dialog according to the Gnome HIG
-#: libbalsa/libbalsa-gpgme-cb.c:176
+#: libbalsa/libbalsa-gpgme-cb.c:117
 msgid "Select key"
 msgstr "Hautatu gakoa"
 
-#: libbalsa/libbalsa-gpgme-cb.c:195
+#: libbalsa/libbalsa-gpgme-cb.c:136
 #, c-format
 msgid "Select the private key for the signer “%s”"
 msgstr "Hautatu “%s” sinatzailearentzako gako pribatua"
 
-#: libbalsa/libbalsa-gpgme-cb.c:200
+#: libbalsa/libbalsa-gpgme-cb.c:141
 #, c-format
 msgid "Select the public key for the recipient “%s”"
 msgstr "Hautatu “%s” sinatzailearentzako gako publikoa"
 
-#: libbalsa/libbalsa-gpgme-cb.c:205
+#: libbalsa/libbalsa-gpgme-cb.c:146
 #, c-format
 msgid ""
 "There seems to be no public key for recipient “%s” in your key ring.\n"
@@ -1346,25 +1634,25 @@ msgid ""
 msgstr "Badirudi ez dagoela gako publikorik “%s” hartzailearentzako zure gako sortan.\n"
 "Hartzaileak beste gako bat duela ziur badakizu, hautatu hura zerrendan."
 
-#: libbalsa/libbalsa-gpgme-cb.c:217
+#: libbalsa/libbalsa-gpgme-cb.c:158
 msgid "Double-click key to show details"
 msgstr "Klik bikoitza teklan xehetasunak erakusteko"
 
-#: libbalsa/libbalsa-gpgme-cb.c:276
+#: libbalsa/libbalsa-gpgme-cb.c:217
 msgid "User ID"
 msgstr "Erabiltzailearen ID"
 
-#: libbalsa/libbalsa-gpgme-cb.c:283 src/balsa-index.c:456
-#: src/pref-manager.c:222 src/sendmsg-window.c:2678
+#: libbalsa/libbalsa-gpgme-cb.c:224 src/balsa-index.c:456
+#: src/pref-manager.c:211 src/sendmsg-window.c:2675
 msgid "Size"
 msgstr "Tamaina"
 
-#: libbalsa/libbalsa-gpgme-cb.c:290
+#: libbalsa/libbalsa-gpgme-cb.c:231
 msgid "Created"
 msgstr "Sortua"
 
 #. create the dialog
-#: libbalsa/libbalsa-gpgme-cb.c:323
+#: libbalsa/libbalsa-gpgme-cb.c:264
 #, c-format
 msgid ""
 "The owner trust for this key is “%s” only.\n"
@@ -1372,38 +1660,9 @@ msgid ""
 msgstr "Jabearen fidagarritasuna gako honetarako “%s” da soilik.\n"
 "Erabili gakoa?"
 
-#: libbalsa/libbalsa-gpgme-cb.c:325
+#: libbalsa/libbalsa-gpgme-cb.c:266
 msgid "Insufficient key owner trust"
 msgstr "Gako-jabearen fidagarritasuna ez da nahikoa"
-
-#. FIXME: create dialog according to the Gnome HIG
-#: libbalsa/libbalsa-gpgme-cb.c:353
-msgid "Enter Passphrase"
-msgstr "Sartu pasaesaldia"
-
-#: libbalsa/libbalsa-gpgme-cb.c:376
-#, c-format
-msgid ""
-"%s\n"
-"The passphrase for this key was bad, please try again!\n"
-"\n"
-"Key: %s"
-msgstr "%s\n"
-"Gako honen pasaesaldia okerra da, saiatu berriro!\n"
-"\n"
-"Gakoa: %s"
-
-#: libbalsa/libbalsa-gpgme-cb.c:381
-#, c-format
-msgid ""
-"%s\n"
-"Please enter the passphrase for the secret key!\n"
-"\n"
-"Key: %s"
-msgstr "%s\n"
-"Sartu gako sekretuaren pasaesaldia!\n"
-"\n"
-"Gakoa: %s"
 
 #: libbalsa/libbalsa-gpgme-keys.c:210 libbalsa/libbalsa-gpgme-keys.c:479
 msgid "error setting key list mode"
@@ -1651,11 +1910,7 @@ msgstr "errebokatua"
 msgid "expired"
 msgstr "iraungia"
 
-#: libbalsa/libbalsa-gpgme-widgets.c:461
-msgid "invalid"
-msgstr "baliogabea"
-
-#: libbalsa/libbalsa-gpgme-widgets.c:533 src/toolbar-factory.c:142
+#: libbalsa/libbalsa-gpgme-widgets.c:533 src/toolbar-factory.c:143
 msgid "Close"
 msgstr "Itxi"
 
@@ -1696,15 +1951,17 @@ msgstr[1] "%u bit"
 msgid " curve “%s”"
 msgstr " “%s” kurba"
 
-#: libbalsa/libbalsa-progress.c:180
+#: libbalsa/libbalsa-progress.c:181
 msgid "_Hide"
 msgstr "_Ezkutatu"
 
-#: libbalsa/libbalsa-vfs.c:406 src/sendmsg-window.c:4634
+#: libbalsa/libbalsa-vfs.c:406 src/sendmsg-window.c:4635
+#, c-format
 msgid "not a regular file"
 msgstr "ez da fitxategi arrunta"
 
 #: libbalsa/libbalsa-vfs.c:456
+#, c-format
 msgid "Cannot launch, missing application"
 msgstr "Ezin da abiarazi, aplikazioa falta da"
 
@@ -1718,12 +1975,13 @@ msgstr "Ireki honekin: %s"
 msgid "Open _part with %s"
 msgstr "Ireki _zatia honekin: %s"
 
-#: libbalsa/libbalsa-webdav.c:237 libbalsa/libbalsa-webdav.c:290
+#: libbalsa/libbalsa-webdav.c:236 libbalsa/libbalsa-webdav.c:289
+#, c-format
 msgid "failed to evaluate XPath expression"
 msgstr "huts egin du XPath adierazpenaren ebaluazioak"
 
 #. Translators: #1 HTTP (RFC 2616) status code, #2 HTTP status message
-#: libbalsa/libbalsa-webdav.c:349 libbalsa/libbalsa-webdav.c:402
+#: libbalsa/libbalsa-webdav.c:348 libbalsa/libbalsa-webdav.c:401
 #: libbalsa/libbalsa-webdav.c:721 libbalsa/libbalsa-webdav.c:818
 #, c-format
 msgid "WebDAV response %d: %s"
@@ -1731,18 +1989,22 @@ msgstr "WebDAV %d erantzuna: %s"
 
 #: libbalsa/libbalsa-webdav.c:725 libbalsa/libbalsa-webdav.c:732
 #: libbalsa/libbalsa-webdav.c:820
+#, c-format
 msgid "WebDAV: empty response"
 msgstr "WebDAV: erantzun hutsa"
 
 #: libbalsa/libbalsa-webdav.c:736 libbalsa/libbalsa-webdav.c:824
+#, c-format
 msgid "cannot parse the WebDAV server response as XML"
 msgstr "ezin da analizatu WebDAV zerbitzariaren erantzuna XML gisa"
 
 #: libbalsa/libbalsa-webdav.c:963
+#, c-format
 msgid "cannot add namespaces to XPath context"
 msgstr "ezin zaizkio izen-espazioak gehitu XPath edukiari"
 
 #: libbalsa/libbalsa-webdav.c:966
+#, c-format
 msgid "cannot create XPath context"
 msgstr "ezin da XPath testuingurua sortu"
 
@@ -1776,28 +2038,30 @@ msgstr "%s-(r)i iragazki-arauak aplikatzen"
 msgid "Copying from %s to %s"
 msgstr "Kopiatu %s(e)tik %s(e)ra"
 
-#: libbalsa/mailbox.c:2275
+#: libbalsa/mailbox.c:2242
+#, c-format
 msgid "Removing messages from source mailbox failed"
 msgstr "Huts egin du iturburu-postontzitik mezuak ezabatzean"
 
-#: libbalsa/mailbox.c:3246
+#: libbalsa/mailbox.c:3213
 msgid "from unknown"
 msgstr "ezezagunena(k)"
 
-#: libbalsa/mailbox.c:3248
+#: libbalsa/mailbox.c:3215
 msgid "Loading…"
 msgstr "Kargatzen…"
 
-#: libbalsa/mailbox.c:4274
+#: libbalsa/mailbox.c:4241
 #, c-format
 msgid "Searching %s for partial messages"
 msgstr "Mezu partzialak bilatzen %s(e)n"
 
-#: libbalsa/mailbox.c:4364
+#: libbalsa/mailbox.c:4331
 msgid "Reconstructing message"
 msgstr "Mezua berregitea"
 
-#: libbalsa/mailbox.c:4633
+#: libbalsa/mailbox.c:4608
+#, c-format
 msgid "Finding duplicate messages in source mailbox failed"
 msgstr "Huts egin du iturburu-postontzian mezu bikoiztuak bilatzean"
 
@@ -1810,71 +2074,73 @@ msgstr "*** ERROREA: Postontziaren korrontea itxi da: %s ***\n"
 #. LIBBALSA_INFORMATION_MESSAGE here but it would be overwritten by
 #. login information...
 #. Translators: #1 context (mailbox, server); #2 mailbox or server name
-#: libbalsa/mailbox_imap.c:610
+#: libbalsa/mailbox_imap.c:612
 #, c-format
 msgid "IMAP %s %s: connection has been severed. Reconnecting…"
 msgstr "IMAP %s %s: konexioa eten egin da. Berriro konektatzen…"
 
 #. Translators: #1 context (mailbox, server); #2 mailbox or server name
-#: libbalsa/mailbox_imap.c:614
+#: libbalsa/mailbox_imap.c:616
 #, c-format
 msgid "IMAP %s %s: protocol error. Try enabling bug workarounds."
 msgstr "IMAP %s %s: protokolo-errorea. Saiatu akatsen konponbideak gaituta."
 
 #. Translators: #1 context (mailbox, server); #2 mailbox or server name; #3 error message
-#: libbalsa/mailbox_imap.c:618
+#: libbalsa/mailbox_imap.c:620
 #, c-format
 msgid "IMAP %s %s: server has shut down the connection: %s. Reconnecting…"
 msgstr "IMAP %s %s: zerbitzariak konexioa itxi du: %s. Berriro konektatzen…"
 
 #. helper macro for calling II in the context of a mailbox
-#: libbalsa/mailbox_imap.c:623
+#: libbalsa/mailbox_imap.c:625
 msgid "mailbox"
 msgstr "postontzia"
 
-#: libbalsa/mailbox_imap.c:1233
+#: libbalsa/mailbox_imap.c:1235
 #, c-format
 msgid "Downloading %ld kB"
 msgstr "Deskargatzen: %ld kB"
 
-#: libbalsa/mailbox_imap.c:1698
+#: libbalsa/mailbox_imap.c:1700
 #, c-format
 msgid "No path found for mailbox “%s”, using “%s”"
 msgstr "Ez da bide-izenik aurkitu “%s” postontzirako, “%s” erabiltzen"
 
-#: libbalsa/mailbox_imap.c:1805 libbalsa/mailbox_imap.c:1846
+#: libbalsa/mailbox_imap.c:1807 libbalsa/mailbox_imap.c:1848
+#, c-format
 msgid "Cannot get IMAP handle"
 msgstr "Ezin izan da IMAP maneiatu"
 
-#: libbalsa/mailbox_imap.c:1856
+#: libbalsa/mailbox_imap.c:1858
 msgid "server"
 msgstr "zerbitzaria"
 
-#: libbalsa/mailbox_imap.c:2475 libbalsa/mailbox_imap.c:2538
+#: libbalsa/mailbox_imap.c:2514 libbalsa/mailbox_imap.c:2585
 #, c-format
 msgid "Error fetching message from IMAP server: %s"
 msgstr "Errorea gertatu da IMAP zerbitzaritik mezu bat eskuratzean: %s"
 
-#: libbalsa/mailbox_imap.c:2510
+#: libbalsa/mailbox_imap.c:2555
 #, c-format
 msgid "Downloading %u kB"
 msgstr "Deskargatzen: %u kB"
 
-#: libbalsa/mailbox_imap.c:2551
+#: libbalsa/mailbox_imap.c:2598
+#, c-format
 msgid "Cannot create temporary file"
 msgstr "Ezin izan da aldi baterako fitxategia sortu"
 
-#: libbalsa/mailbox_imap.c:2575
+#: libbalsa/mailbox_imap.c:2622
 #, c-format
 msgid "Cannot write to temporary file %s"
 msgstr "Ezin izan da %s aldi baterako fitxategian idatzi"
 
-#: libbalsa/mailbox_imap.c:2803 libbalsa/mailbox_imap.c:2920
+#: libbalsa/mailbox_imap.c:2850 libbalsa/mailbox_imap.c:2967
 #, c-format
 msgid "Uploading %ld kB"
 msgstr "Kargatzen: %ld kB"
 
-#: libbalsa/mailbox_imap.c:3229
+#: libbalsa/mailbox_imap.c:3271
 msgid "Server-side threading not supported."
 msgstr "Ez da onartzen zerbitzariaren aldean harietan exekutatzea."
 
@@ -1935,13 +2201,15 @@ msgstr "Ezin da Maildir bat sortu hemen: %s (%s)"
 msgid "Could not remove “%s”: %s"
 msgstr "Ezin da “%s” kendu: %s"
 
-#: libbalsa/mailbox_maildir.c:463 libbalsa/mailbox_mbox.c:656
+#: libbalsa/mailbox_maildir.c:463 libbalsa/mailbox_mbox.c:648
 #: libbalsa/mailbox_mh.c:504
+#, c-format
 msgid "Mailbox does not exist."
 msgstr "Ez dago horrelako postontzirik."
 
-#: libbalsa/mailbox_maildir.c:904 libbalsa/mailbox_mbox.c:1935
+#: libbalsa/mailbox_maildir.c:904 libbalsa/mailbox_mbox.c:1933
 #: libbalsa/mailbox_mh.c:1084
+#, c-format
 msgid "Data copy error"
 msgstr "Errorea datuak kopiatzean"
 
@@ -1975,29 +2243,32 @@ msgstr "Huts egin du “%s” cache-fitxategia gordetzeak: %s. Bertsio berri bat
 msgid "Could not unlink file %s: %s"
 msgstr "Ezin izan da %s fitxategia desestekatu: %s"
 
-#: libbalsa/mailbox_mbox.c:665
+#: libbalsa/mailbox_mbox.c:657
+#, c-format
 msgid "Cannot open mailbox."
 msgstr "Ezin izan da postontzia ireki."
 
-#: libbalsa/mailbox_mbox.c:677
+#: libbalsa/mailbox_mbox.c:669
+#, c-format
 msgid "Mailbox is not in mbox format."
 msgstr "Postontzia ez dago mbox formatuan."
 
-#: libbalsa/mailbox_mbox.c:685
+#: libbalsa/mailbox_mbox.c:677
+#, c-format
 msgid "Cannot lock mailbox."
 msgstr "Ezin izan da postontzia blokeatu."
 
-#: libbalsa/mailbox_mbox.c:1891
+#: libbalsa/mailbox_mbox.c:1889
 #, c-format
 msgid "%s: could not open %s."
 msgstr "%s: ezin izan da %s ireki."
 
-#: libbalsa/mailbox_mbox.c:1903
+#: libbalsa/mailbox_mbox.c:1901
 #, c-format
 msgid "%s: could not get new MIME stream."
 msgstr "%s: ezin da MIME korronte berria eskuratu."
 
-#: libbalsa/mailbox_mbox.c:1911
+#: libbalsa/mailbox_mbox.c:1909
 #, c-format
 msgid "%s: %s is not in mbox format."
 msgstr "%s: %s ez dago mbox formatuan."
@@ -2018,10 +2289,12 @@ msgid "Could not create MH structure at %s (%s)"
 msgstr "Ezin izan da MH egitura bat sortu hemen: %s (%s)"
 
 #: libbalsa/mailbox_mh.c:1066
+#, c-format
 msgid "Cannot create message"
 msgstr "Ezin da mezua sortu"
 
 #: libbalsa/mailbox_mh.c:1109
+#, c-format
 msgid "Message rename error"
 msgstr "Errorea mezuaren izena aldatzean"
 
@@ -2036,6 +2309,7 @@ msgid "Passing POP message to %s failed: %s"
 msgstr "Huts egin du POP mezua honi pasatzeak: %s (%s)"
 
 #: libbalsa/mailbox_pop3.c:308
+#, c-format
 msgid "Saving POP message failed"
 msgstr "Huts egin du POP mezua gordetzeak"
 
@@ -2105,7 +2379,7 @@ msgstr "Zerbitzariko mezuak ezabatzen…"
 msgid "Finished"
 msgstr "Amaitua"
 
-#: libbalsa/message.c:697
+#: libbalsa/message.c:698
 #, c-format
 msgid "Mailbox (%s) is read-only: cannot change flags."
 msgstr "Postontzia (%s) irakurtzeko soilik da: ezin dira banderak aldatu."
@@ -2210,7 +2484,7 @@ msgstr "Denbora-muga gainditu da flock blokeoa egitean!"
 msgid "Waiting for flock attempt… %d"
 msgstr "Flock-saioaren zain… %d"
 
-#: libbalsa/misc.c:1076
+#: libbalsa/misc.c:1087
 #, c-format
 msgid "LDAP Directory for %s"
 msgstr "%s-(r)entzako LDAP direktorioa"
@@ -2633,110 +2907,112 @@ msgctxt "ical_role"
 msgid "non-participant, information only"
 msgstr "ez da partaidea, informazioa soilik"
 
-#: libbalsa/rfc3156.c:453 libbalsa/rfc3156.c:460
+#: libbalsa/rfc3156.c:475 libbalsa/rfc3156.c:482
 msgid "decryption and signature verification failed"
 msgstr "huts egin du deszifratzeak eta sinadura egiaztatzeak"
 
-#: libbalsa/rfc3156.c:486
+#: libbalsa/rfc3156.c:508
 msgid "The signature is valid."
 msgstr "Sinadura baliozkoa da."
 
-#: libbalsa/rfc3156.c:488
+#: libbalsa/rfc3156.c:510
 msgid "The signature is valid but expired."
 msgstr "Sinadura baliozkoa da, baina iraungi egin da."
 
-#: libbalsa/rfc3156.c:490
+#: libbalsa/rfc3156.c:512
 msgid ""
 "The signature is valid but the key used to verify the signature has expired."
 msgstr "Sinadura baliozkoa da, baina iraungi egin da sinadura egiaztatzeko erabilitako gakoa."
 
-#: libbalsa/rfc3156.c:492
+#: libbalsa/rfc3156.c:514
 msgid ""
 "The signature is valid but the key used to verify the signature has been "
 "revoked."
 msgstr "Sinadura baliozkoa da, baina errebokatu egin dute sinadura egiaztatzeko erabilitako gakoa."
 
-#: libbalsa/rfc3156.c:494
+#: libbalsa/rfc3156.c:516
 msgid "The signature is invalid."
 msgstr "Sinadura ez da baliozkoa."
 
-#: libbalsa/rfc3156.c:496
+#: libbalsa/rfc3156.c:518
 msgid "The signature could not be verified due to a missing key."
 msgstr "Ezin izan da sinadura egiaztatu, gako bat falta delako."
 
-#: libbalsa/rfc3156.c:498
+#: libbalsa/rfc3156.c:520
 msgid "This part is not a real signature."
 msgstr "Zati hau ez da benetako sinadura."
 
-#: libbalsa/rfc3156.c:500
+#: libbalsa/rfc3156.c:522
 msgid "The signature could not be verified due to an invalid crypto engine."
 msgstr "Ezin izan da sinadura egiaztatu, zifratze-motor bat baliogabea delako."
 
-#: libbalsa/rfc3156.c:502
+#: libbalsa/rfc3156.c:524
 msgid "The signature contains multiple signers, this may be a forgery."
 msgstr "Sinadurak sinatzaile anitz ditu, faltsutzeren bat egon daiteke."
 
 #. Translators: #1 error source; #2 error message
-#: libbalsa/rfc3156.c:509
+#: libbalsa/rfc3156.c:531
 #, c-format
 msgid "An error prevented the signature verification: %s: %s"
 msgstr "Errore batek sinadura egiaztatzea eragotzi du: %s: %s"
 
 #. Translators: #1 error message
-#: libbalsa/rfc3156.c:512
+#: libbalsa/rfc3156.c:534
 #, c-format
 msgid "An error prevented the signature verification: %s"
 msgstr "Errore batek sinadura egiaztatzea eragotzi du: %s"
 
-#: libbalsa/rfc3156.c:524
+#: libbalsa/rfc3156.c:546
 msgid "The user ID is of unknown validity."
 msgstr "Ezezaguna da erabiltzailearen IDaren baliozkotasuna."
 
-#: libbalsa/rfc3156.c:526
+#: libbalsa/rfc3156.c:548
 msgid "The validity of the user ID is undefined."
 msgstr "Ez dago definitua erabiltzailearen IDaren baliozkotasuna."
 
-#: libbalsa/rfc3156.c:528
+#: libbalsa/rfc3156.c:550
 msgid "The user ID is never valid."
 msgstr "Erabiltzailearen IDa ez da inoiz baliozkoa."
 
-#: libbalsa/rfc3156.c:530
+#: libbalsa/rfc3156.c:552
 msgid "The user ID is marginally valid."
 msgstr "Erabiltzailearen IDa oso gutxitan da baliozkoa."
 
-#: libbalsa/rfc3156.c:532
+#: libbalsa/rfc3156.c:554
 msgid "The user ID is fully valid."
 msgstr "Erabiltzailearen IDa guztiz baliozkoa da."
 
-#: libbalsa/rfc3156.c:534
+#: libbalsa/rfc3156.c:556
 msgid "The user ID is ultimately valid."
 msgstr "Erabiltzailearen IDa baliozkoa da, besterik ezean."
 
-#: libbalsa/rfc3156.c:536 libbalsa/rfc3156.c:558
+#: libbalsa/rfc3156.c:558 libbalsa/rfc3156.c:580
 msgid "bad validity"
 msgstr "baliozkotasun txarra"
 
-#: libbalsa/rfc3156.c:548
+#: libbalsa/rfc3156.c:570
 msgid "undefined"
 msgstr "definitu gabea"
 
-#: libbalsa/rfc3156.c:552
+#: libbalsa/rfc3156.c:574
 msgid "marginal"
 msgstr "marjinala"
 
-#: libbalsa/rfc3156.c:554
+#: libbalsa/rfc3156.c:576
 msgid "full"
 msgstr "osoa"
 
-#: libbalsa/rfc3156.c:556
+#: libbalsa/rfc3156.c:578
 msgid "ultimate"
 msgstr "azkena"
 
 #: libbalsa/rfc6350.c:69
+#, c-format
 msgid "malformed card, BEGIN:VCARD expected"
 msgstr "formatu okerreko txartela, BEGIN:VCARD espero zen"
 
 #: libbalsa/rfc6350.c:107
+#, c-format
 msgid "malformed card, END:VCARD missing"
 msgstr "formatu okerreko txartela, END:VCARD espero zen"
 
@@ -2821,19 +3097,21 @@ msgid_plural "This message will not be encrypted for the BCC: recipients."
 msgstr[0] "Mezu hau ez da zifratuko ezkutuko kopiaren hartzailearentzat."
 msgstr[1] "Mezu hau ez da zifratuko ezkutuko kopiaren hartzaileentzat."
 
-#: libbalsa/server.c:346
+#. Translators: #1 user name; #2 protocol (imap, etc); #3 server name; #4 error message
+#: libbalsa/server.c:350
 #, c-format
-msgid "Error storing password for %s@%s:%s: %s"
-msgstr "Errorea pasahitza gordetzean honetarako: %s@%s:%s: %s"
+msgid ""
+"Error saving credentials for user “%s”, protocol “%s”, server “%s” in Secret "
+"Service: %s"
+msgstr "Errorea kredentzialak gordetzean “%s” erabiltzailerako, “%s” protokolorako, “%s” zerbitzarirako zerbitzu sekretuan: %s"
 
-#: libbalsa/server.c:368
+#. Translators: #1 user name; #2 protocol (imap, etc); #3 server name; #4 error message
+#: libbalsa/server.c:381
 #, c-format
-msgid "Error looking up password for %s@%s:%s: %s"
-msgstr "Errorea pasahitza kontsultatzen honetarako: %s@%s:%s: %s"
-
-#: libbalsa/server.c:374
-msgid "loaded fallback password from private config file"
-msgstr "ordezko pasahitza kargatu da konfigurazio-fitxategi pribatutik"
+msgid ""
+"Error loading credentials for user %s, protocol “%s”, server “%s” from "
+"Secret Service: %s"
+msgstr "Errorea kredentzialak kargatzean “%s” erabiltzailerako, “%s” protokolorako, “%s” zerbitzarirako zerbitzu sekretutik: %s"
 
 #: libbalsa/server-config.c:90
 msgid "_Remember user password in Secret Service"
@@ -2843,120 +3121,120 @@ msgstr "_Gogoratu erabiltzaile-pasahitza zerbitzu sekretuan"
 msgid "_Remember certificate pass phrase in Secret Service"
 msgstr "_Gogoratu ziurtagiri-pasaesaldia zerbitzu sekretuan"
 
-#: libbalsa/server-config.c:95
+#: libbalsa/server-config.c:92
 msgid "_Remember user password"
 msgstr "_Gogoratu erabiltzaile-pasahitza"
 
-#: libbalsa/server-config.c:96
+#: libbalsa/server-config.c:93
 msgid "_Remember certificate pass phrase"
 msgstr "_Gogoratu ziurtagiri-pasaesaldia"
 
-#: libbalsa/server-config.c:117
+#: libbalsa/server-config.c:120
 msgid "_Basic"
 msgstr "_Oinarrizkoa"
 
 #. server descriptive name
-#: libbalsa/server-config.c:120
+#: libbalsa/server-config.c:123
 msgid "_Descriptive Name:"
 msgstr "Izen _argigarria:"
 
-#: libbalsa/server-config.c:125 src/address-book-config.c:785
+#: libbalsa/server-config.c:128 src/address-book-config.c:712
 msgid "probe…"
 msgstr "probatu…"
 
 #. host and port
-#: libbalsa/server-config.c:140
+#: libbalsa/server-config.c:143
 msgid "_Server:"
 msgstr "_Zerbitzaria:"
 
-#: libbalsa/server-config.c:145
+#: libbalsa/server-config.c:148
 msgid "Se_curity:"
 msgstr "Se_gurtasuna:"
 
-#: libbalsa/server-config.c:150
+#: libbalsa/server-config.c:153
 msgid "_Authentication:"
 msgstr "A_utentifikazioa:"
 
 #. user name and password
-#: libbalsa/server-config.c:154 src/address-book-config.c:774
+#: libbalsa/server-config.c:157 src/address-book-config.c:701
 msgid "_User Name:"
 msgstr "_Erabiltzaile-izena:"
 
-#: libbalsa/server-config.c:158 src/address-book-config.c:778
+#: libbalsa/server-config.c:161 src/address-book-config.c:705
 msgid "_Pass Phrase:"
 msgstr "_Pasaesaldia:"
 
-#: libbalsa/server-config.c:171
+#: libbalsa/server-config.c:174
 msgid "_Advanced"
 msgstr "_Aurreratua"
 
 #. client certificate and passphrase
-#: libbalsa/server-config.c:174
+#: libbalsa/server-config.c:177
 msgid "Server _requires client certificate"
 msgstr "Zerbitzariak _bezero-ziurtagiria behar du"
 
-#: libbalsa/server-config.c:177
+#: libbalsa/server-config.c:180
 msgid "Choose Client Certificate"
 msgstr "Aukeratu bezero-ziurtagiria"
 
-#: libbalsa/server-config.c:178
+#: libbalsa/server-config.c:181
 msgid "Certificate _File:"
 msgstr "Ziurtagiri-_fitxategia:"
 
-#: libbalsa/server-config.c:187
+#: libbalsa/server-config.c:190
 msgid "Certificate _Pass Phrase:"
 msgstr "Ziurtagiri-_pasaesaldia:"
 
-#: libbalsa/server-config.c:405
+#: libbalsa/server-config.c:410
 #, c-format
 msgid "%s over SSL (%sS)"
 msgstr "%s SSL gainean (%sS)"
 
-#: libbalsa/server-config.c:409
+#: libbalsa/server-config.c:414
 msgid "TLS required"
 msgstr "TLS behar da"
 
-#: libbalsa/server-config.c:410
+#: libbalsa/server-config.c:415
 msgid "TLS if possible (not recommended)"
 msgstr "TLS posible bada (ez da gomendatzen)"
 
-#: libbalsa/server-config.c:411
+#: libbalsa/server-config.c:416
 msgid "None (not recommended)"
 msgstr "Bat ere ez (es da gomendatzen)"
 
-#: libbalsa/server-config.c:427
+#: libbalsa/server-config.c:432
 msgid "anonymous access"
 msgstr "sarbide anonimoa"
 
-#: libbalsa/server-config.c:429
+#: libbalsa/server-config.c:434
 msgid "none required"
 msgstr "ez da ezer behar"
 
-#: libbalsa/server-config.c:431 libbalsa/server-config.c:541
+#: libbalsa/server-config.c:436 libbalsa/server-config.c:546
 msgid "user name and pass phrase"
 msgstr "erabiltzaile-izena eta pasaesaldia"
 
-#: libbalsa/server-config.c:433 libbalsa/server-config.c:538
+#: libbalsa/server-config.c:438 libbalsa/server-config.c:543
 msgid "Kerberos (GSSAPI)"
 msgstr "Kerberos (GSSAPI)"
 
-#: libbalsa/server-config.c:528
+#: libbalsa/server-config.c:533
 msgid "yes (SSL/TLS)"
 msgstr "bai (SSL/TLS)"
 
-#: libbalsa/server-config.c:531
+#: libbalsa/server-config.c:536
 msgid "yes (STARTTLS)"
 msgstr "bai (STARTTLS)"
 
-#: libbalsa/server-config.c:534
+#: libbalsa/server-config.c:539
 msgid "no"
 msgstr "ez"
 
-#: libbalsa/server-config.c:544
+#: libbalsa/server-config.c:549
 msgid "none"
 msgstr "bat ere ez"
 
-#: libbalsa/server-config.c:548
+#: libbalsa/server-config.c:553
 #, c-format
 msgid ""
 "Probe results for server %s\n"
@@ -2968,13 +3246,14 @@ msgstr "Probaren emaitzak %s zerbitzarirako\n"
 "• Zifratzea: %s\n"
 "• Autentifikazioa: %s\n"
 
-#: libbalsa/server-config.c:553 src/ab-main.c:814 src/address-book-config.c:264
-#: src/address-book-config.c:376 src/address-book-config.c:417
-#: src/filter-edit-dialog.c:503 src/main-window.c:3997 src/pref-manager.c:3325
+#: libbalsa/server-config.c:558 libbalsa/smtp-server.c:328 src/ab-main.c:817
+#: src/address-book-config.c:330 src/address-book-config.c:441
+#: src/filter-edit-dialog.c:503 src/folder-conf.c:503 src/folder-conf.c:907
+#: src/mailbox-conf.c:355 src/main-window.c:4009 src/pref-manager.c:3310
 msgid "_Apply"
 msgstr "_Aplikatu"
 
-#: libbalsa/server-config.c:560
+#: libbalsa/server-config.c:565
 #, c-format
 msgid "Error probing server %s: %s"
 msgstr "Errorea %s zerbitzaria probatzean: %s"
@@ -2984,16 +3263,22 @@ msgstr "Errorea %s zerbitzaria probatzean: %s"
 msgid "Error displaying server help: %s\n"
 msgstr "Errorea gertatu da zerbitzariaren laguntza bistaratzean: %s\n"
 
-#: libbalsa/smtp-server.c:325
+#: libbalsa/smtp-server.c:328 src/address-book-config.c:334
+#: src/address-book-config.c:444 src/folder-conf.c:503 src/mailbox-conf.c:359
+#: src/pref-manager.c:1995 src/pref-manager.c:2078 src/pref-manager.c:2801
+msgid "_Add"
+msgstr "_Gehitu"
+
+#: libbalsa/smtp-server.c:331
 msgid "SMTP Server"
 msgstr "SMTP zerbitzaria"
 
 #. split large messages
-#: libbalsa/smtp-server.c:347
+#: libbalsa/smtp-server.c:353
 msgid "Sp_lit message larger than"
 msgstr "Zatitu mezuak, hau baino handiagoak badira:"
 
-#: libbalsa/smtp-server.c:353 src/pref-manager.c:2161
+#: libbalsa/smtp-server.c:359 src/pref-manager.c:2143
 msgid "MB"
 msgstr "MB"
 
@@ -3005,7 +3290,7 @@ msgstr "Postontzia itxia dago"
 msgid "Message Source"
 msgstr "Mezu-iturburua"
 
-#: libbalsa/source-viewer.c:228 src/message-window.c:912
+#: libbalsa/source-viewer.c:228 src/message-window.c:927
 #, c-format
 msgid "Error adding from %s: %s\n"
 msgstr "Errorea %s(e)tik gehitzean: %s\n"
@@ -3051,45 +3336,28 @@ msgstr "<b>Ziurtagiri hau baliozkoa da</b>\n"
 "SHA1: %s\n"
 "SHA256: %s"
 
-#: libinit_balsa/assistant_helper.c:177
+#: libinit_balsa/assistant_helper.c:141
 #, c-format
 msgid "The path %s must be relative to the filesystem root (start with /)."
 msgstr "%s bide-izenak fitxategi-sistemaren erroari dagokiona izan behar du (/ ikurrarekin hasi behar du)."
 
-#: libinit_balsa/assistant_helper.c:189
+#: libinit_balsa/assistant_helper.c:147
 #, c-format
-msgid ""
-"Couldn’t create a directory: mkdir() failed on pathname “%s”, with error "
-"“%s”."
-msgstr "Ezin da direktorioa sortu: mkdir() funtzioak huts egin du “%s” bide-izenean, errorea:“%s”."
+msgid "Couldn’t create a directory “%s”: %s"
+msgstr "Ezin izan da “%s” direktorioa sortu: %s"
 
-#: libinit_balsa/assistant_helper.c:201 libinit_balsa/assistant_helper.c:224
-#, c-format
-msgid "The file with pathname “%s” is not a directory."
-msgstr "“%s” bide-izena duen fitxategia ez da direktorioa."
-
-#: libinit_balsa/assistant_helper.c:215
-#, c-format
-msgid "Couldn’t create a directory: mkdir() failed on pathname “%s”."
-msgstr "Ezin da direktorioa sortu: mkdir() funtzioak huts egin du “%s” bide-izenean."
-
-#: libinit_balsa/assistant_init.c:54
+#: libinit_balsa/assistant_init.c:55
 msgid ""
 "This will exit Balsa.\n"
 "Do you really want to do this?"
 msgstr "Agindu horrek Balsatik aterako zaitu.\n"
 "Ziur zaude hori egin nahi duzula?"
 
-#: libinit_balsa/assistant_init.c:84
+#: libinit_balsa/assistant_init.c:86
 msgid "GnomeCard Address Book"
 msgstr "GnomeCard helbide-liburua"
 
-#: libinit_balsa/assistant_init.c:91 libinit_balsa/assistant_init.c:99
-#: src/ab-window.c:243
-msgid "Address Book"
-msgstr "Helbide-liburua"
-
-#: libinit_balsa/assistant_init.c:150
+#: libinit_balsa/assistant_init.c:151
 msgid "Configure Balsa"
 msgstr "Konfiguratu Balsa"
 
@@ -3109,43 +3377,32 @@ msgstr "_Ez"
 msgid "Default Client"
 msgstr "Bezero lehenetsia"
 
-#: libinit_balsa/assistant_page_directory.c:48
+#: libinit_balsa/assistant_page_directory.c:47
 msgid "_Inbox:"
 msgstr "_Sarrerako ontzia:"
 
-#: libinit_balsa/assistant_page_directory.c:48
+#: libinit_balsa/assistant_page_directory.c:47
 msgid "_Outbox:"
 msgstr "_Irteerako ontzia:"
 
-#: libinit_balsa/assistant_page_directory.c:48
+#: libinit_balsa/assistant_page_directory.c:47
 msgid "_Sentbox:"
 msgstr "_Bidalitakoak:"
 
-#: libinit_balsa/assistant_page_directory.c:48
+#: libinit_balsa/assistant_page_directory.c:47
 msgid "_Draftbox:"
 msgstr "_Zirriborroak:"
 
-#: libinit_balsa/assistant_page_directory.c:49
+#: libinit_balsa/assistant_page_directory.c:48
 msgid "_Trash:"
 msgstr "_Zakarrontzia:"
 
 #: libinit_balsa/assistant_page_directory.c:83
 #, c-format
-msgid ""
-"The pathname “%s” must be specified canonically — it must start with a “/”."
-msgstr "\"%s\" bide-izena arauen arabera zehaztu behar da. Honela hasi behar du: “/”."
+msgid "Could not create mailbox at path “%s”."
+msgstr "Ezin da postontzia sortu “%s” bide-izenean."
 
-#: libinit_balsa/assistant_page_directory.c:123
-#, c-format
-msgid "Could not create mailbox at path “%s”\n"
-msgstr "Ezin da postontzia sortu “%s” bide-izenean\n"
-
-#: libinit_balsa/assistant_page_directory.c:161
-#, c-format
-msgid "The mailbox “%s” does not appear to be valid."
-msgstr "“%s” postontziak ez dirudi baliozkoa denik."
-
-#: libinit_balsa/assistant_page_directory.c:195
+#: libinit_balsa/assistant_page_directory.c:115
 #, c-format
 msgid ""
 "Problem verifying path “%s”:\n"
@@ -3153,17 +3410,17 @@ msgid ""
 msgstr "Arazoa “%s” bide-izena egiaztatzean:\n"
 "%s"
 
-#: libinit_balsa/assistant_page_directory.c:229
+#: libinit_balsa/assistant_page_directory.c:149
 msgid "_Verify locations"
 msgstr "_Egiaztatu kokalekuak"
 
-#: libinit_balsa/assistant_page_directory.c:263
+#: libinit_balsa/assistant_page_directory.c:181
 msgid ""
 "Please verify the locations of your default mail files. These will be "
 "created if necessary."
 msgstr "Egiaztatu zure posta-fitxategien kokaleku lehenetsia. Beharrezkoa bada, sortu egingo da."
 
-#: libinit_balsa/assistant_page_directory.c:328
+#: libinit_balsa/assistant_page_directory.c:240
 msgid "Mail Files"
 msgstr "Posta-fitxategiak"
 
@@ -3198,35 +3455,35 @@ msgstr "Bai, gogoratu"
 msgid "No, type it in every time"
 msgstr "Ez, idatzi aldiro"
 
-#: libinit_balsa/assistant_page_server.c:91
+#: libinit_balsa/assistant_page_server.c:93
 msgid "_Type of mail server:"
 msgstr "_Posta-zerbitzari mota:"
 
-#: libinit_balsa/assistant_page_server.c:96
+#: libinit_balsa/assistant_page_server.c:98
 msgid "Name of mail server for incoming _mail:"
 msgstr "Mezuak hartzeko posta-zerbitzariaren izena:"
 
-#: libinit_balsa/assistant_page_server.c:100
+#: libinit_balsa/assistant_page_server.c:102
 msgid "Your email _login name:"
 msgstr "Posta-saioa hasteko izena:"
 
-#: libinit_balsa/assistant_page_server.c:103
+#: libinit_balsa/assistant_page_server.c:105
 msgid "Your _password:"
 msgstr "Pasahitza:"
 
-#: libinit_balsa/assistant_page_server.c:110
+#: libinit_balsa/assistant_page_server.c:112
 msgid "_SMTP Server:"
 msgstr "_SMTP zerbitzaria:"
 
-#: libinit_balsa/assistant_page_server.c:114
+#: libinit_balsa/assistant_page_server.c:116
 msgid "_Remember your password:"
 msgstr "_Gogoratu pasahitza:"
 
-#: libinit_balsa/assistant_page_server.c:147
+#: libinit_balsa/assistant_page_server.c:149
 msgid "Server Settings"
 msgstr "Zerbitzariaren ezarpenak"
 
-#: libinit_balsa/assistant_page_user.c:55
+#: libinit_balsa/assistant_page_user.c:54
 msgid ""
 "The following settings are also needed (and you can find them later, if need "
 "be, in the Email application in the “Edit ⏵ Preferences ⏵ Identities…” menu "
@@ -3234,27 +3491,27 @@ msgid ""
 msgstr "Hurrengo ezarpenak ere beharrezkoak dira (eta geroago ere aldatu daitezke, beharrezkoa bada, “Editatu ⏵ Hobespenak ⏵ Identitateak…” menuan)"
 
 #. 2.1
-#: libinit_balsa/assistant_page_user.c:81
+#: libinit_balsa/assistant_page_user.c:82
 msgid "Your real _name:"
 msgstr "Benetako _izena:"
 
-#: libinit_balsa/assistant_page_user.c:86
+#: libinit_balsa/assistant_page_user.c:87
 msgid "Your _email address for this email account:"
 msgstr "Zure posta _elektronikoko helbidea kontu honetarako:"
 
-#: libinit_balsa/assistant_page_user.c:90
+#: libinit_balsa/assistant_page_user.c:91
 msgid "_Local mail directory:"
 msgstr "_Posta-direktorio lokala:"
 
-#: libinit_balsa/assistant_page_user.c:110
+#: libinit_balsa/assistant_page_user.c:111
 msgid "User Settings"
 msgstr "Erabiltzailearen ezarpenak"
 
-#: libinit_balsa/assistant_page_user.c:154
+#: libinit_balsa/assistant_page_user.c:155
 msgid "Default Identity"
 msgstr "Identitate lehenetsia"
 
-#: libinit_balsa/assistant_page_user.c:179
+#: libinit_balsa/assistant_page_user.c:180
 #, c-format
 msgid ""
 "Local Mail Problem\n"
@@ -3283,10 +3540,12 @@ msgstr "Posta-mezuak bidali eta jaso ahal izan baino lehen:\n"
 "• edo zure sarearen administratzaileak (lantokian/ikastetxean...) zure gailua sareari konektatu behar izan du."
 
 #: libnetclient/net-client.c:104 libnetclient/net-client.c:145
+#, c-format
 msgid "network client is already connected"
 msgstr "sare-bezeroa dagoeneko konektatuta dago"
 
 #: libnetclient/net-client.c:265 libnetclient/net-client.c:311
+#, c-format
 msgid "network client is not connected"
 msgstr "sare-bezeroa ez dago konektatuta"
 
@@ -3296,10 +3555,12 @@ msgid "reply length %lu exceeds the maximum allowed length %lu"
 msgstr "erantzunaren luzerak (%lu) onartutako %lu gehieneko luzera gainditu du"
 
 #: libnetclient/net-client.c:292
+#, c-format
 msgid "connection lost"
 msgstr "konexioa galdu da"
 
 #: libnetclient/net-client.c:344
+#, c-format
 msgid "line too long"
 msgstr "lerro luzeegia"
 
@@ -3324,14 +3585,17 @@ msgid "error loading key: %s"
 msgstr "errorea gakoa kargatzean: %s"
 
 #: libnetclient/net-client.c:535 libnetclient/net-client.c:574
+#, c-format
 msgid "not connected"
 msgstr "ez konektatua"
 
 #: libnetclient/net-client.c:537
+#, c-format
 msgid "connection is already encrypted"
 msgstr "konexioa zifratuta dago jadanik"
 
 #: libnetclient/net-client.c:576
+#, c-format
 msgid "connection is already compressed"
 msgstr "konexioa konprimatuta dago jadanik"
 
@@ -3348,6 +3612,7 @@ msgid "bad server reply: %s"
 msgstr "zerbitzari-erantzun okerra: %s"
 
 #: libnetclient/net-client-pop.c:375
+#, c-format
 msgid "bad server reply"
 msgstr "zerbitzari-erantzun okerra"
 
@@ -3357,18 +3622,22 @@ msgid "error: %s"
 msgstr "errorea: %s"
 
 #: libnetclient/net-client-pop.c:549
+#, c-format
 msgid "error"
 msgstr "errorea"
 
 #: libnetclient/net-client-pop.c:612 libnetclient/net-client-smtp.c:509
+#, c-format
 msgid "no suitable authentication mechanism"
 msgstr "ez dago autentifikazio-mekanismo egokirik"
 
 #: libnetclient/net-client-pop.c:620 libnetclient/net-client-smtp.c:514
+#, c-format
 msgid "user name required"
 msgstr "erabiltzaile-izena behar da"
 
 #: libnetclient/net-client-pop.c:629 libnetclient/net-client-smtp.c:523
+#, c-format
 msgid "user name and password required"
 msgstr "erabiltzaile-izena eta pasahitza behar dira"
 
@@ -3378,6 +3647,7 @@ msgid "the server %s does not offer the SMTP service at port 465, 587 or 25"
 msgstr "%s zerbitzariak ez du SMTP zerbitzurik eskaintzen 465, 587 edo 25 ataketan"
 
 #: libnetclient/net-client-smtp.c:270
+#, c-format
 msgid "remote server does not support STARTTLS"
 msgstr "urruneko zerbitzariak ez du onartzen STARTTLS"
 
@@ -3420,6 +3690,7 @@ msgid "malformed GSS security token: %s"
 msgstr "gaizki osatutako GSS segurtasun-tokena: %s"
 
 #: libnetclient/net-client-utils.c:301
+#, c-format
 msgid "malformed GSS security token"
 msgstr "gaizki osatutako GSS segurtasun-tokena"
 
@@ -3437,27 +3708,27 @@ msgstr "%u errore-kode ezezaguna:%u"
 msgid " address book: "
 msgstr " helbide-liburua: "
 
-#: src/ab-main.c:709
+#: src/ab-main.c:712
 msgid "_Name"
 msgstr "_Izena"
 
-#: src/ab-main.c:725
+#: src/ab-main.c:728
 msgid "_Address"
 msgstr "_Helbidea"
 
-#: src/ab-main.c:850
+#: src/ab-main.c:853
 msgid "F_ilter:"
 msgstr "I_ragazkia:"
 
-#: src/ab-main.c:950
+#: src/ab-main.c:953
 msgid "Browse"
 msgstr "Arakatu"
 
-#: src/ab-main.c:965 src/toolbar-factory.c:155
+#: src/ab-main.c:968 src/toolbar-factory.c:156
 msgid "Edit"
 msgstr "Editatu"
 
-#: src/ab-main.c:1095
+#: src/ab-main.c:1094
 msgid "Balsa Address Book"
 msgstr "Balsa helbide-liburua"
 
@@ -3516,500 +3787,487 @@ msgid ""
 msgstr "Errorea “%s” helbide-liburua irekitzean:\n"
 "%s"
 
-#: src/address-book-config.c:188
+#: src/address-book-config.c:268
 msgid "Suggest complete addresses:"
 msgstr "Proposatu helbide osoa:"
 
-#: src/address-book-config.c:193
+#: src/address-book-config.c:273
 msgid "as I type"
 msgstr "idatzi ahala"
 
-#: src/address-book-config.c:201
+#: src/address-book-config.c:282
 msgid "when I hit the Escape key"
 msgstr "Ihes tekla sakatzean"
 
-#: src/address-book-config.c:263 src/address-book-config.c:375
+#: src/address-book-config.c:329 src/address-book-config.c:440
 #, c-format
 msgid "Modify %s Address Book"
 msgstr "Aldatu %s helbide-liburua"
 
-#: src/address-book-config.c:267 src/address-book-config.c:378
+#: src/address-book-config.c:333 src/address-book-config.c:443
 #, c-format
 msgid "Add %s Address Book"
 msgstr "Gehitu %s helbide-liburua"
 
-#: src/address-book-config.c:268 src/address-book-config.c:379
-#: src/address-book-config.c:421 src/mailbox-conf.c:359 src/pref-manager.c:2013
-#: src/pref-manager.c:2096 src/pref-manager.c:2819
-msgid "_Add"
-msgstr "_Gehitu"
-
-#. mailbox name
-#. may be NULL
-#. mailbox name
-#. may be NULL
-#. address book name
-#: src/address-book-config.c:287 src/address-book-config.c:438
-#: src/address-book-config.c:494 src/address-book-config.c:573
-#: src/address-book-config.c:642 src/address-book-config.c:766
+#: src/address-book-config.c:352 src/address-book-config.c:466
 msgid "A_ddress Book Name:"
 msgstr "_Helbide-liburuaren izena:"
 
-#: src/address-book-config.c:416
-msgid "Modify Osmo Address Book"
-msgstr "Aldatu Osmo helbide-liburua"
-
-#: src/address-book-config.c:420
-msgid "Add Osmo Address Book"
-msgstr "Gehitu Osmo helbide-liburua"
-
-#: src/address-book-config.c:503
+#: src/address-book-config.c:499
 msgid "Load program location:"
 msgstr "Kargatze-programaren kokalekua:"
 
-#: src/address-book-config.c:508
+#: src/address-book-config.c:504
 msgid "Select load program for address book"
 msgstr "Hautatu helbide-liburuaren kargatze-programa"
 
-#: src/address-book-config.c:519
+#: src/address-book-config.c:514
 msgid "Save program location:"
 msgstr "Gordetze-programaren kokalekua:"
 
-#: src/address-book-config.c:524
+#: src/address-book-config.c:519
 msgid "Select save program for address book"
 msgstr "Hautatu helbide-liburuaren gordetze-programa"
 
-#: src/address-book-config.c:580
+#: src/address-book-config.c:558
 msgid "_LDAP Server URI"
 msgstr "_LDAP zerbitzariaren URIa"
 
-#: src/address-book-config.c:585
+#: src/address-book-config.c:563
 msgid "Base Domain _Name"
 msgstr "Oinarrizko domeinuaren _izena"
 
-#: src/address-book-config.c:590
+#: src/address-book-config.c:568
 msgid "_User Name (Bind DN)"
 msgstr "_Erabiltzaile-izena (Bind DN)"
 
-#: src/address-book-config.c:595
+#: src/address-book-config.c:573
 msgid "_Password"
 msgstr "_Pasahitza"
 
-#: src/address-book-config.c:601
+#: src/address-book-config.c:579
 msgid "_User Address Book DN"
 msgstr "_Erabiltzailearen helbide-liburua (DN)"
 
-#: src/address-book-config.c:607
+#: src/address-book-config.c:585
 msgid "Enable _TLS"
 msgstr "Gaitu _TLS"
 
-#: src/address-book-config.c:646 src/address-book-config.c:1165
+#: src/address-book-config.c:609 src/address-book-config.c:1091
 msgid "GPE Address Book"
 msgstr "GPE helbide-liburua"
 
-#: src/address-book-config.c:711
+#: src/address-book-config.c:640
 msgid "DNS service record not found"
 msgstr "Ez da aurkitu DNS zerbitzuaren erregistroa"
 
-#: src/address-book-config.c:712
+#: src/address-book-config.c:641
 #, c-format
 msgid ""
 "No DNS service record for the domain “%s” and service “carddavs” found. "
 "Please enter the “https://” URI manually."
 msgstr "Ez dago DNS zerbitzuaren erregistrorik “%s” domeinurako eta “carddavs” zerbitzurako. Sartu “https://” URIa eskuz."
 
-#: src/address-book-config.c:716
+#: src/address-book-config.c:645
 msgid "Authorization failed"
 msgstr "Autorizazioak huts egin du"
 
-#: src/address-book-config.c:717
+#: src/address-book-config.c:646
 #, c-format
 msgid ""
 "The server rejected the authorization for “%s”. Please check the user name "
 "and the pass phrase"
 msgstr "Zerbitzariak “%s” erabiltzailearen baimena baztertu du. Egiaztatu erabiltzaile-izena eta pasaesaldia."
 
-#: src/address-book-config.c:721
+#: src/address-book-config.c:650
 msgid "Error"
 msgstr "Errorea"
 
-#: src/address-book-config.c:770
+#: src/address-book-config.c:697
 msgid "D_omain or URL:"
 msgstr "D_omeinua edo URLa:"
 
-#: src/address-book-config.c:789
+#: src/address-book-config.c:716
 msgid "_CardDAV address book name:"
 msgstr "_CardDAV helbide-liburuaren izena:"
 
-#: src/address-book-config.c:798
+#: src/address-book-config.c:726
 msgid "_Refresh period:"
 msgstr "_Freskatze-tartea:"
 
-#: src/address-book-config.c:805 src/pref-manager.c:2137
-#: src/pref-manager.c:2308 src/pref-manager.c:2952 src/pref-manager.c:3006
+#: src/address-book-config.c:733 src/pref-manager.c:2119
+#: src/pref-manager.c:2290 src/pref-manager.c:2934 src/pref-manager.c:2991
 msgid "minutes"
 msgstr "minutuan behin"
 
-#: src/address-book-config.c:808
+#: src/address-book-config.c:737
 msgid "Force _Multiget for non-standard server"
 msgstr "Behartu _Multiget estandarrak ez diren zerbitzarietan"
 
-#: src/address-book-config.c:836 src/main-window.c:1049 src/main-window.c:4120
+#: src/address-book-config.c:760 src/main-window.c:1050 src/main-window.c:4132
 #, c-format
 msgid "Error displaying help: %s\n"
 msgstr "Errorea gertatu da laguntza bistaratzean: %s\n"
 
-#: src/address-book-config.c:1141
+#: src/address-book-config.c:1067
 msgid "vCard Address Book (GnomeCard)"
 msgstr "VCard helbide-liburua (GnomeCard)"
 
-#: src/address-book-config.c:1147
+#: src/address-book-config.c:1073
 msgid "External query (a program)"
 msgstr "Kanpoko kontsulta (programa bat)"
 
-#: src/address-book-config.c:1152
+#: src/address-book-config.c:1078
 msgid "LDIF Address Book"
 msgstr "LDIF helbide-liburua"
 
-#: src/address-book-config.c:1158
+#: src/address-book-config.c:1084
 msgid "LDAP Address Book"
 msgstr "LDAP helbide-liburua"
 
-#: src/address-book-config.c:1172
+#: src/address-book-config.c:1098
 msgid "Osmo Address Book"
 msgstr "Osmo helbide-liburua"
 
-#: src/address-book-config.c:1179
+#: src/address-book-config.c:1105
 msgid "CardDAV Address Book"
 msgstr "CardDAV helbide-liburua"
 
-#: src/balsa-app.c:56 src/balsa-app.c:136
+#: src/balsa-app.c:55 src/balsa-app.c:142
 msgid "_Remember password in Secret Service"
 msgstr "_Gogoratu pasahitza zerbitzu sekretuan"
 
-#: src/balsa-app.c:59 src/balsa-app.c:139
+#: src/balsa-app.c:56 src/balsa-app.c:143
 msgid "_Remember password"
 msgstr "_Gogoratu pasahitza"
 
-#: src/balsa-app.c:75 src/balsa-app.c:144
+#. Translators: #1 Certificate CN, #2 user name; #3 protocol (imap, etc); #4 server name
+#: src/balsa-app.c:79 src/balsa-app.c:149
 #, c-format
 msgid ""
 "Password to unlock the user certificate\n"
 "%s\n"
-"for %s@%s (%s)"
-msgstr "%s erabiltzaile-ziurtagiria honetarako: %s@%s (%s)\n"
-"desblokeatzeko pasahitza"
+"for user %s, protocol “%s”, server “%s”"
+msgstr "%s erabiltzaile-ziurtagiria desblokeatzeko pasahitza\n"
+"%s erabiltzailerako, “%s” protokolorako eta “%s” zerbitzarirako"
 
-#: src/balsa-app.c:80 src/balsa-app.c:148
+#. Translators: #1 user name; #2 protocol (imap, etc); #3 server name
+#: src/balsa-app.c:84 src/balsa-app.c:154
 #, c-format
-msgid "Password for %s@%s (%s)"
-msgstr "Pasahitza honetarako: %s@%s (%s)"
+msgid "Password for user %s, protocol “%s”, server “%s”"
+msgstr "%s erabiltzailerako, “%s” protokolorako eta “%s” zerbitzarirako pasahitza"
 
-#: src/balsa-app.c:86 src/balsa-app.c:88 src/balsa-app.c:152
+#. for some strange reason, the following property strings are not displayed when they are
+#. * added to the call above - no idea why
+#: src/balsa-app.c:90 src/balsa-app.c:100 src/balsa-app.c:159
 msgid "Password needed"
 msgstr "Pasahitza behar da"
 
-#: src/balsa-app.c:169
+#: src/balsa-app.c:176
 msgid "Password:"
 msgstr "Pasahitza:"
 
-#: src/balsa-app.c:538
+#: src/balsa-app.c:555
 #, c-format
 msgid "Couldn’t open mailbox “%s”"
 msgstr "Ezin da “%s” postontzia ireki"
 
-#: src/balsa-index.c:441 src/pref-manager.c:221
+#: src/balsa-index.c:441 src/pref-manager.c:210
 msgid "Date"
 msgstr "Data"
 
-#: src/balsa-index.c:1714
+#: src/balsa-index.c:1717
 #, c-format
 msgid "Reply to Group: %d message is not from a mailing list."
 msgid_plural "Reply to Group: %d messages are not from a mailing list."
 msgstr[0] "Erantzun taldeari: mezu %d ez da posta-zerrenda batekoa."
 msgstr[1] "Erantzun taldeari: %d mezu ez dira posta-zerrenda batekoa."
 
-#: src/balsa-index.c:1815
+#: src/balsa-index.c:1816
 #, c-format
 msgid "Move to Trash failed: %s"
 msgstr "Huts egin du zakarrontzira botatzean: %s"
 
-#: src/balsa-index.c:1979 ui/main-window.ui:390 ui/message-window.ui:116
+#: src/balsa-index.c:1980 ui/main-window.ui:390 ui/message-window.ui:116
 msgid "_Reply…"
 msgstr "_Erantzun…"
 
-#: src/balsa-index.c:1981
+#: src/balsa-index.c:1982
 msgid "Reply To _All…"
 msgstr "Erantzun g_uztiei…"
 
-#: src/balsa-index.c:1983
+#: src/balsa-index.c:1984
 msgid "Reply To _Group…"
 msgstr "Erantzun _taldeari…"
 
-#: src/balsa-index.c:1985 ui/main-window.ui:408 ui/message-window.ui:134
+#: src/balsa-index.c:1986 ui/main-window.ui:413 ui/message-window.ui:139
 msgid "_Forward Attached…"
 msgstr "_Birbidali eranskin gisa…"
 
-#: src/balsa-index.c:1987 ui/main-window.ui:414 ui/message-window.ui:140
+#: src/balsa-index.c:1988 ui/main-window.ui:419 ui/message-window.ui:145
 msgid "Forward _Inline…"
 msgstr "B_irbidali barnean…"
 
-#: src/balsa-index.c:1989 ui/main-window.ui:421
+#: src/balsa-index.c:1990
+msgid "_New to Sender…"
+msgstr "Be_rria bidaltzaileari…"
+
+#: src/balsa-index.c:1992 ui/main-window.ui:426
 msgid "_Pipe through…"
 msgstr "_Pasarazi hemendik…"
 
-#: src/balsa-index.c:1991 ui/main-window.ui:507
+#: src/balsa-index.c:1994 ui/main-window.ui:512
 msgid "_Store Address…"
 msgstr "_Gorde helbidea…"
 
-#: src/balsa-index.c:2009
+#: src/balsa-index.c:2012
 msgid "_Undelete"
 msgstr "_Desezabatu"
 
-#: src/balsa-index.c:2013
+#: src/balsa-index.c:2016
 msgid "Move To _Trash"
 msgstr "Bota _zakarrontzira"
 
-#: src/balsa-index.c:2017
+#: src/balsa-index.c:2020
 msgid "T_oggle"
 msgstr "T_xandakatu"
 
-#: src/balsa-index.c:2020 ui/main-window.ui:308 ui/main-window.ui:482
+#: src/balsa-index.c:2023 ui/main-window.ui:308 ui/main-window.ui:487
 msgid "_Flagged"
 msgstr "_Bandera du"
 
-#: src/balsa-index.c:2023
+#: src/balsa-index.c:2026
 msgid "_Unread"
 msgstr "Irakurri _gabea"
 
-#: src/balsa-index.c:2031
+#: src/balsa-index.c:2034
 msgid "_Move to"
 msgstr "_Eraman hona:"
 
-#: src/balsa-index.c:2038
+#: src/balsa-index.c:2041
 msgid "_View Source"
 msgstr "_Ikusi iturburua"
 
-#: src/balsa-index.c:2265
+#: src/balsa-index.c:2268
 #, c-format
 msgid "Failed to copy %d message to mailbox “%s”: %s"
 msgid_plural "Failed to copy %d messages to mailbox “%s”: %s"
 msgstr[0] "Huts egin du mezu %d “%s” postontzian kopiatzeak: %s"
 msgstr[1] "Huts egin du %d mezu “%s” postontzian kopiatzeak: %s"
 
-#: src/balsa-index.c:2277
+#: src/balsa-index.c:2280
 #, c-format
 msgid "Copied to “%s”."
 msgstr "“%s” postontzian kopiatu da."
 
-#: src/balsa-index.c:2278
+#: src/balsa-index.c:2281
 #, c-format
 msgid "Moved to “%s”."
 msgstr "“%s” postontzira lekuz aldatu da."
 
-#: src/balsa-index.c:2369
+#: src/balsa-index.c:2372
 #, c-format
 msgid "Committing mailbox %s failed."
 msgstr "Huts egin du %s postontzia esleitzeak."
 
-#: src/balsa-index.c:2478
+#: src/balsa-index.c:2481
 #, c-format
 msgid "Cannot process the message: %s"
 msgstr "Ezin da mezua prozesatu: %s"
 
-#: src/balsa-index.c:2593
+#: src/balsa-index.c:2596
 #, c-format
 msgid "Cannot access message %u to pass to %s"
 msgstr "Ezin izan da %u mezua atzitu %s-(r)i bidaltzeko"
 
-#: src/balsa-index.c:2620
+#: src/balsa-index.c:2623
 #, c-format
 msgid "Cannot read message %u to pass to %s"
 msgstr "Ezin izan da %u mezua irakurri %s-(r)i bidaltzeko"
 
-#: src/balsa-index.c:2791
+#: src/balsa-index.c:2794
 msgid "Pipe message through a program"
 msgstr "Pasarazi mezua programa batetik"
 
-#: src/balsa-index.c:2795
+#: src/balsa-index.c:2798
 msgid "_Run"
 msgstr "_Exekutatu"
 
-#: src/balsa-index.c:2804
+#: src/balsa-index.c:2807
 msgid "Specify the program to run:"
 msgstr "Zehaztu exekutatu nahi duzun programa:"
 
-#: src/balsa-mblist.c:1733
+#: src/balsa-mblist.c:1732
 msgid "_Other…"
 msgstr "_Bestelakoak…"
 
-#: src/balsa-mblist.c:1890
+#: src/balsa-mblist.c:1889
 msgid "Choose destination folder"
 msgstr "Aukeratu helburuko karpeta"
 
-#: src/balsa-mblist.c:2088
+#: src/balsa-mblist.c:2087
 msgid "Other…"
 msgstr "Bestelakoa…"
 
-#: src/balsa-message.c:260
+#: src/balsa-message.c:261
 msgid "Select message part to display"
 msgstr "Hautatu bistaratu nahi duzun mezu zatia"
 
-#: src/balsa-message.c:312
+#: src/balsa-message.c:313
 msgid "Wrapped"
 msgstr "Doituta"
 
-#: src/balsa-message.c:316
+#: src/balsa-message.c:317
 msgid "Not found"
 msgstr "Ez da aurkitu"
 
-#: src/balsa-message.c:558
+#: src/balsa-message.c:559
 msgid "Find:"
 msgstr "Bilatu:"
 
-#: src/balsa-message.c:574 src/toolbar-factory.c:124
+#: src/balsa-message.c:575 src/toolbar-factory.c:125
 msgid "Previous"
 msgstr "Aurrekoa"
 
-#: src/balsa-message.c:581 src/toolbar-factory.c:125
+#: src/balsa-message.c:582 src/toolbar-factory.c:126
 msgid "Next"
 msgstr "Hurrengoa"
 
-#: src/balsa-message.c:686
+#: src/balsa-message.c:687
 msgid "Content"
 msgstr "Edukia"
 
-#: src/balsa-message.c:781
+#: src/balsa-message.c:782
 msgid "Message parts"
 msgstr "Mezu zatiak"
 
-#: src/balsa-message.c:974
+#: src/balsa-message.c:975
 msgid "Save selected as…"
 msgstr "Gorde hautatutakoa honela…"
 
-#: src/balsa-message.c:980
+#: src/balsa-message.c:981
 msgid "Save selected to folder…"
 msgstr "Gorde hautatutakoa karpetan…"
 
-#: src/balsa-message.c:987
+#: src/balsa-message.c:988
 msgid "Save selected to folder and browse…"
 msgstr "Gorde hautatutakoa karpetan eta nabigatu…"
 
-#: src/balsa-message.c:1091
+#: src/balsa-message.c:1092
 msgid "(No sender)"
 msgstr "(Bidaltzailerik ez)"
 
-#: src/balsa-message.c:1146 src/balsa-message.c:1158
+#: src/balsa-message.c:1147 src/balsa-message.c:1159
 #, c-format
 msgid "Could not access message %u in mailbox “%s”."
 msgstr "Ezin da %u mezua atzitu “%s” postontzitik."
 
-#: src/balsa-message.c:1211 src/main.c:528
+#: src/balsa-message.c:1217 src/main.c:542
 #, c-format
 msgid "Autocrypt error: %s"
 msgstr "Autocrypt errorea: %s"
 
-#: src/balsa-message.c:1345
+#: src/balsa-message.c:1351
 msgid "mixed parts"
 msgstr "zati nahasiak"
 
-#: src/balsa-message.c:1347
+#: src/balsa-message.c:1353
 msgid "alternative parts"
 msgstr "ordezko zatiak"
 
-#: src/balsa-message.c:1349
+#: src/balsa-message.c:1355
 msgid "signed parts"
 msgstr "zati sinatuak"
 
-#: src/balsa-message.c:1351
+#: src/balsa-message.c:1357
 msgid "encrypted parts"
 msgstr "zati zifratuak"
 
-#: src/balsa-message.c:1353
+#: src/balsa-message.c:1359
 msgid "RFC822 message"
 msgstr "RFC822 mezua"
 
-#: src/balsa-message.c:1355
+#: src/balsa-message.c:1361
 #, c-format
 msgid "“%s” parts"
 msgstr "“%s” zatia"
 
-#: src/balsa-message.c:1403
+#: src/balsa-message.c:1409
 msgid "force inline for all parts"
 msgstr "derrigortu lineako modua zati guztietan"
 
-#: src/balsa-message.c:1446
+#: src/balsa-message.c:1452
 #, c-format
 msgid "RFC822 message (from %s, subject “%s”)"
 msgstr "RFC822 mezua (bidaltzailea: %s, gaia: “%s”)"
 
-#: src/balsa-message.c:1458
+#: src/balsa-message.c:1464
 msgid "complete message"
 msgstr "osatu mezua"
 
-#: src/balsa-message.c:1475
+#: src/balsa-message.c:1481
 #, c-format
 msgid "part %s: %s (file %s)"
 msgstr "%s zatia:%s (%s fitxategia)"
 
-#: src/balsa-message.c:1486
+#: src/balsa-message.c:1492
 #, c-format
 msgid "part %s: %s"
 msgstr "%s zatia: %s"
 
-#: src/balsa-message.c:1500
+#: src/balsa-message.c:1506
 msgid "encrypted: "
 msgstr "zifratuta: "
 
-#: src/balsa-message.c:1640
+#: src/balsa-message.c:1646
 #, c-format
 msgid "Reading embedded message failed: %s"
 msgstr "Huts egin du kapsulatutako mezua irakurtzean: %s"
 
-#: src/balsa-message.c:1648
+#: src/balsa-message.c:1654
 #, c-format
 msgid "Appending message to %s failed: %s"
 msgstr "Huts egin du mezua %s-(r)i eranstean: %s"
 
-#: src/balsa-message.c:1677
+#: src/balsa-message.c:1683
 msgid "_Save…"
 msgstr "_Gorde…"
 
-#: src/balsa-message.c:1686 src/balsa-mime-widget-message.c:458
+#: src/balsa-message.c:1692 src/balsa-mime-widget-message.c:461
 msgid "_Copy to folder…"
 msgstr "K_opiatu karpeta honetan…"
 
 #. Translators: save to folder and open the folder in standard file manager app
-#: src/balsa-message.c:1697
+#: src/balsa-message.c:1703
 msgid "Save and open folder…"
 msgstr "Gorde eta ireki karpeta…"
 
-#: src/balsa-message.c:1783
+#: src/balsa-message.c:1789
 msgid "Select folder for saving selected parts"
 msgstr "Hautatu karpeta, hautatutako zatiak gordetzeko"
 
-#: src/balsa-message.c:1848
+#: src/balsa-message.c:1854
 #, c-format
 msgid "%s message part"
 msgstr "%s mezu zatia"
 
-#: src/balsa-message.c:1869 src/balsa-message.c:1907
+#: src/balsa-message.c:1875 src/balsa-message.c:1913
 #: src/balsa-mime-widget-callbacks.c:175
 #, c-format
 msgid "Could not save %s: %s"
 msgstr "ezin izan da %s gorde: %s"
 
-#: src/balsa-message.c:1917 src/balsa-mime-widget-callbacks.c:180
+#: src/balsa-message.c:1923 src/balsa-mime-widget-callbacks.c:180
 #, c-format
 msgid "Empty part was not saved to %s"
 msgstr "Hutsik dagoen zatia ez da gorde hemen: %s"
 
-#: src/balsa-message.c:2584 src/balsa-message.c:2726
+#: src/balsa-message.c:2590 src/balsa-message.c:2732
 #, c-format
 msgid "Sending the disposition notification failed: %s"
 msgstr "Huts egin du banaketa-jakinarazpena bidaltzean: %s"
 
-#: src/balsa-message.c:2684
+#: src/balsa-message.c:2690
 #, c-format
 msgid ""
 "The sender of this mail, %s, requested \n"
@@ -4019,11 +4277,11 @@ msgstr "Mezu hori bidali duenak (%s) eskatu du\n"
 "mezuen banaketa-jakinarazpena (MDN) bidaltzeko honi: “%s”.\n"
 "Jakinarazpena bidali nahi diozu?"
 
-#: src/balsa-message.c:2691
+#: src/balsa-message.c:2697
 msgid "Reply to MDN?"
 msgstr "Erantzun MDNri?"
 
-#: src/balsa-message.c:2901
+#: src/balsa-message.c:2907
 msgid ""
 "The decryption cannot be performed because this message is displayed more "
 "than once.\n"
@@ -4031,63 +4289,63 @@ msgid ""
 msgstr "Ezin izan da mezu hori deszifratu, behin baino gehiagotan bistaratua dagoelako.\n"
 "Itxi mezu horren beste instantziak, eta saiatu berriz."
 
-#: src/balsa-message.c:2922 src/balsa-message.c:3007 src/balsa-message.c:3133
+#: src/balsa-message.c:2928 src/balsa-message.c:3011 src/balsa-message.c:3137
 #, c-format
 msgid "Parsing a message part failed: %s"
 msgstr "Huts egin du mezu zati bat analizatzean: %s"
 
-#: src/balsa-message.c:2923 src/balsa-message.c:3008 src/balsa-message.c:3134
+#: src/balsa-message.c:2929 src/balsa-message.c:3012 src/balsa-message.c:3138
 msgid "Possible disk space problem."
 msgstr "Litekeena da diskoko lekuarekin arazoa izatea."
 
-#: src/balsa-message.c:2937
+#: src/balsa-message.c:2943
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains an encrypted part, but its "
 "structure is invalid."
 msgstr "%s bidaltzailearen mezuaren (gaia: “%s”) zati bat zifratuta dago, baina haren egitura ez da baliozkoa."
 
-#: src/balsa-message.c:2945
+#: src/balsa-message.c:2951
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains a PGP encrypted part, but "
 "this crypto protocol is not available."
 msgstr "%s bidaltzailearen mezuaren (gaia: “%s”) zati bat PGPrekin zifratutako zati bat du, baina zifratze-protokolo hori ez dago erabilgarri."
 
-#: src/balsa-message.c:2958
+#: src/balsa-message.c:2963
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains a S/MIME encrypted part, "
 "but this crypto protocol is not available."
 msgstr "%s bidaltzailearen mezuaren (gaia: “%s”) zati bat S/MIMErekin zifratua da, baina zifratze-protokolo hori ez dago erabilgarri."
 
-#: src/balsa-message.c:3025
+#: src/balsa-message.c:3029
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains a signed part, but its "
 "structure is invalid. The signature, if there is any, cannot be checked."
 msgstr "%s bidaltzailearen mezuaren (gaia: “%s”) zati bat sinatua dago, baina haren egitura ez da baliozkoa. Sinadura, baldin badago, ezin da egiaztatu."
 
-#: src/balsa-message.c:3038
+#: src/balsa-message.c:3042
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains a %s signed part, but this "
 "crypto protocol is not available."
 msgstr "%s bidaltzailearen mezuaren (gaia: “%s”) zati bat %s bidez sinatua dago, baina zifratze-protokolo hori ez dago erabilgarri."
 
-#: src/balsa-message.c:3041
+#: src/balsa-message.c:3045
 msgid "PGP"
 msgstr "PGP"
 
-#: src/balsa-message.c:3070
+#: src/balsa-message.c:3074
 msgid "Detected a good signature with insufficient validity"
 msgstr "Sinadura zuzen bat aurkitu da, baina baliozkotasuna ez da nahikoa"
 
-#: src/balsa-message.c:3075 src/balsa-message.c:3200
+#: src/balsa-message.c:3079 src/balsa-message.c:3202
 msgid "Detected a good signature with insufficient validity/trust"
 msgstr "Sinadura zuzen bat aurkitu da, baina baliozkotasuna edo fidagarritasuna ez da nahikoa"
 
-#: src/balsa-message.c:3085 src/balsa-message.c:3209
+#: src/balsa-message.c:3089 src/balsa-message.c:3211
 #, c-format
 msgid ""
 "Checking the signature of the message sent by %s with subject “%s” "
@@ -4096,31 +4354,31 @@ msgid ""
 msgstr "%s erabiltzaileak “%s” gaiarekin bidali duen mezuaren sinadura egiaztatzeak honakoa itzuli du:\n"
 "%s"
 
-#: src/balsa-message.c:3098
+#: src/balsa-message.c:3102
 #, c-format
 msgid ""
 "Checking the signature of the message sent by %s with subject “%s” failed "
 "with an error!"
 msgstr "%s erabiltzaileak “%s” gaiarekin bidali duen mezuaren sinadura egiaztatzeak huts egin du errore batekin."
 
-#: src/balsa-message.c:3160
+#: src/balsa-message.c:3164
 msgid ""
 "The decryption cannot be performed because this message is displayed more "
 "than once."
 msgstr "Ezin izan da mezu hori deszifratu, behin baino gehiagotan bistaratua dagoelako."
 
-#: src/balsa-message.c:3162
+#: src/balsa-message.c:3166
 msgid ""
 "The signature check and removal of the OpenPGP armor cannot be performed "
 "because this message is displayed more than once."
 msgstr "Ezin izan da sinadura kontrolatu eta OpenPGP blindajea kendu, mezu hori behin baino gehiagotan bistaratua dagoelako."
 
-#: src/balsa-message.c:3165
+#: src/balsa-message.c:3169
 msgid "Please close the other instances of this message and try again."
 msgstr "Itxi mezu horren beste instantziak, eta saiatu berriz."
 
-#: src/balsa-mime-widget.c:206 src/balsa-mime-widget-message.c:189
-#: src/balsa-mime-widget-message.c:235
+#: src/balsa-mime-widget.c:206 src/balsa-mime-widget-message.c:192
+#: src/balsa-mime-widget-message.c:238
 #, c-format
 msgid "File name: %s"
 msgstr "Fitxategiaren izena: %s"
@@ -4148,8 +4406,8 @@ msgstr "Ez da definitu ireki edo ikusi ekintzarik, eduki mota horrentzat"
 msgid "S_ave part"
 msgstr "_Gorde zatia"
 
-#: src/balsa-mime-widget-callbacks.c:49 src/sendmsg-window.c:876
-#: src/sendmsg-window.c:1445
+#: src/balsa-mime-widget-callbacks.c:49 src/sendmsg-window.c:873
+#: src/sendmsg-window.c:1442
 #, c-format
 msgid "Could not launch application: %s"
 msgstr "Ezin izan da aplikazioa abiarazi: %s"
@@ -4169,7 +4427,7 @@ msgstr "Huts egin du “%s” fitxategia sortzeak: %s"
 msgid "Could not open folder %s: %s"
 msgstr "Ezin da %s karpeta ireki: %s"
 
-#: src/balsa-mime-widget-crypto.c:77 src/balsa-mime-widget-text.c:254
+#: src/balsa-mime-widget-crypto.c:77 src/balsa-mime-widget-text.c:250
 #, c-format
 msgid "Could not save a text part: %s"
 msgstr "Ezin izan da gorde testu zati bat: %s"
@@ -4237,7 +4495,7 @@ msgstr "Inportatu GnuPG gakoa:\n"
 msgid "Error importing key data: %s"
 msgstr "Errorea gako-datuak inportatzean: %s"
 
-#: src/balsa-mime-widget-crypto.c:353 src/sendmsg-window.c:1724
+#: src/balsa-mime-widget-crypto.c:353 src/sendmsg-window.c:1721
 msgid "unknown error"
 msgstr "errore ezezaguna"
 
@@ -4254,206 +4512,208 @@ msgstr "Inportatu gakoa gako-sorta lokalean"
 msgid "Error loading attached image: %s\n"
 msgstr "Errorea gertatu da irudi erantsia kargatzean: %s\n"
 
-#: src/balsa-mime-widget-message.c:153 src/balsa-print-object.c:90
+#: src/balsa-mime-widget-message.c:156 src/balsa-print-object.c:90
 msgid "message headers"
 msgstr "mezu-goiburuak"
 
-#: src/balsa-mime-widget-message.c:187 src/balsa-mime-widget-message.c:199
-#: src/balsa-mime-widget-message.c:227 src/balsa-mime-widget-message.c:279
+#: src/balsa-mime-widget-message.c:190 src/balsa-mime-widget-message.c:202
+#: src/balsa-mime-widget-message.c:230 src/balsa-mime-widget-message.c:282
 msgid "Content Type: external-body\n"
 msgstr "Eduki mota: kanpoko gorputza\n"
 
-#: src/balsa-mime-widget-message.c:188
+#: src/balsa-mime-widget-message.c:191
+#, c-format
 msgid "Access type: local-file\n"
 msgstr "Atzipen mota: fitxategi lokala\n"
 
-#: src/balsa-mime-widget-message.c:200
+#: src/balsa-mime-widget-message.c:203
+#, c-format
 msgid "Access type: URL\n"
 msgstr "Atzipen mota: URL\n"
 
-#: src/balsa-mime-widget-message.c:201
+#: src/balsa-mime-widget-message.c:204
 #, c-format
 msgid "URL: %s"
 msgstr "URLa: %s"
 
-#: src/balsa-mime-widget-message.c:228
+#: src/balsa-mime-widget-message.c:231
 #, c-format
 msgid "Access type: %s\n"
 msgstr "Atzipen mota: %s\n"
 
-#: src/balsa-mime-widget-message.c:232
+#: src/balsa-mime-widget-message.c:235
 #, c-format
 msgid "FTP site: %s\n"
 msgstr "FTP gunea: %s\n"
 
-#: src/balsa-mime-widget-message.c:234
+#: src/balsa-mime-widget-message.c:237
 #, c-format
 msgid "Directory: %s\n"
 msgstr "Direktorioa: %s\n"
 
-#: src/balsa-mime-widget-message.c:280
+#: src/balsa-mime-widget-message.c:283
 msgid "Access type: mail-server\n"
 msgstr "Atzipen mota: posta-zerbitzaria\n"
 
-#: src/balsa-mime-widget-message.c:281
+#: src/balsa-mime-widget-message.c:284
 #, c-format
 msgid "Mail server: %s\n"
 msgstr "Posta-zerbitzaria: %s\n"
 
-#: src/balsa-mime-widget-message.c:283
+#: src/balsa-mime-widget-message.c:286
 #, c-format
 msgid "Subject: %s\n"
 msgstr "Gaia: %s\n"
 
-#: src/balsa-mime-widget-message.c:298
+#: src/balsa-mime-widget-message.c:301
 msgid "Se_nd message to obtain this part"
 msgstr "_Bidali mezua, zati hori eskuratzeko"
 
-#: src/balsa-mime-widget-message.c:324 src/balsa-mime-widget-text.c:891
-#: src/sendmsg-window.c:1471
+#: src/balsa-mime-widget-message.c:327 src/balsa-mime-widget-text.c:887
+#: src/sendmsg-window.c:1468
 #, c-format
 msgid "Error showing %s: %s\n"
 msgstr "Errorea gertatu da %s erakustean: %s\n"
 
-#: src/balsa-mime-widget-message.c:361
+#: src/balsa-mime-widget-message.c:364
 #, c-format
 msgid "Could not get a part: %s"
 msgstr "Ezin izan da zati bat eskuratu: %s"
 
-#: src/balsa-mime-widget-message.c:391
+#: src/balsa-mime-widget-message.c:394
 #, c-format
 msgid "Sending the external body request failed: %s"
 msgstr "Huts egin du kanpoko gorputzaren eskaera bidaltzean: %s"
 
-#: src/balsa-mime-widget-message.c:450
+#: src/balsa-mime-widget-message.c:453
 msgid "Reply…"
 msgstr "Erantzun…"
 
 #. Gmail sometimes fails to do that.
-#: src/balsa-mime-widget-message.c:704
+#: src/balsa-mime-widget-message.c:708
 msgid "Error:"
 msgstr "Errorea:"
 
-#: src/balsa-mime-widget-message.c:705
+#: src/balsa-mime-widget-message.c:709
 msgid "IMAP server did not report message structure"
 msgstr "IMAP zerbitzariak ez du mezuaren egiturari buruzko txostenik eman"
 
-#: src/balsa-mime-widget-message.c:716 src/balsa-print-object-header.c:131
-#: src/sendmsg-window.c:736 src/sendmsg-window.c:738 src/sendmsg-window.c:839
-#: src/sendmsg-window.c:3632 src/sendmsg-window.c:5180
+#: src/balsa-mime-widget-message.c:720 src/balsa-print-object-header.c:132
+#: src/sendmsg-window.c:732 src/sendmsg-window.c:734 src/sendmsg-window.c:836
+#: src/sendmsg-window.c:3629 src/sendmsg-window.c:5185
 msgid "Subject:"
 msgstr "Gaia:"
 
-#: src/balsa-mime-widget-message.c:721 src/balsa-print-object-header.c:139
-#: src/sendmsg-window.c:3628
+#: src/balsa-mime-widget-message.c:725 src/balsa-print-object-header.c:140
+#: src/sendmsg-window.c:3625
 msgid "Date:"
 msgstr "Data:"
 
 #. addresses
-#: src/balsa-mime-widget-message.c:727 src/balsa-print-object-header.c:144
-#: src/sendmsg-window.c:3639
+#: src/balsa-mime-widget-message.c:731 src/balsa-print-object-header.c:145
+#: src/sendmsg-window.c:3636
 msgid "From:"
 msgstr "Nork:"
 
-#: src/balsa-mime-widget-message.c:734
+#: src/balsa-mime-widget-message.c:738
 msgid "Reply-To:"
 msgstr "Erantzun honi:"
 
-#: src/balsa-mime-widget-message.c:744 src/balsa-print-object-header.c:152
+#: src/balsa-mime-widget-message.c:748 src/balsa-print-object-header.c:153
 msgid "Sender:"
 msgstr "Bidaltzailea:"
 
-#: src/balsa-mime-widget-message.c:749 src/balsa-print-object-header.c:154
+#: src/balsa-mime-widget-message.c:753 src/balsa-print-object-header.c:155
 msgid "FCC:"
 msgstr "FCC:"
 
-#: src/balsa-mime-widget-message.c:757 src/balsa-print-object-header.c:157
+#: src/balsa-mime-widget-message.c:761 src/balsa-print-object-header.c:158
 msgid "Disposition-Notification-To:"
 msgstr "Banaketa-jakinarazpena honi:"
 
-#: src/balsa-mime-widget-text.c:589 src/balsa-mime-widget-text.c:1215
+#: src/balsa-mime-widget-text.c:585 src/balsa-mime-widget-text.c:1211
 msgid "Copy link"
 msgstr "Kopiatu esteka"
 
-#: src/balsa-mime-widget-text.c:594 src/balsa-mime-widget-text.c:1219
+#: src/balsa-mime-widget-text.c:590 src/balsa-mime-widget-text.c:1215
 msgid "Open link"
 msgstr "Ireki esteka"
 
-#: src/balsa-mime-widget-text.c:599 src/balsa-mime-widget-text.c:1223
+#: src/balsa-mime-widget-text.c:595 src/balsa-mime-widget-text.c:1219
 msgid "Send link…"
 msgstr "Bidali esteka…"
 
-#: src/balsa-mime-widget-text.c:631 src/balsa-mime-widget-text.c:1169
+#: src/balsa-mime-widget-text.c:627 src/balsa-mime-widget-text.c:1165
 msgid "Save…"
 msgstr "Gorde…"
 
-#: src/balsa-mime-widget-text.c:639
+#: src/balsa-mime-widget-text.c:635
 msgid "Highlight structured phrases"
 msgstr "Nabarmendu esaldi egituratuak"
 
-#: src/balsa-mime-widget-text.c:876
+#: src/balsa-mime-widget-text.c:872
 #, c-format
 msgid "Calling URL %s…"
 msgstr "%s URLa deitzen…"
 
-#: src/balsa-mime-widget-text.c:1136
+#: src/balsa-mime-widget-text.c:1132
 msgid "Zoom In"
 msgstr "Handiagotu"
 
-#: src/balsa-mime-widget-text.c:1141
+#: src/balsa-mime-widget-text.c:1137
 msgid "Zoom Out"
 msgstr "Txikiagotu"
 
-#: src/balsa-mime-widget-text.c:1146
+#: src/balsa-mime-widget-text.c:1142
 msgid "Zoom 100%"
 msgstr "Zooma %100"
 
-#: src/balsa-mime-widget-text.c:1155 ui/main-window.ui:119
+#: src/balsa-mime-widget-text.c:1151 ui/main-window.ui:119
 #: ui/main-window.ui:336 ui/message-window.ui:38 ui/sendmsg-window.ui:110
 msgid "Select _All"
 msgstr "Hautatu _denak"
 
-#: src/balsa-mime-widget-text.c:1178
+#: src/balsa-mime-widget-text.c:1174
 msgid "Print…"
 msgstr "Inprimatu…"
 
-#: src/balsa-mime-widget-text.c:1188
+#: src/balsa-mime-widget-text.c:1184
 msgid "Prefer HTML for this sender"
 msgstr "Hobetsi HTMLa bidaltzaile honen mezuetan"
 
-#: src/balsa-mime-widget-text.c:1195
+#: src/balsa-mime-widget-text.c:1191
 msgid "Load external content for this sender"
 msgstr "Kargatu bidaltzaile honen kanpoko edukia"
 
-#: src/balsa-mime-widget-text.c:1380
+#: src/balsa-mime-widget-text.c:1376
 msgid "S_tore Address"
 msgstr "Go_rde helbidea"
 
-#: src/balsa-mime-widget-text.c:1386
+#: src/balsa-mime-widget-text.c:1382
 msgid "Full Name:"
 msgstr "Izen-abizenak:"
 
-#: src/balsa-mime-widget-text.c:1387
+#: src/balsa-mime-widget-text.c:1383
 msgid "Nick Name:"
 msgstr "Goitizena:"
 
-#: src/balsa-mime-widget-text.c:1388
+#: src/balsa-mime-widget-text.c:1384
 msgid "First Name:"
 msgstr "Izena:"
 
-#: src/balsa-mime-widget-text.c:1389
+#: src/balsa-mime-widget-text.c:1385
 msgid "Last Name:"
 msgstr "Abizena:"
 
-#: src/balsa-mime-widget-text.c:1390
+#: src/balsa-mime-widget-text.c:1386
 msgid "Organization:"
 msgstr "Erakundea:"
 
-#: src/balsa-mime-widget-text.c:1391
+#: src/balsa-mime-widget-text.c:1387
 msgid "Email Address:"
 msgstr "Helbide elektronikoa:"
 
-#: src/balsa-mime-widget-text.c:1419
+#: src/balsa-mime-widget-text.c:1415
 #, c-format
 msgid ""
 "The message sent by %s with subject “%s” contains 8-bit characters, but no "
@@ -4650,15 +4910,15 @@ msgstr "_Denak"
 msgid "C_lear"
 msgstr "Gar_bitu"
 
-#: src/filter-edit-callbacks.c:950 src/main-window.c:3979
+#: src/filter-edit-callbacks.c:950 src/main-window.c:3991
 msgid "_Body"
 msgstr "_Testua"
 
-#: src/filter-edit-callbacks.c:951 src/main-window.c:3980
+#: src/filter-edit-callbacks.c:951 src/main-window.c:3992
 msgid "_To:"
 msgstr "Nor_i:"
 
-#: src/filter-edit-callbacks.c:952 src/main-window.c:3981
+#: src/filter-edit-callbacks.c:952 src/main-window.c:3993
 msgid "_From:"
 msgstr "Nor_k:"
 
@@ -4666,7 +4926,7 @@ msgstr "Nor_k:"
 msgid "_Subject"
 msgstr "_Gaia"
 
-#: src/filter-edit-callbacks.c:954 src/main-window.c:3983
+#: src/filter-edit-callbacks.c:954 src/main-window.c:3995
 msgid "_CC:"
 msgstr "_CC:"
 
@@ -4718,7 +4978,7 @@ msgstr "Bilaketa mota:"
 msgid "Edit condition for filter: "
 msgstr "Editatu iragazkiaren baldintza: "
 
-#: src/filter-edit-callbacks.c:1491 src/save-restore.c:1963
+#: src/filter-edit-callbacks.c:1491 src/save-restore.c:1966
 msgid "Filter with no condition was omitted"
 msgstr "Baldintzarik ez duten iragazkiei ezikusi egin zaie"
 
@@ -4757,7 +5017,7 @@ msgstr "Erreproduzitzeko soinu bat eman behar duzu"
 msgid "(Example: write December 31, 2000, as %s)"
 msgstr "(Adibidez: idatzi 2000ko abenduaren 31, honela: %s)"
 
-#: src/filter-edit-dialog.c:94 src/pref-manager.c:228
+#: src/filter-edit-dialog.c:94
 msgid "Simple"
 msgstr "Sinplea"
 
@@ -4855,7 +5115,7 @@ msgstr "Erreproduzitu soinua:"
 msgid "Use Sound…"
 msgstr "Erabili soinua…"
 
-#: src/filter-edit-dialog.c:400 src/mailbox-node.c:1046
+#: src/filter-edit-dialog.c:400 src/mailbox-node.c:1040
 msgid "_Open"
 msgstr "_Ireki"
 
@@ -5005,73 +5265,65 @@ msgstr "karpeta"
 msgid "subscribed"
 msgstr "harpidetua"
 
-#: src/folder-conf.c:409
+#: src/folder-conf.c:440
 #, c-format
 msgid "Manage folder subscriptions of IMAP server “%s”"
 msgstr "Kudeatu “%s” IMPA zerbitzariaren karpeta-harpidetak"
 
-#: src/folder-conf.c:415
+#: src/folder-conf.c:446
 msgid "Manage subscriptions"
 msgstr "Kudeatu harpidetzak"
 
-#: src/folder-conf.c:468
-msgid "Remote IMAP folder"
-msgstr "Urruneko IMAP karpeta"
+#: src/folder-conf.c:499
+msgid "Remote IMAP account"
+msgstr "Urruneko IMAP kontua"
 
-#: src/folder-conf.c:472 src/folder-conf.c:872 src/mailbox-conf.c:355
-msgid "_Update"
-msgstr "_Eguneratu"
-
-#: src/folder-conf.c:472
-msgid "C_reate"
-msgstr "_Sortu"
-
-#: src/folder-conf.c:497
+#: src/folder-conf.c:529
 msgid "Subscribed _folders only"
 msgstr "Soilik karpeta harpidetuak"
 
-#: src/folder-conf.c:502
+#: src/folder-conf.c:534
 msgid "Manage subscriptions…"
 msgstr "Kudeatu harpidetzak…"
 
-#: src/folder-conf.c:516
+#: src/folder-conf.c:549
 msgid "Always show _Inbox"
 msgstr "Erakutsi beti _sarrerako ontzia"
 
-#: src/folder-conf.c:518
+#: src/folder-conf.c:551
 msgid "Pr_efix:"
 msgstr "A_urrizkia:"
 
-#: src/folder-conf.c:525
+#: src/folder-conf.c:558
 msgid "_Max number of connections:"
 msgstr "_Konexio kopuru handiena:"
 
-#: src/folder-conf.c:526
+#: src/folder-conf.c:559
 msgid "Enable _persistent cache"
 msgstr "Gaitu _cache iraunkorra"
 
-#: src/folder-conf.c:528
+#: src/folder-conf.c:562
 msgid "Use IDLE command"
 msgstr "Erabili IDLE komandoa"
 
-#: src/folder-conf.c:530
+#: src/folder-conf.c:565
 msgid "Enable _bug workarounds"
 msgstr "Gaitu _programazio-erroreen konponbideak"
 
-#: src/folder-conf.c:532
+#: src/folder-conf.c:568
 msgid "Use STATUS for mailbox checking"
 msgstr "Erabili STATUS postontziak kontrolatzeko"
 
-#: src/folder-conf.c:625
+#: src/folder-conf.c:660
 #, c-format
 msgid "Select parent folder of “%s”"
 msgstr "Hautatu “%s” elementuaren karpeta gurasoa"
 
-#: src/folder-conf.c:628
+#: src/folder-conf.c:663
 msgid "Select parent folder"
 msgstr "Hautatu karpeta gurasoa"
 
-#: src/folder-conf.c:714
+#: src/folder-conf.c:749
 #, c-format
 msgid ""
 "Renaming Inbox is special!\n"
@@ -5085,134 +5337,134 @@ msgstr "Sarrerako ontziaren izena aldatzea berezia da!\n"
 "Sarrerako ontzia eta bere azpikarpetak mantendu egingo dira.\n"
 "Zer egin nahi duzu?"
 
-#: src/folder-conf.c:721
+#: src/folder-conf.c:756
 msgid "Question"
 msgstr "Galdera"
 
-#: src/folder-conf.c:725
+#: src/folder-conf.c:760
 msgid "Rename Inbox"
 msgstr "Aldatu sarrerako postontziaren izena"
 
-#: src/folder-conf.c:727
+#: src/folder-conf.c:762
 msgid "Cancel"
 msgstr "Utzi"
 
-#: src/folder-conf.c:751
+#: src/folder-conf.c:786
 #, c-format
 msgid "Folder rename failed. Reason: %s"
 msgstr "Huts egin du karpetari izena aldatzean. Zergatia: %s"
 
-#: src/folder-conf.c:803 src/folder-conf.c:1170
+#: src/folder-conf.c:838 src/folder-conf.c:1202
 #, c-format
 msgid "Folder creation failed. Reason: %s"
 msgstr "Huts egin du karpeta sortzean. Zergatia: %s"
 
-#: src/folder-conf.c:855
+#: src/folder-conf.c:890
 msgid ""
 "An IMAP folder that is not a mailbox\n"
 "has no properties that can be changed."
 msgstr "IMAP karpetak postontziak ez badira,\n"
 "ezin zaizkie propietateak aldatu."
 
-#: src/folder-conf.c:868
+#: src/folder-conf.c:903
 msgid "Remote IMAP subfolder"
 msgstr "Urruneko IMAP azpikarpeta"
 
 #. INPUT FIELD CREATION
-#: src/folder-conf.c:903 src/folder-conf.c:1143
+#: src/folder-conf.c:938 src/folder-conf.c:1175
 msgid "_Folder name:"
 msgstr "_Karpeta-izena:"
 
-#: src/folder-conf.c:909
+#: src/folder-conf.c:944
 msgid "Host:"
 msgstr "Ostalaria:"
 
-#: src/folder-conf.c:919 src/folder-conf.c:1137
+#: src/folder-conf.c:954 src/folder-conf.c:1169
 msgid "Subfolder of:"
 msgstr "Honen azpikarpeta:"
 
-#: src/folder-conf.c:925
+#: src/folder-conf.c:960
 msgid "_Browse…"
 msgstr "_Arakatu…"
 
-#: src/folder-conf.c:941
+#: src/folder-conf.c:976
 msgid "read-only"
 msgstr "irakurtzeko soilik"
 
-#: src/folder-conf.c:942
+#: src/folder-conf.c:977
 msgid "read-write"
 msgstr "irakurtzeko/idazteko"
 
-#: src/folder-conf.c:943
+#: src/folder-conf.c:978
 msgid "admin"
 msgstr "administratzailea"
 
-#: src/folder-conf.c:944
+#: src/folder-conf.c:979
 msgid "post"
 msgstr "posta"
 
-#: src/folder-conf.c:945
+#: src/folder-conf.c:980
 msgid "append"
 msgstr "erantsi"
 
-#: src/folder-conf.c:946
+#: src/folder-conf.c:981
 msgid "delete"
 msgstr "ezabatu"
 
-#: src/folder-conf.c:947
+#: src/folder-conf.c:982
 msgid "special"
 msgstr "berezia"
 
-#: src/folder-conf.c:954
+#: src/folder-conf.c:989
 msgid "Permissions:"
 msgstr "Baimenak:"
 
-#: src/folder-conf.c:962
+#: src/folder-conf.c:996
 msgid ""
 "\n"
 "detailed permissions are available only for open folders"
 msgstr "\n"
 "zehaztutako baimenak irekitako karpetetan soilik daude erabilgarri"
 
-#: src/folder-conf.c:969
+#: src/folder-conf.c:1001
 msgid ""
 "\n"
 "the server does not support ACLs"
 msgstr "\n"
 "zerbitzariak ez ditu ACLak onartzen"
 
-#: src/folder-conf.c:978
+#: src/folder-conf.c:1010
 msgid "mine: "
 msgstr "nirea: "
 
-#: src/folder-conf.c:1015
+#: src/folder-conf.c:1047
 msgid "Quota:"
 msgstr "Kuota:"
 
-#: src/folder-conf.c:1019
+#: src/folder-conf.c:1051
 msgid "quota information available only for open folders"
 msgstr "kuotaren informazioa soilik eskuragarri irekitako karpetetan"
 
-#: src/folder-conf.c:1024
+#: src/folder-conf.c:1056
 msgid "the server does not support quotas"
 msgstr "zerbitzariak ez du kuotarik onartzen"
 
-#: src/folder-conf.c:1026
+#: src/folder-conf.c:1058
 msgid "no limits"
 msgstr "mugarik gabe"
 
-#: src/folder-conf.c:1031
+#: src/folder-conf.c:1063
 #, c-format
 msgid "%s of %s (%.1f%%) used"
 msgstr "%s / %s (%% %.1f) erabilita"
 
-#: src/folder-conf.c:1068
+#: src/folder-conf.c:1100
 msgid ""
 "This folder is not stored in configuration. I do not yet know how to remove "
 "it from remote server."
 msgstr "Karpeta hori ez dago konfigurazioan gordeta. Oraindik ez dakit nola kendu urruneko zerbitzaritik."
 
-#: src/folder-conf.c:1077
+#: src/folder-conf.c:1109
 #, c-format
 msgid ""
 "This will remove the folder “%s” from the list.\n"
@@ -5220,23 +5472,23 @@ msgid ""
 msgstr "Horrek “%s” karpeta zerrendatik kenduko du.\n"
 "“IMAP karpeta berria” erabili daiteke geroago karpeta hori berriro gehitzeko.\n"
 
-#: src/folder-conf.c:1082
+#: src/folder-conf.c:1114
 msgid "Confirm"
 msgstr "Berretsi"
 
-#: src/folder-conf.c:1118
+#: src/folder-conf.c:1150
 msgid "Create IMAP subfolder"
 msgstr "Sortu IMAP azpikarpeta"
 
-#: src/folder-conf.c:1121
+#: src/folder-conf.c:1153
 msgid "_Create"
 msgstr "_Sortu"
 
-#: src/folder-conf.c:1139
+#: src/folder-conf.c:1171
 msgid "server (top level)"
 msgstr "zerbitzaria (goi-maila)"
 
-#: src/folder-conf.c:1155
+#: src/folder-conf.c:1187
 #, c-format
 msgid ""
 "The character “%c” is used as hierarchy separator by the server and "
@@ -5247,7 +5499,7 @@ msgstr "“%c” karakterea hierarkia-bereizle gisa erabiltzen du zerbitzariak, 
 msgid "Information — Balsa"
 msgstr "Informazioa - Balsa"
 
-#: src/information-dialog.c:228 src/main-window.c:4001
+#: src/information-dialog.c:228 src/main-window.c:4013
 msgid "_Clear"
 msgstr "_Garbitu"
 
@@ -5370,64 +5622,64 @@ msgid "_Delete messages from server after download"
 msgstr "_Ezabatu mezuak zerbitzaritik, jaitsi ondoren"
 
 #. toggle for check
-#: src/mailbox-conf.c:794
+#: src/mailbox-conf.c:795
 msgid "_Enable check for new mail"
 msgstr "_Gaitu mezu berriak dauden begiratzea"
 
-#: src/mailbox-conf.c:799
+#: src/mailbox-conf.c:800
 msgid "_Filter messages through procmail"
 msgstr "_Iragazi mezuak procmail-ekin"
 
-#: src/mailbox-conf.c:800
+#: src/mailbox-conf.c:801
 msgid "Fi_lter Command:"
 msgstr "Ira_gazkiaren komandoa:"
 
 #. advanced - toggle for apop
-#: src/mailbox-conf.c:804
+#: src/mailbox-conf.c:805
 msgid "Disable _APOP"
 msgstr "Desgaitu _APOP"
 
 #. toggle for enabling pipeling
-#: src/mailbox-conf.c:808
+#: src/mailbox-conf.c:809
 msgid "Overlap commands"
 msgstr "Gainjarri komandoak"
 
-#: src/mailbox-conf.c:868
+#: src/mailbox-conf.c:870
 msgid "_Identity:"
 msgstr "_Identitatea:"
 
-#: src/mailbox-conf.c:886
+#: src/mailbox-conf.c:888
 msgid ""
 "_Decrypt and check\n"
 "signatures automatically:"
 msgstr "_Deszifratu eta egiaztatu \n"
 "sinadurak automatikoki:"
 
-#: src/mailbox-conf.c:894 src/pref-manager.c:214 src/pref-manager.c:1167
+#: src/mailbox-conf.c:896 src/pref-manager.c:1158
 msgid "Never"
 msgstr "Inoiz ere ez"
 
-#: src/mailbox-conf.c:895
+#: src/mailbox-conf.c:897
 msgid "If Possible"
 msgstr "Ahal bada"
 
-#: src/mailbox-conf.c:896 src/pref-manager.c:1169
+#: src/mailbox-conf.c:898 src/pref-manager.c:1160
 msgid "Always"
 msgstr "Beti"
 
-#: src/mailbox-conf.c:910
+#: src/mailbox-conf.c:912
 msgid "Show _Recipient column instead of Sender"
 msgstr "Erakutsi ha_rtzaileen zutabea bidaltzaileen zutabea beharrean"
 
-#: src/mailbox-conf.c:924
+#: src/mailbox-conf.c:926
 msgid "_Subscribe for new mail check"
 msgstr "_Aktibatu mezu berririk badagoen begiratzea"
 
-#: src/mailbox-conf.c:940
+#: src/mailbox-conf.c:942
 msgid "_Thread messages"
 msgstr "_Harilkatu mezuak"
 
-#: src/mailbox-conf.c:955
+#: src/mailbox-conf.c:957
 msgid "_Merge threads with the same subject"
 msgstr "_Fusionatu gai bera duten hariak"
 
@@ -5458,136 +5710,136 @@ msgstr "Huts egin du %s eskaneatzean. %s"
 #. problems of infinite recursion (when one mailbox being
 #. filtered is also the destination of the filter action (eg a
 #. copy)). So let's see that later :)
-#: src/mailbox-node.c:963
+#: src/mailbox-node.c:957
 msgid "You can apply filters only on mailbox"
 msgstr "Postontzietan soilik aplika daitezke iragazkiak"
 
-#: src/mailbox-node.c:997
+#: src/mailbox-node.c:991
 msgid "Local _mbox mailbox…"
 msgstr "_mbox postontzi lokala…"
 
-#: src/mailbox-node.c:999
+#: src/mailbox-node.c:993
 msgid "Local Mail_dir mailbox…"
 msgstr "Mail_dir postontzi lokala…"
 
-#: src/mailbox-node.c:1001
+#: src/mailbox-node.c:995
 msgid "Local M_H mailbox…"
 msgstr "M_H postontzi lokala…"
 
-#: src/mailbox-node.c:1004
+#: src/mailbox-node.c:998
 msgid "Remote IMAP _folder…"
 msgstr "Urruneko IMAP _karpeta…"
 
-#: src/mailbox-node.c:1007
+#: src/mailbox-node.c:1001
 msgid "Remote IMAP _subfolder…"
 msgstr "Urruneko IMAP _azpikarpeta…"
 
 #. Translators: popup menu item "New" mailbox or folder
-#: src/mailbox-node.c:1013
+#: src/mailbox-node.c:1007
 msgctxt "mailbox"
 msgid "_New"
 msgstr "_Berria"
 
 #. clicked on the empty space
-#: src/mailbox-node.c:1020 src/mailbox-node.c:1036
+#: src/mailbox-node.c:1014 src/mailbox-node.c:1030
 msgid "_Rescan"
 msgstr "B_erreskaneatu"
 
-#: src/mailbox-node.c:1030
+#: src/mailbox-node.c:1024
 msgid "_Properties…"
 msgstr "_Propietateak…"
 
-#: src/mailbox-node.c:1060
+#: src/mailbox-node.c:1054
 msgid "Mark as _Inbox"
 msgstr "Markatu _sarrerako postontzi gisa"
 
-#: src/mailbox-node.c:1062
+#: src/mailbox-node.c:1056
 msgid "_Mark as Sentbox"
 msgstr "Markatu _bidalitakoen postontzi gisa"
 
-#: src/mailbox-node.c:1064
+#: src/mailbox-node.c:1058
 msgid "Mark as _Trash"
 msgstr "Markatu _zakarrontzi gisa"
 
-#: src/mailbox-node.c:1066
+#: src/mailbox-node.c:1060
 msgid "Mark as D_raftbox"
 msgstr "Markatu z_irriborroen postontzi gisa"
 
-#: src/mailbox-node.c:1069
+#: src/mailbox-node.c:1063
 msgid "_Empty trash"
 msgstr "_Hustu zakarrontzia"
 
-#: src/mailbox-node.c:1074
+#: src/mailbox-node.c:1068
 msgid "_Edit/Apply filters"
 msgstr "_Editatu/aplikatu iragazkiak"
 
-#: src/mailbox-node.c:1161
+#: src/mailbox-node.c:1155
 #, c-format
 msgid "The path “%s” does not lead to a mailbox."
 msgstr "“%s” bide-izenak ez darama postontzi batera."
 
-#: src/main.c:116 src/main.c:121 src/main.c:127 src/main.c:133 src/main.c:139
+#: src/main.c:117 src/main.c:122 src/main.c:128 src/main.c:134 src/main.c:140
 #, c-format
 msgid "Balsa cannot open your “%s” mailbox."
 msgstr "Balsak ezin du zure “%s” postontzia ireki."
 
-#: src/main.c:116
+#: src/main.c:117
 msgid "Inbox"
 msgstr "Sarrerako postontzia"
 
-#: src/main.c:122
+#: src/main.c:123
 msgid "Outbox"
 msgstr "Irteerako postontzia"
 
-#: src/main.c:128
+#: src/main.c:129
 msgid "Sentbox"
 msgstr "Bidalitakoen postontzia"
 
-#: src/main.c:134
+#: src/main.c:135
 msgid "Draftbox"
 msgstr "Zirriborroen postontzia"
 
-#: src/main.c:139
+#: src/main.c:140
 msgid "Trash"
 msgstr "Zakarrontzia"
 
-#: src/main.c:353
+#: src/main.c:354
 msgid "Compressing mail folders…"
 msgstr "Posta-karpetak konprimatzen…"
 
-#: src/main.c:597
+#: src/main.c:608
 msgid "Get new mail on start-up"
 msgstr "Eskuratu mezu berriak abioan"
 
-#: src/main.c:599
+#: src/main.c:610
 msgid "Compose a new email to EMAIL@ADDRESS"
 msgstr "Idatzi mezu berri bat honi: HELBIDE@ELEKTRONIKOA"
 
-#: src/main.c:601
+#: src/main.c:612
 msgid "Attach file at URI"
 msgstr "Erantsi fitxategia URIan"
 
-#: src/main.c:603
+#: src/main.c:614
 msgid "Opens MAILBOXNAME"
 msgstr "Ireki POSTONTZIARENIZENA"
 
-#: src/main.c:603
+#: src/main.c:614
 msgid "MAILBOXNAME"
 msgstr "POSTONTZIARENIZENA"
 
-#: src/main.c:605
+#: src/main.c:616
 msgid "Opens first unread mailbox"
 msgstr "Ireki lehen postontzi irakurri gabea"
 
-#: src/main.c:607
+#: src/main.c:618
 msgid "Opens default Inbox on start-up"
 msgstr "Postontzi lehenetsia irekitzen du abioan"
 
-#: src/main.c:609
+#: src/main.c:620
 msgid "Prints number unread and unsent messages"
 msgstr "Irakurri gabeko eta bidali gabeko mezuen kopurua inprimatzen du"
 
-#: src/main.c:611
+#: src/main.c:622
 msgid "Show version"
 msgstr "Erakutsi bertsioa"
 
@@ -5622,56 +5874,56 @@ msgstr "Hau baino zaharragoa da (egunak):"
 msgid "Old at most (days):"
 msgstr "Hau baino zaharragoa da (egunak):"
 
-#: src/main-window.c:1074
+#: src/main-window.c:1075
 msgid "translator-credits"
 msgstr "Hizkuntza Politikarako Sailburuordetza hizkpol@ej-gv.es"
 
-#: src/main-window.c:1085
+#: src/main-window.c:1086
 msgid "The Balsa email client is part of the GNOME desktop environment."
 msgstr "Balsa posta-bezeroa GNOME mahaigaineko zati da."
 
 #. license ?
-#: src/main-window.c:1090
+#: src/main-window.c:1091
 msgid "About Balsa"
 msgstr "Balsari buruz"
 
-#: src/main-window.c:1111
+#: src/main-window.c:1112
 msgid "Balsa closes files and connections. Please wait…"
 msgstr "Fitxategiak eta konexioak ixten ari da Balsa. Itxaron…"
 
-#: src/main-window.c:1514
+#: src/main-window.c:1515
 msgid "You can apply filters only on mailbox\n"
 msgstr "Postontzietan soilik aplika daitezke iragazkiak\n"
 
-#: src/main-window.c:1534
+#: src/main-window.c:1535
 #, c-format
 msgid "Removing duplicates failed: %s"
 msgstr "Huts egin du bikoiztuak kentzean: %s"
 
-#: src/main-window.c:1540
+#: src/main-window.c:1541
 #, c-format
 msgid "Removed %d duplicate"
 msgid_plural "Removed %d duplicates"
 msgstr[0] "Kendu bikoiztutako %d"
 msgstr[1] "Kendu %d bikoiztutakoak"
 
-#: src/main-window.c:1545
+#: src/main-window.c:1546
 msgid "No duplicates found"
 msgstr "Ez da bikoiztutakorik aurkitu"
 
-#: src/main-window.c:2308
+#: src/main-window.c:2320
 msgid "Show/Hide"
 msgstr "Erakutsi/Ezkutatu"
 
-#: src/main-window.c:2311 src/toolbar-factory.c:117
+#: src/main-window.c:2323 src/toolbar-factory.c:117
 msgid "Check"
 msgstr "Begiratu"
 
-#: src/main-window.c:2314 src/toolbar-factory.c:118
+#: src/main-window.c:2326 src/toolbar-factory.c:118
 msgid "Compose"
 msgstr "Idatzi"
 
-#: src/main-window.c:3058
+#: src/main-window.c:3070
 #, c-format
 msgid ""
 "Unable to Open Mailbox!\n"
@@ -5679,710 +5931,698 @@ msgid ""
 msgstr "Ezin izan da postontzia ireki!\n"
 "%s."
 
-#: src/main-window.c:3088
+#: src/main-window.c:3100
 #, c-format
 msgid "Opening %s"
 msgstr "%s irekitzen"
 
-#: src/main-window.c:3361 src/main-window.c:3516 src/main-window.c:3637
-#: src/main-window.c:3647
+#: src/main-window.c:3373 src/main-window.c:3528 src/main-window.c:3649
+#: src/main-window.c:3659
 msgid "Checking Mail…"
 msgstr "Mezurik badagoen begiratzen…"
 
-#: src/main-window.c:3599 src/main-window.c:3604 src/main-window.c:3637
-#: src/main-window.c:3642
+#: src/main-window.c:3611 src/main-window.c:3616 src/main-window.c:3649
+#: src/main-window.c:3654
 msgid "Mailboxes"
 msgstr "Postontziak"
 
-#: src/main-window.c:3600
+#: src/main-window.c:3612
 #, c-format
 msgid "IMAP mailbox: %s"
 msgstr "IMAP postontzia: %s"
 
-#: src/main-window.c:3605
+#: src/main-window.c:3617
 #, c-format
 msgid "Local mailbox: %s"
 msgstr "Postontzi lokala: %s"
 
-#: src/main-window.c:3683
+#: src/main-window.c:3695
 #, c-format
 msgid "You have received %d new message."
 msgid_plural "You have received %d new messages."
 msgstr[0] "Mezu berri %d jaso duzu."
 msgstr[1] "%d mezu berri jaso dituzu."
 
-#: src/main-window.c:3688
+#: src/main-window.c:3700
 msgid "You have new mail."
 msgstr "Mezu berriak dituzu."
 
-#: src/main-window.c:3933
+#: src/main-window.c:3945
 msgid "Search mailbox"
 msgstr "Bilatu postontzia"
 
-#: src/main-window.c:3953
+#: src/main-window.c:3965
 msgid "_Search for:"
 msgstr "_Bilatu hau:"
 
 #. builds the toggle buttons to specify fields concerned by
 #. * the search.
-#: src/main-window.c:3968
+#: src/main-window.c:3980
 msgid "In:"
 msgstr "Hemen:"
 
-#: src/main-window.c:3982
+#: src/main-window.c:3994
 msgid "S_ubject"
 msgstr "_Gaia"
 
 #. Frame with Apply and Clear buttons
-#: src/main-window.c:3987
+#: src/main-window.c:3999
 msgid "Show only matching messages"
 msgstr "Erakutsi soilik bat datozen mezuak"
 
 #. Frame with OK button
-#: src/main-window.c:4008
+#: src/main-window.c:4020
 msgid "Open next matching message"
 msgstr "Ireki bat datorren hurrengo mezua"
 
-#: src/main-window.c:4025
+#: src/main-window.c:4037
 msgid "_Reverse search"
 msgstr "_Alderantzizko bilaketa"
 
-#: src/main-window.c:4034
+#: src/main-window.c:4046
 msgid "_Wrap around"
 msgstr "_Bilaketa jarraitua"
 
-#: src/main-window.c:4263
+#: src/main-window.c:4275
 #, c-format
 msgid "Could not open trash: %s"
 msgstr "Ezin izan da zakarrontzia ireki: %s"
 
-#: src/main-window.c:4383
+#: src/main-window.c:4395
 #, c-format
 msgid "Balsa: %s (read-only)"
 msgstr "Balsa: %s (irakurtzeko soilik)"
 
-#: src/main-window.c:4385
+#: src/main-window.c:4397
 #, c-format
 msgid "Balsa: %s"
 msgstr "Balsa: %s"
 
 #. xgettext: this is the first part of the message
 #. * "Shown mailbox: %s with %d messages, %d new, %d hidden".
-#: src/main-window.c:4937
+#: src/main-window.c:4945
 #, c-format
 msgid "Shown mailbox: %s "
 msgstr "Postontzi bistaratua: %s "
 
-#: src/main-window.c:4942
+#: src/main-window.c:4950
 #, c-format
 msgid "with %d message"
 msgid_plural "with %d messages"
 msgstr[0] "%d mezu duena"
 msgstr[1] "%d mezu dituena"
 
-#: src/main-window.c:4949
+#: src/main-window.c:4957
 #, c-format
 msgid ", %d new"
 msgid_plural ", %d new"
 msgstr[0] ", %d berria"
 msgstr[1] ", %d berriak"
 
-#: src/main-window.c:4956
+#: src/main-window.c:4964
 #, c-format
 msgid ", %d hidden"
 msgid_plural ", %d hidden"
 msgstr[0] ", %d gordea"
 msgstr[1] ", %d gordeak"
 
-#: src/main-window.c:4997
+#: src/main-window.c:5005
 #, c-format
 msgid "The next unread message is in %s"
 msgstr "Irakurri gabeko hurrengo mezua hemen dago: %s"
 
-#: src/main-window.c:5001
+#: src/main-window.c:5009
 #, c-format
 msgid "Do you want to select %s?"
 msgstr "%s hautatzea nahi duzu?"
 
-#: src/message-window.c:307 ui/message-window.ui:109
+#: src/message-window.c:308 ui/message-window.ui:109
 msgid "M_ove"
 msgstr "_Eraman"
 
-#: src/message-window.c:815
+#: src/message-window.c:829
 #, c-format
 msgid "Message from %s: %s"
 msgstr "%s-(r)en mezua: %s"
 
-#: src/pref-manager.c:212
-msgid "While retrieving messages"
-msgstr "Mezuak hartzean"
-
-#: src/pref-manager.c:213
-msgid "Until closed"
-msgstr "Itxi arte"
-
-#: src/pref-manager.c:219
+#: src/pref-manager.c:208
 msgid "Message number"
 msgstr "Mezu kopurua"
 
-#: src/pref-manager.c:227
-msgid "Flat"
-msgstr "Laua"
-
-#: src/pref-manager.c:229
-msgid "JWZ"
-msgstr "JWZ"
-
-#: src/pref-manager.c:957 src/pref-manager.c:3632
+#: src/pref-manager.c:946 src/pref-manager.c:3620
 msgid "Unknown"
 msgstr "Ezezaguna"
 
 #. Translators: #1 address book name
-#: src/pref-manager.c:961
+#: src/pref-manager.c:950
 #, c-format
 msgid "%s (default)"
 msgstr "%s (lehenetsia)"
 
-#: src/pref-manager.c:1078
+#: src/pref-manager.c:1069
 msgid "Default layout"
 msgstr "Diseinu lehenetsia"
 
-#: src/pref-manager.c:1079
+#: src/pref-manager.c:1070
 msgid "Wide message layout"
 msgstr "Mezu zabalaren diseinua"
 
-#: src/pref-manager.c:1080
+#: src/pref-manager.c:1071
 msgid "Wide screen layout"
 msgstr "Pantaila zabalaren diseinua"
 
-#: src/pref-manager.c:1088
+#: src/pref-manager.c:1079
 msgid "Show next unread message"
 msgstr "Erakutsi hurrengo mezu irakurri gabea"
 
-#: src/pref-manager.c:1089
+#: src/pref-manager.c:1080
 msgid "Show next message"
 msgstr "Erakutsi hurrengo mezua"
 
-#: src/pref-manager.c:1090
+#: src/pref-manager.c:1081
 msgid "Close message window"
 msgstr "Itxi mezuaren leihoa"
 
-#: src/pref-manager.c:1135
+#: src/pref-manager.c:1126
 #, c-format
 msgid "Error displaying %s: %s\n"
 msgstr "Errorea %s bistaratzean: %s\n"
 
-#: src/pref-manager.c:1148
+#: src/pref-manager.c:1139
 msgid "Show nothing"
 msgstr "Ez ezer ere erakutsi"
 
-#: src/pref-manager.c:1150
+#: src/pref-manager.c:1141
 msgid "Show dialog"
 msgstr "Erakutsi elkarrizketa-koadroa"
 
-#: src/pref-manager.c:1152
+#: src/pref-manager.c:1143
 msgid "Show in list"
 msgstr "Erakutsi zerrendan"
 
-#: src/pref-manager.c:1154
+#: src/pref-manager.c:1145
 msgid "Show in status bar"
 msgstr "Erakutsi egoera-barran"
 
-#: src/pref-manager.c:1156
+#: src/pref-manager.c:1147
 msgid "Print to console"
 msgstr "Bistaratu kontsolan"
 
-#: src/pref-manager.c:1168
+#: src/pref-manager.c:1159
 msgid "Ask me"
 msgstr "Galdetu niri"
 
-#: src/pref-manager.c:1704
+#: src/pref-manager.c:1686
 msgid "Remote POP3 mailbox…"
 msgstr "Urruneko POP3 postontzia…"
 
-#: src/pref-manager.c:1708 ui/main-window.ui:28
-msgid "Remote IMAP folder…"
-msgstr "Urruneko IMAP karpeta…"
+#: src/pref-manager.c:1690
+msgid "Remote IMAP account…"
+msgstr "Urruneko IMAP kontua…"
 
-#: src/pref-manager.c:1969
+#: src/pref-manager.c:1951
 msgid "Remote mailbox servers"
 msgstr "Urruneko postontzi-zerbitzaria"
 
-#: src/pref-manager.c:1986 src/pref-manager.c:2780 src/sendmsg-window.c:2660
+#: src/pref-manager.c:1968 src/pref-manager.c:2762 src/sendmsg-window.c:2657
 msgid "Type"
 msgstr "Mota"
 
-#: src/pref-manager.c:1994
+#: src/pref-manager.c:1976
 msgid "Mailbox name"
 msgstr "Postontziaren izena"
 
-#: src/pref-manager.c:2016 src/pref-manager.c:2099 src/pref-manager.c:2823
+#: src/pref-manager.c:1998 src/pref-manager.c:2081 src/pref-manager.c:2805
 msgid "_Modify"
 msgstr "_Aldatu"
 
-#: src/pref-manager.c:2038
+#: src/pref-manager.c:2020
 msgid "Local mail directory"
 msgstr "Posta-direktorio lokala"
 
-#: src/pref-manager.c:2041
+#: src/pref-manager.c:2023
 msgid "Select your local mail directory"
 msgstr "Hautatu posta lokalaren direktorioa"
 
-#: src/pref-manager.c:2065
+#: src/pref-manager.c:2047
 msgid "Outgoing mail servers"
 msgstr "Posta bidaltzeko zerbitzariak"
 
-#: src/pref-manager.c:2083
+#: src/pref-manager.c:2065
 msgid "Server name"
 msgstr "Zerbitzariaren izena"
 
-#: src/pref-manager.c:2126
+#: src/pref-manager.c:2108
 msgid "Checking"
 msgstr "Kontrolatu"
 
-#: src/pref-manager.c:2129
+#: src/pref-manager.c:2111
 msgid "_Check mail automatically every"
 msgstr "_Begiratu automatikoki mezurik badagoen"
 
-#: src/pref-manager.c:2142
+#: src/pref-manager.c:2124
 msgid "Check _IMAP mailboxes"
 msgstr "Begiratu _IMAP postontziak"
 
-#: src/pref-manager.c:2146
+#: src/pref-manager.c:2128
 msgid "Check Inbox _only"
 msgstr "Begiratu sarrerako ontzia _soilik"
 
-#: src/pref-manager.c:2150
+#: src/pref-manager.c:2132
 msgid "Do background check quietly (no messages in status bar)"
 msgstr "Atzeko planoan begiratu mezurik badagoen (egoera-barran mezurik erakutsi gabe)"
 
-#: src/pref-manager.c:2153
+#: src/pref-manager.c:2135
 msgid "_POP message size limit:"
 msgstr "_POP mezuen tamaina-muga:"
 
-#: src/pref-manager.c:2177
+#: src/pref-manager.c:2159
 msgid "Notification about new messages"
 msgstr "Mezu berriei buruzko jakinarazpena"
 
-#: src/pref-manager.c:2179
+#: src/pref-manager.c:2161
 msgid "Display message"
 msgstr "Bistaratu mezua"
 
-#: src/pref-manager.c:2183
+#: src/pref-manager.c:2165
 msgid "Play sound"
 msgstr "Erreproduzitu soinua"
 
-#: src/pref-manager.c:2204
+#: src/pref-manager.c:2186
 msgid "Message disposition notification requests"
 msgstr "Mezuen banaketa-jakinarazpen eskariak"
 
-#: src/pref-manager.c:2209
+#: src/pref-manager.c:2191
 msgid ""
 "When I receive a message whose sender requested a Message Disposition "
 "Notification (MDN), send it if:"
 msgstr "Mezuaren banaketa-jakinarazpena (MDN) eskatu duen bidaltzaile baten mezua jasotzean, bidali jakinarazpena honako hau betetzen bada:"
 
-#: src/pref-manager.c:2217
+#: src/pref-manager.c:2199
 msgid ""
 "The message header looks clean (the notify-to address is the return path, "
 "and I am in the “To:” or “CC:” list)."
 msgstr "Mezu-goiburuak garbia dirudi (nori jakinarazi behar zaion ezartzen duen helbidea itzulerako bide-izena da eta ni “Nori:” edo “CC:” zerrendan nago)."
 
-#: src/pref-manager.c:2231
+#: src/pref-manager.c:2213
 msgid "The message header looks suspicious."
 msgstr "Mezuaren goiburuak itxura susmagarria du."
 
-#: src/pref-manager.c:2255
+#: src/pref-manager.c:2237
 msgid "Word wrap"
 msgstr "Egokitu hitza"
 
-#: src/pref-manager.c:2258
+#: src/pref-manager.c:2240
 msgid "Wrap outgoing text at"
 msgstr "Egokitu irteerako testua hemen:"
 
-#: src/pref-manager.c:2267 src/pref-manager.c:2517
+#: src/pref-manager.c:2249 src/pref-manager.c:2499
 msgid "characters"
 msgstr "karaktereak"
 
-#: src/pref-manager.c:2286
+#: src/pref-manager.c:2268
 msgid "Other options"
 msgstr "Beste aukera batzuk"
 
-#: src/pref-manager.c:2288
+#: src/pref-manager.c:2270
 msgid "Reply prefix:"
 msgstr "Erantzuteko aurrizkia:"
 
-#: src/pref-manager.c:2291
+#: src/pref-manager.c:2273
 msgid "Automatically quote original when replying"
 msgstr "Erantzutean, jarri automatikoki jatorrizko testuaren aipamena"
 
-#: src/pref-manager.c:2294
+#: src/pref-manager.c:2276
 msgid "Forward a mail as attachment instead of quoting it"
 msgstr "Birbidali mezua eranskin gisa, eta ez aipamen gisa"
 
-#: src/pref-manager.c:2297
+#: src/pref-manager.c:2279
 msgid "Copy outgoing messages to sentbox"
 msgstr "Kopiatu irteerako mezua bidalitakoen postontzian"
 
-#: src/pref-manager.c:2299
+#: src/pref-manager.c:2281
 msgid "Send button always queues outgoing mail in outbox"
 msgstr "Irteerako mezua irteerako postontziko ilaran jartzen du beti 'Bidali' botoiak"
 
-#: src/pref-manager.c:2303
+#: src/pref-manager.c:2285
 msgid "_Send queued mail automatically every"
 msgstr "_Bidali ilarako mezuak automatikoki tarte honekin:"
 
-#: src/pref-manager.c:2313
+#: src/pref-manager.c:2295
 msgid "Edit headers in external editor"
 msgstr "Editatu goiburuak kanpoko editore batean"
 
-#: src/pref-manager.c:2315
+#: src/pref-manager.c:2297
 msgid "Include HTML parts as text when replying or forwarding"
 msgstr "Sartu HTML zatiak testu gisa, mezuak erantzutean edo birbidaltzean"
 
-#: src/pref-manager.c:2333 src/toolbar-prefs.c:152
+#: src/pref-manager.c:2315 src/toolbar-prefs.c:152
 msgid "Main window"
 msgstr "Leiho nagusia"
 
-#: src/pref-manager.c:2336
+#: src/pref-manager.c:2318
 msgid "Use preview pane"
 msgstr "Erabili aurrebista-panela"
 
-#: src/pref-manager.c:2340
+#: src/pref-manager.c:2322
 msgid "Show message counts in mailbox list"
 msgstr "Erakutsi mezuen kopurua sarrerako ontziaren zerrendan"
 
-#: src/pref-manager.c:2346
+#: src/pref-manager.c:2328
 msgid "Automatically view message when mailbox opened"
 msgstr "Ikusi mezuak automatikoki, postontzia irekitzean"
 
-#: src/pref-manager.c:2349
+#: src/pref-manager.c:2331
 msgid "Ask me before selecting a different mailbox to show an unread message"
 msgstr "Galdetu niri postontzi desberdina hautatu aurretik irakurri gabeko mezu bat erakusteko."
 
-#: src/pref-manager.c:2353
+#: src/pref-manager.c:2335
 msgid "Page Up/Page Down keys scroll text by"
 msgstr "Page Up/Page Down teklek testua korritzen dute honenbeste:"
 
-#: src/pref-manager.c:2361
+#: src/pref-manager.c:2343
 msgid "percent"
 msgstr "(ehunekoak)"
 
-#: src/pref-manager.c:2378 src/toolbar-prefs.c:170
+#: src/pref-manager.c:2360 src/toolbar-prefs.c:170
 msgid "Message window"
 msgstr "Mezuaren leihoa"
 
-#: src/pref-manager.c:2380
+#: src/pref-manager.c:2362
 msgid "After moving a message:"
 msgstr "Mezua lekuz aldatu ondoren:"
 
-#: src/pref-manager.c:2401
+#: src/pref-manager.c:2383
 msgid "Sorting and threading"
 msgstr "Ordenatzea eta harilkatzea"
 
-#: src/pref-manager.c:2403
+#: src/pref-manager.c:2385
 msgid "Default sort column:"
 msgstr "Ordenatzeko zutabe lehenetsia:"
 
-#: src/pref-manager.c:2411
+#: src/pref-manager.c:2393
 msgid "Thread messages by default"
 msgstr "Harilkatu mezuak modu lehenetsian"
 
-#: src/pref-manager.c:2413
+#: src/pref-manager.c:2395
 msgid "Expand threads on open"
 msgstr "Zabaldu hariak, irekitzean"
 
 #. fonts
-#: src/pref-manager.c:2438 src/print-gtk.c:618
+#: src/pref-manager.c:2420 src/print-gtk.c:618
 msgid "Fonts"
 msgstr "Letra-tipoak"
 
-#: src/pref-manager.c:2441
+#: src/pref-manager.c:2423
 msgid "Use system fonts"
 msgstr "Erabili sistemako letra-tipoak"
 
-#: src/pref-manager.c:2449
+#: src/pref-manager.c:2431
 msgid "Use default font size"
 msgstr "Erabili letra-tamaina lehenetsia"
 
-#: src/pref-manager.c:2455
+#: src/pref-manager.c:2437
 msgid "Message font:"
 msgstr "Mezuen letra-tipoa:"
 
-#: src/pref-manager.c:2462
+#: src/pref-manager.c:2444
 msgid "Subject font:"
 msgstr "Gaiaren letra-tipoa:"
 
 #. Quoted text regular expression
 #. and RFC2646-style flowed text
-#: src/pref-manager.c:2502
+#: src/pref-manager.c:2484
 msgid "Quoted and flowed text"
 msgstr "Aipamen-testua eta testu jarraitua"
 
-#: src/pref-manager.c:2505
+#: src/pref-manager.c:2487
 msgid "Mark quoted text"
 msgstr "Markatu aipatutako testua"
 
-#: src/pref-manager.c:2508
+#: src/pref-manager.c:2490
 msgid "Quoted text regular expression:"
 msgstr "Aipatutako testuaren adierazpen erregularra:"
 
-#: src/pref-manager.c:2511
+#: src/pref-manager.c:2493
 msgid "Wrap text at"
 msgstr "Egokitu testua hemen:"
 
-#: src/pref-manager.c:2530
+#: src/pref-manager.c:2512
 #, c-format
 msgid "HTTP cache size: %s"
 msgstr "HTTP cachearen tamaina: %s"
 
 #. handling of multipart/alternative
-#: src/pref-manager.c:2563
+#: src/pref-manager.c:2545
 msgid "Display of multipart/alternative parts"
 msgstr "Zati anizkoitzak/alternatiboak bistaratzea"
 
-#: src/pref-manager.c:2567
+#: src/pref-manager.c:2549
 msgid "Prefer text/plain over HTML"
 msgstr "Hobetsi testu arrunta HTMLren aldean"
 
 #. Translators: per-sender database of exceptions over global HTTP
 #. * preferences (display HTML vs. plain, auto-load external items)
-#: src/pref-manager.c:2572
+#: src/pref-manager.c:2554
 msgid "Manage exceptions…"
 msgstr "Kudeatu salbuespenak…"
 
-#: src/pref-manager.c:2580
+#: src/pref-manager.c:2562
 msgid "Clear HTTP cache…"
 msgstr "Garbitu HTTP cachea…"
 
-#: src/pref-manager.c:2599
+#: src/pref-manager.c:2581
 msgid "Message colors"
 msgstr "Mezuen koloreak"
 
-#: src/pref-manager.c:2604
+#: src/pref-manager.c:2586
 #, c-format
 msgid "Quote level %d color"
 msgstr "%d mailako aipamenen kolorea"
 
-#: src/pref-manager.c:2622
+#: src/pref-manager.c:2604
 msgid "Link color"
 msgstr "Esteken kolorea"
 
-#: src/pref-manager.c:2624
+#: src/pref-manager.c:2606
 msgid "Hyperlink color"
 msgstr "Hiperesteken kolorea"
 
-#: src/pref-manager.c:2639 src/pref-manager.c:3249
+#: src/pref-manager.c:2621 src/pref-manager.c:3234
 msgid "Format"
 msgstr "Formatua"
 
-#: src/pref-manager.c:2642
+#: src/pref-manager.c:2624
 msgid "Date encoding (for strftime):"
 msgstr "Data-kodetzea (strftime):"
 
-#: src/pref-manager.c:2644
+#: src/pref-manager.c:2626
 msgid "Selected headers:"
 msgstr "Goiburu hautatuak:"
 
 #. treatment of messages with 8-bit chars, but without proper MIME encoding
-#: src/pref-manager.c:2662
+#: src/pref-manager.c:2644
 msgid "National (8-bit) characters in broken messages without codeset header"
 msgstr "(8 bit-eko) karaktere nazionalak daude kode-multzoen goibururik ez duen mezu akastun batean"
 
-#: src/pref-manager.c:2667
+#: src/pref-manager.c:2649
 msgid "display as “?”"
 msgstr "bistaratu “?” gisa"
 
-#: src/pref-manager.c:2675
+#: src/pref-manager.c:2657
 msgid "display in codeset"
 msgstr "bistaratu kode-multzoaren arabera"
 
-#: src/pref-manager.c:2700
+#: src/pref-manager.c:2682
 msgid "Information messages"
 msgstr "Informazio-mezuak"
 
-#: src/pref-manager.c:2704
+#: src/pref-manager.c:2686
 msgid "Information messages:"
 msgstr "Informazio-mezuak:"
 
-#: src/pref-manager.c:2708
+#: src/pref-manager.c:2690
 msgid "Warning messages:"
 msgstr "Abisu-mezuak:"
 
-#: src/pref-manager.c:2712
+#: src/pref-manager.c:2694
 msgid "Error messages:"
 msgstr "Errore-mezuak:"
 
-#: src/pref-manager.c:2716
+#: src/pref-manager.c:2698
 msgid "Fatal error messages:"
 msgstr "Errore larrien mezuak:"
 
-#: src/pref-manager.c:2720
+#: src/pref-manager.c:2702
 msgid "Debug messages:"
 msgstr "Arazte-mezuak:"
 
-#: src/pref-manager.c:2736
+#: src/pref-manager.c:2718
 msgid "Display progress dialog"
 msgstr "Bistaratu progresioaren elkarrizketa-koadroa"
 
-#: src/pref-manager.c:2737
+#: src/pref-manager.c:2719
 msgid "Display progress dialog when sending messages"
 msgstr "Bistaratu progresioaren elkarrizketa-koadroa mezuak bidaltzean"
 
-#: src/pref-manager.c:2738
+#: src/pref-manager.c:2720
 msgid "Display progress dialog when retrieving messages"
 msgstr "Bistaratu progresioaren elkarrizketa-koadroa mezuak atzitzean"
 
-#: src/pref-manager.c:2760 src/pref-manager.c:3375
+#: src/pref-manager.c:2742 src/pref-manager.c:3360
 msgid "Address books"
 msgstr "Helbide-liburua"
 
-#: src/pref-manager.c:2788
+#: src/pref-manager.c:2770
 msgid "Address book name"
 msgstr "Helbide-liburuaren izena"
 
-#: src/pref-manager.c:2796
+#: src/pref-manager.c:2778
 msgid "Auto-complete"
 msgstr "Osatze automatikoa"
 
-#: src/pref-manager.c:2829
+#: src/pref-manager.c:2811
 msgid "_Set as default"
 msgstr "_Ezarri lehenetsi gisa"
 
-#: src/pref-manager.c:2846
+#: src/pref-manager.c:2828
 msgid "Miscellaneous spelling settings"
 msgstr "Hainbat ortografia-ezarpen"
 
-#: src/pref-manager.c:2850
+#: src/pref-manager.c:2832
 msgid "Check signature"
 msgstr "Kontrolatu sinadura"
 
-#: src/pref-manager.c:2852
+#: src/pref-manager.c:2834
 msgid "Check quoted"
 msgstr "Kontrolatu aipamena"
 
-#: src/pref-manager.c:2868
+#: src/pref-manager.c:2850
 msgid "Start-up options"
 msgstr "Abioko aukerak"
 
-#: src/pref-manager.c:2871
+#: src/pref-manager.c:2853
 msgid "Open Inbox upon start-up"
 msgstr "Ireki sarrerako postontzia abioan"
 
-#: src/pref-manager.c:2873
+#: src/pref-manager.c:2855
 msgid "Check mail upon start-up"
 msgstr "Egiaztatu mezurik dagoen abioan"
 
-#: src/pref-manager.c:2875
+#: src/pref-manager.c:2857
 msgid "Remember open mailboxes between sessions"
 msgstr "Gogoratu postontzi irekiak saio batetik bestera"
 
-#: src/pref-manager.c:2893
+#: src/pref-manager.c:2875
 msgid "Folder scanning"
 msgstr "Karpetak miatzea"
 
-#: src/pref-manager.c:2896
+#: src/pref-manager.c:2878
 msgid ""
 "Choose depth 1 for fast start-up; this defers scanning some folders. To see "
 "more of the tree at start-up, choose a greater depth."
 msgstr "Abio azkarrerako, aukeratu \"1\" sakonera; horrela, zenbait karpetaren eskaneatzea atzeratuko da. Zuhaitza sakonago ikusteko abioan, aukeratu sakonera handiagoa."
 
-#: src/pref-manager.c:2903
+#: src/pref-manager.c:2885
 msgid "Scan local folders to depth"
 msgstr "Miatu karpeta lokalak, sakonera honetara arte:"
 
-#: src/pref-manager.c:2912
+#: src/pref-manager.c:2894
 msgid "Scan IMAP folders to depth"
 msgstr "Miatu IMAP karpetak, sakonera honetara arte:"
 
-#: src/pref-manager.c:2934 src/pref-manager.c:3389
+#: src/pref-manager.c:2916 src/pref-manager.c:3374
 msgid "Miscellaneous"
 msgstr "Hainbat"
 
-#: src/pref-manager.c:2937
+#: src/pref-manager.c:2919
 msgid "Empty trash on exit"
 msgstr "Hustu zakarrontzia irtetean"
 
-#: src/pref-manager.c:2941
+#: src/pref-manager.c:2923
 msgid "Close mailbox if unused more than"
 msgstr "Itxi postontzia, hau baino denbora gehiagoan erabili ez bada:"
 
-#: src/pref-manager.c:2956
+#: src/pref-manager.c:2938
 msgid "Enable System Tray Icon support"
 msgstr "Gaitu sistemaren erretiluaren ikonoa"
 
-#: src/pref-manager.c:2974
+#: src/pref-manager.c:2942
+msgid "Enable checking DKIM signatures and DMARC compliance"
+msgstr "Gaitu DKIM sinadurak eta DMARCekin bat etortzea egiaztatzea"
+
+#: src/pref-manager.c:2959
 msgid "Deleting messages"
 msgstr "Mezuak ezabatzea"
 
 #. Translators: this used to be "using Mailbox -> Hide messages";
 #. * the UTF-8 string for the right-arrow symbol is broken out to
 #. * avoid msgconv problems.
-#: src/pref-manager.c:2979
+#: src/pref-manager.c:2964
 #, c-format
 msgid ""
 "The following setting is global, but may be overridden for the selected "
 "mailbox using Mailbox %s Hide messages:"
 msgstr "Ezarpen hau orokorra da, baina saihestu egin daiteke postontzi hautatuetan. Horretarako, erabili Postontzia %s Gorde mezuak:"
 
-#: src/pref-manager.c:2987
+#: src/pref-manager.c:2972
 msgid "Hide messages marked as deleted"
 msgstr "Gorde 'ezabatuta' markatutako mezuak"
 
-#: src/pref-manager.c:2989
+#: src/pref-manager.c:2974
 msgid "The following settings are global:"
 msgstr "Ezarpen hauek orokorrak dira:"
 
-#: src/pref-manager.c:2992
+#: src/pref-manager.c:2977
 msgid "Expunge deleted messages when mailbox is closed"
 msgstr "Betiko suntsitu ezabatutako mezuak postontzia ixtean"
 
-#: src/pref-manager.c:2996
+#: src/pref-manager.c:2981
 msgid "…and if unused more than"
 msgstr "…eta erabili gabe badago, hau baino gehiago:"
 
-#: src/pref-manager.c:3214
+#: src/pref-manager.c:3199
 msgid "Mail options"
 msgstr "Posta-aukerak"
 
-#: src/pref-manager.c:3218
+#: src/pref-manager.c:3203
 msgid "Incoming"
 msgstr "Sarrerakoa"
 
-#: src/pref-manager.c:3222
+#: src/pref-manager.c:3207
 msgid "Outgoing"
 msgstr "Irteerakoa"
 
-#: src/pref-manager.c:3233
+#: src/pref-manager.c:3218
 msgid "Display options"
 msgstr "Bistaratze-aukerak"
 
-#: src/pref-manager.c:3237
+#: src/pref-manager.c:3222
 msgid "Sort and thread"
 msgstr "Ordenatu eta harilkatu"
 
-#: src/pref-manager.c:3241 src/print-gtk.c:610
+#: src/pref-manager.c:3226 src/print-gtk.c:610
 msgid "Message"
 msgstr "Mezua"
 
-#: src/pref-manager.c:3245
+#: src/pref-manager.c:3230
 msgid "Colors"
 msgstr "Koloreak"
 
-#: src/pref-manager.c:3253
+#: src/pref-manager.c:3238
 msgid "Status messages"
 msgstr "Egoera-mezuak"
 
 #. must NOT be modal
-#: src/pref-manager.c:3320
+#: src/pref-manager.c:3305
 msgid "Balsa Preferences"
 msgstr "Balsa hobespenak"
 
-#: src/pref-manager.c:3380 src/toolbar-factory.c:141
+#: src/pref-manager.c:3365 src/toolbar-factory.c:142
 msgid "Spelling"
 msgstr "Ortografia"
 
-#: src/pref-manager.c:3385
+#: src/pref-manager.c:3370
 msgid "Start-up"
 msgstr "Abioa"
 
@@ -6495,18 +6735,18 @@ msgstr "Errorea gertatu da iragazkiak kargatzean: %s\n"
 msgid "The option not to recognize “format=flowed” text has been removed."
 msgstr "“format=flowed” testua ezagutzeko aukera kendu egin da."
 
-#: src/save-restore.c:1067
+#: src/save-restore.c:1066
 msgid ""
 "The option not to send “format=flowed” text is now on the Options menu of "
 "the compose window."
 msgstr "“format=flowed” testua bidaltzeko aukera orain konposizio-leihoaren 'Aukerak' menuan dago."
 
-#: src/save-restore.c:1108
+#: src/save-restore.c:1107
 msgid ""
 "The option to request a MDN is now on the Options menu of the compose window."
 msgstr "MDNa eskatzeko aukera mezuak prestatzeko leihoko Aukerak menuan dago orain."
 
-#: src/save-restore.c:1188
+#: src/save-restore.c:1189
 msgid ""
 "This version of Balsa uses a new user interface; if you have changed Balsa’s "
 "keyboard accelerators, you will need to set them again."
@@ -6695,30 +6935,30 @@ msgid ""
 msgstr "“%s” hartzailearentzako mezua aldatu da.\n"
 "Mezua zirriborroen karpetan gorde nahi duzu?"
 
-#: src/sendmsg-window.c:695
+#: src/sendmsg-window.c:691
 #, c-format
 msgid "Editing failed: %s"
 msgstr "Edizioak huts egin du: %s"
 
-#: src/sendmsg-window.c:706 src/sendmsg-window.c:4816
+#: src/sendmsg-window.c:702 src/sendmsg-window.c:4821
 #, c-format
 msgid "Cannot read the file “%s”: %s"
 msgstr "Ezin da “%s” fitxategia irakurri: %s"
 
-#: src/sendmsg-window.c:805
+#: src/sendmsg-window.c:801
 msgid "GNOME editor is not defined in your preferred applications."
 msgstr "GNOME editorea ez dago definitua zure aplikazio hobetsietan."
 
-#: src/sendmsg-window.c:814
+#: src/sendmsg-window.c:810
 #, c-format
 msgid "Could not create temporary file: %s"
 msgstr "Ezin da aldi baterako fitxategia sortu: %s"
 
-#: src/sendmsg-window.c:893
+#: src/sendmsg-window.c:890
 msgid "Select Identity"
 msgstr "Hautatu identitatea"
 
-#: src/sendmsg-window.c:1402
+#: src/sendmsg-window.c:1399
 #, c-format
 msgid ""
 "Saying yes will not send the file “%s” itself, but just a MIME message/"
@@ -6730,15 +6970,15 @@ msgstr "Baietz esaten bada, ez da “%s” fitxategia bera bidaliko, MIME messag
 "\n"
 "Fitxategi hau erreferentzia gisa erantsi nahi duzu?"
 
-#: src/sendmsg-window.c:1412
+#: src/sendmsg-window.c:1409
 msgid "Attach as Reference?"
 msgstr "Erantsi erreferentzia gisa?"
 
-#: src/sendmsg-window.c:1536
+#: src/sendmsg-window.c:1533
 msgid "Choose character set"
 msgstr "Aukeratu karaktere-jokoa"
 
-#: src/sendmsg-window.c:1544
+#: src/sendmsg-window.c:1541
 #, c-format
 msgid ""
 "File\n"
@@ -6749,133 +6989,133 @@ msgstr "%s\n"
 "fitxategia ez dago kodetua US-ASCII edo UTF-8 erabilita.\n"
 "Aukeratu fitxategia kodetzeko erabilitako karaktere-jokoa."
 
-#: src/sendmsg-window.c:1567
+#: src/sendmsg-window.c:1564
 msgid "Attach as MIME type:"
 msgstr "Erantsi mota honetako MIME gisa:"
 
-#: src/sendmsg-window.c:1639
+#: src/sendmsg-window.c:1636
 #, c-format
 msgid "Character set for file %s changed from “%s” to “%s”."
-msgstr "%s fitxategiaren karaktere multzoa aldatu da, lehen “%s” zen eta orain “%s”."
+msgstr "%s fitxategiaren karaktere-jokoa aldatu da, lehen “%s” zen eta orain “%s”."
 
-#: src/sendmsg-window.c:1685 src/sendmsg-window.c:5184
+#: src/sendmsg-window.c:1682 src/sendmsg-window.c:5189
 msgid "(no subject)"
 msgstr "(gairik ez)"
 
-#: src/sendmsg-window.c:1764
+#: src/sendmsg-window.c:1761
 msgid "forwarded message"
 msgstr "birbidalitako mezua"
 
-#: src/sendmsg-window.c:1769
+#: src/sendmsg-window.c:1766
 #, c-format
 msgid "Message from %s, subject: “%s”"
 msgstr "%s bidaltzailearen mezua, gaia: “%s”"
 
-#: src/sendmsg-window.c:1853 src/sendmsg-window.c:1929
+#: src/sendmsg-window.c:1850 src/sendmsg-window.c:1926
 msgid "Remove"
 msgstr "Kendu"
 
-#: src/sendmsg-window.c:1941
+#: src/sendmsg-window.c:1938
 msgid "Open…"
 msgstr "Ireki…"
 
-#: src/sendmsg-window.c:1953
+#: src/sendmsg-window.c:1950
 msgid "(URL)"
 msgstr "(URLa)"
 
-#: src/sendmsg-window.c:2008
+#: src/sendmsg-window.c:2005
 msgid "Attach file"
 msgstr "Erantsi fitxategia"
 
-#: src/sendmsg-window.c:2117 src/sendmsg-window.c:2193
-#: src/sendmsg-window.c:7150
+#: src/sendmsg-window.c:2114 src/sendmsg-window.c:2190
+#: src/sendmsg-window.c:7166
 msgid ""
 "Attaching message failed.\n"
 "Possible reason: not enough temporary space"
 msgstr "Huts egin du mezua eransteak.\n"
 "Hau izan daiteke horren arrazoia: ez dago nahikoa aldi baterako leku"
 
-#: src/sendmsg-window.c:2414
+#: src/sendmsg-window.c:2411
 msgid "F_rom:"
 msgstr "_Nork:"
 
 #. Subject:
-#: src/sendmsg-window.c:2564
+#: src/sendmsg-window.c:2561
 msgid "S_ubject:"
 msgstr "_Gaia:"
 
-#: src/sendmsg-window.c:2596
+#: src/sendmsg-window.c:2593
 msgid "F_CC:"
 msgstr "F_CC:"
 
 #. Attachment list
-#: src/sendmsg-window.c:2623
+#: src/sendmsg-window.c:2620
 msgid "_Attachments:"
 msgstr "_Eranskinak:"
 
-#: src/sendmsg-window.c:2667
+#: src/sendmsg-window.c:2664
 msgid "Mode"
 msgstr "Modua"
 
-#: src/sendmsg-window.c:2690
+#: src/sendmsg-window.c:2687
 msgid "Description"
 msgstr "Azalpena"
 
-#: src/sendmsg-window.c:2991
+#: src/sendmsg-window.c:2988
 #, c-format
 msgid "Could not save attachment: %s"
 msgstr "Ezin izan da eranskina gorde: %s"
 
-#: src/sendmsg-window.c:3065
+#: src/sendmsg-window.c:3062
 msgid "No subject"
 msgstr "Gairik ez"
 
-#: src/sendmsg-window.c:3114
+#: src/sendmsg-window.c:3111
 msgid "decrypted: "
 msgstr "deszifratua: "
 
-#: src/sendmsg-window.c:3122
+#: src/sendmsg-window.c:3119
 #, c-format
 msgid "inlined file “%s” (%s)"
 msgstr "integratutako “%s” fitxategia (%s)"
 
-#: src/sendmsg-window.c:3125
+#: src/sendmsg-window.c:3122
 #, c-format
 msgid "attached file “%s” (%s)"
 msgstr "erantsitako “%s” fitxategia (%s)"
 
-#: src/sendmsg-window.c:3130
+#: src/sendmsg-window.c:3127
 #, c-format
 msgid "inlined %s part"
 msgstr "barneko %s zatia"
 
-#: src/sendmsg-window.c:3132
+#: src/sendmsg-window.c:3129
 #, c-format
 msgid "attached %s part"
 msgstr "erantsitako %s zatia"
 
-#: src/sendmsg-window.c:3213
+#: src/sendmsg-window.c:3210
 #, c-format
 msgid "message from %s, subject “%s”"
 msgstr "%s bidaltzailearen mezua, gaia: “%s”"
 
-#: src/sendmsg-window.c:3341
+#: src/sendmsg-window.c:3338
 msgid "quoted"
 msgstr "aipamen gisa"
 
-#: src/sendmsg-window.c:3346 src/sendmsg-window.c:3349
+#: src/sendmsg-window.c:3343 src/sendmsg-window.c:3346
 msgid "quoted attachment"
 msgstr "eranskina aipamen gisa"
 
-#: src/sendmsg-window.c:3393
+#: src/sendmsg-window.c:3390
 msgid "Select parts for quotation"
 msgstr "Hautatu aipuaren zatiak"
 
-#: src/sendmsg-window.c:3402
+#: src/sendmsg-window.c:3399
 msgid "Select the parts of the message which shall be quoted in the reply"
 msgstr "Hautatu mezuaren zatiak aipu gisa bidaltzeko erantzunean"
 
-#: src/sendmsg-window.c:3431
+#: src/sendmsg-window.c:3428
 msgid ""
 "<b>Warning:</b> The original message contains an abnormal mixture of "
 "encrypted and unencrypted parts. This <i>might</i> indicate an attack.\n"
@@ -6883,7 +7123,7 @@ msgid ""
 msgstr "<b>Abisua:</b> Jatorrizko mesuak zifratutako eta zifratu gabeko zatien nahaste bitxia du. Horrek eraso bat adierazi <i>dezake</i> .\n"
 "Egiaztatu erantzunaren edukiak bi aldiz, bidali baino lehen."
 
-#: src/sendmsg-window.c:3438 src/sendmsg-window.c:3513
+#: src/sendmsg-window.c:3435 src/sendmsg-window.c:3510
 msgid ""
 "You reply to an encrypted message. The reply will contain the decrypted "
 "contents of the original message.\n"
@@ -6892,53 +7132,54 @@ msgid ""
 msgstr "Zifratutako mezu bati erantzuten ari zara. Erantzunak jatorrizko mezuaren zifratu gabeko edukiak izango ditu.\n"
 "Beharbada erantzuna zifratu beharko zenuke, nahi gabe informazio babestua ez argitaratzeko."
 
-#: src/sendmsg-window.c:3519
+#: src/sendmsg-window.c:3516
 msgid "Do not remind me again."
 msgstr "Ez gogorarazi berriro."
 
-#: src/sendmsg-window.c:3613
+#: src/sendmsg-window.c:3610
 msgid "you"
 msgstr "zu"
 
-#: src/sendmsg-window.c:3622
+#: src/sendmsg-window.c:3619
 #, c-format
 msgid "------forwarded message from %s------\n"
 msgstr "------%s-(r)en mezua, birbidalia------\n"
 
-#: src/sendmsg-window.c:3659
+#: src/sendmsg-window.c:3656
 #, c-format
 msgid "Message-ID: %s\n"
 msgstr "Mezuaren IDa: %s\n"
 
-#: src/sendmsg-window.c:3665
+#: src/sendmsg-window.c:3662
 msgid "References:"
 msgstr "Erreferentziak:"
 
-#: src/sendmsg-window.c:3676
+#: src/sendmsg-window.c:3673
 #, c-format
 msgid "On %s, %s wrote:\n"
 msgstr "%s(e)an, %s(e)k hau idatzi zuen:\n"
 
-#: src/sendmsg-window.c:3678
+#: src/sendmsg-window.c:3675
 #, c-format
 msgid "%s wrote:\n"
 msgstr "%s(e)k hau idatzi zuen:\n"
 
-#: src/sendmsg-window.c:3944
+#: src/sendmsg-window.c:3941
 msgid "Could not save message."
 msgstr "Ezin izan da mezua gorde."
 
-#: src/sendmsg-window.c:3951
+#: src/sendmsg-window.c:3948
 #, c-format
 msgid "Could not open draftbox: %s"
 msgstr "Ezin izan da zirriborroen postontzia ireki: %s"
 
-#: src/sendmsg-window.c:3980
+#: src/sendmsg-window.c:3977
 msgid "Message saved."
 msgstr "Mezua gorde da."
 
-#: src/sendmsg-window.c:4618 src/sendmsg-window.c:4626
-#: src/sendmsg-window.c:4633 src/sendmsg-window.c:4657
+#: src/sendmsg-window.c:4606 src/sendmsg-window.c:4618
+#: src/sendmsg-window.c:4626 src/sendmsg-window.c:4634
+#: src/sendmsg-window.c:4658
 #, c-format
 msgid "Could not attach the file %s: %s."
 msgstr "Ezin izan da %s fitxategia erantsi: %s."
@@ -6951,11 +7192,11 @@ msgstr "ez da bide-izen absolutua"
 msgid "does not exist"
 msgstr "ez dago"
 
-#: src/sendmsg-window.c:4658
+#: src/sendmsg-window.c:4659
 msgid "not in current directory"
 msgstr "ez dago uneko direktorioan"
 
-#: src/sendmsg-window.c:4710
+#: src/sendmsg-window.c:4715
 msgid ""
 "The link that you selected created\n"
 "a “Blind copy” (BCC) address.\n"
@@ -6966,51 +7207,51 @@ msgstr "Hautatu duzun estekak\n"
 "Egiaztatu helbidea\n"
 "egokia dela."
 
-#: src/sendmsg-window.c:4835
+#: src/sendmsg-window.c:4840
 msgid "Include file"
 msgstr "Sartu fitxategia"
 
 #. Translators: please do not translate Face.
-#: src/sendmsg-window.c:5025
+#: src/sendmsg-window.c:5030
 #, c-format
 msgid "Could not load Face header file %s: %s"
 msgstr "Ezin izan da kargatu %s, Face-ren goiburu-fitxategia: %s"
 
 #. Translators: please do not translate Face.
-#: src/sendmsg-window.c:5028
+#: src/sendmsg-window.c:5033
 #, c-format
 msgid "Could not load X-Face header file %s: %s"
 msgstr "Ezin izan da kargatu %s, X-Face-ren goiburu-fitxategia: %s"
 
-#: src/sendmsg-window.c:5140
+#: src/sendmsg-window.c:5145
 msgid "No Subject"
 msgstr "Gairik ez"
 
-#: src/sendmsg-window.c:5145
+#: src/sendmsg-window.c:5150
 msgid "_Send"
 msgstr "_Bidali"
 
-#: src/sendmsg-window.c:5170
+#: src/sendmsg-window.c:5175
 msgid "You did not specify a subject for this message"
 msgstr "Ez duzu gairik jarri mezu horretan"
 
-#: src/sendmsg-window.c:5171
+#: src/sendmsg-window.c:5176
 msgid "If you would like to provide one, enter it below."
 msgstr "Jarri nahi baduzu, idatzi hemen behean."
 
-#: src/sendmsg-window.c:5232
+#: src/sendmsg-window.c:5237
 msgid "Message could be encrypted"
 msgstr "Mezua ezin izan da zifratu"
 
-#: src/sendmsg-window.c:5235
+#: src/sendmsg-window.c:5240
 msgid "Send _encrypted"
 msgstr "Bidali _zifratuta"
 
-#: src/sendmsg-window.c:5236
+#: src/sendmsg-window.c:5241
 msgid "Send _unencrypted"
 msgstr "Bidali zifratu _gabe"
 
-#: src/sendmsg-window.c:5306 src/sendmsg-window.c:5394
+#: src/sendmsg-window.c:5311 src/sendmsg-window.c:5399
 #, c-format
 msgid ""
 "You did not select encryption for this message, although %s public keys are "
@@ -7018,12 +7259,12 @@ msgid ""
 "could be %s encrypted."
 msgstr "Ez duzu zifratzerik hautatu mezu honentzako, nahiz eta %s gako publikoak hartzaile guztientzako erabilgarri egon. Zure pribatutasuna babaesteko, mezua zifratuko (%s ) da."
 
-#: src/sendmsg-window.c:5381
+#: src/sendmsg-window.c:5386
 #, c-format
 msgid "error checking Autocrypt keys: %s"
 msgstr "errorea Autocrypt gakoak egiaztatzean: %s"
 
-#: src/sendmsg-window.c:5412
+#: src/sendmsg-window.c:5417
 msgid ""
 "\n"
 "However, encryption is discouraged as the Autocrypt status indicates that "
@@ -7031,7 +7272,7 @@ msgid ""
 msgstr "\n"
 "Hala ere, ez da zifratzea gomendatzen, Autocrypt egoerak adierazi baitu zenbait hartzailek <i>beharbada</i> ezin izango dutela mezua irakurri."
 
-#: src/sendmsg-window.c:5425
+#: src/sendmsg-window.c:5430
 #, c-format
 msgid ""
 "<i>Note:</i> choosing encryption will import %u key from the Autocrypt "
@@ -7042,62 +7283,62 @@ msgid_plural ""
 msgstr[0] "<i>Oharra:</i> Zifratzea aukeratzen bada, gako %u inportatuko da Autocrypt datu-basetik GnuPG gako sortara."
 msgstr[1] "<i>Oharra:</i> Zifratzea aukeratzen bada, %u gako inportatuko dira Autocrypt datu-basetik GnuPG gako sortara."
 
-#: src/sendmsg-window.c:5450
+#: src/sendmsg-window.c:5455
 #, c-format
 msgid "Cannot import Autocrypt keys: %s"
 msgstr "Ezin dira Autocrypt gakoak inportatu: %s"
 
-#: src/sendmsg-window.c:5510
+#: src/sendmsg-window.c:5515
 msgid "You selected OpenPGP security for this message.\n"
 msgstr "OpenGPG segurtasuna hautatu duzu mezu honentzako.\n"
 
-#: src/sendmsg-window.c:5515
+#: src/sendmsg-window.c:5520
 msgid ""
 "The message text will be sent as plain text and as HTML, but only the plain "
 "part can be signed.\n"
 msgstr "Mezuaren testua testu soil eta HTML gisa bidaliko da, baina zati soila bakarrik sinatu daiteke.\n"
 
-#: src/sendmsg-window.c:5520
+#: src/sendmsg-window.c:5525
 msgid ""
 "The message contains attachments, which cannot be signed or encrypted.\n"
 msgstr "Mezuak eranskinak ditu, ezin direnak sinatu edo zifratu.\n"
 
-#: src/sendmsg-window.c:5524
+#: src/sendmsg-window.c:5529
 msgid ""
 "You should select MIME mode if the complete message shall be protected. Do "
 "you really want to proceed?"
 msgstr "MIME modua hautatu behar duzu mezu osoa babesteko. Ziur zaude aurrera jarraitu nahi duzula?"
 
-#: src/sendmsg-window.c:5544
+#: src/sendmsg-window.c:5549
 #, c-format
 msgid "sending message with GPG mode %d"
 msgstr "mezua %d GPG moduarekin bidaltzen"
 
-#: src/sendmsg-window.c:5574
+#: src/sendmsg-window.c:5579
 msgid "Message could not be created"
 msgstr "Ezin izan da mezua sortu"
 
-#: src/sendmsg-window.c:5576
+#: src/sendmsg-window.c:5581
 msgid "Message could not be queued in outbox"
 msgstr "Ezin izan da jarri mezua irteerako postontziko ilaran"
 
-#: src/sendmsg-window.c:5578
+#: src/sendmsg-window.c:5583
 msgid "Message could not be saved in sentbox"
 msgstr "Ezin izan da gorde mezua bidalitakoen postontzian"
 
-#: src/sendmsg-window.c:5580
+#: src/sendmsg-window.c:5585
 msgid "Message could not be sent"
 msgstr "Ezin izan da mezua bidali"
 
-#: src/sendmsg-window.c:5582
+#: src/sendmsg-window.c:5587
 msgid "Message could not be signed"
 msgstr "Ezin izan da mezua sinatu"
 
-#: src/sendmsg-window.c:5584
+#: src/sendmsg-window.c:5589
 msgid "Message could not be encrypted"
 msgstr "Ezin izan da mezua zifratu"
 
-#: src/sendmsg-window.c:5589
+#: src/sendmsg-window.c:5594
 #, c-format
 msgid ""
 "Send failed: %s\n"
@@ -7105,45 +7346,45 @@ msgid ""
 msgstr "Huts egin du bidaltzean: %s\n"
 "%s"
 
-#: src/sendmsg-window.c:5595
+#: src/sendmsg-window.c:5600
 #, c-format
 msgid "Send failed: %s"
 msgstr "Huts egin du bidaltzean: %s"
 
-#: src/sendmsg-window.c:5686
+#: src/sendmsg-window.c:5691
 #, c-format
 msgid "Could not postpone message: %s"
 msgstr "Ezin izan da mezua geroratu: %s"
 
-#: src/sendmsg-window.c:5707
+#: src/sendmsg-window.c:5712
 msgid "Message postponed."
 msgstr "Mezua geroratu da."
 
-#: src/sendmsg-window.c:5712
+#: src/sendmsg-window.c:5717
 msgid "Could not postpone message."
 msgstr "Ezin izan da mezua geroratu."
 
-#: src/sendmsg-window.c:5924
+#: src/sendmsg-window.c:5929
 #, c-format
 msgid "Error starting spell checker: %s"
 msgstr "Errorea gertatu da ortografia-egiaztatzailea abiaraztean: %s"
 
-#: src/sendmsg-window.c:6689
+#: src/sendmsg-window.c:6694
 #, c-format
 msgid "Reply to %s: %s"
 msgstr "Erantzun %s-(r)i: %s"
 
-#: src/sendmsg-window.c:6694
+#: src/sendmsg-window.c:6699
 #, c-format
 msgid "Forward message to %s: %s"
 msgstr "Birbidali mezua %s-(r)i: %s"
 
-#: src/sendmsg-window.c:6698
+#: src/sendmsg-window.c:6703
 #, c-format
 msgid "New message to %s: %s"
 msgstr "%s-(r)entzako mezu berria: %s"
 
-#: src/sendmsg-window.c:6845 ui/sendmsg-window.ui:197
+#: src/sendmsg-window.c:6850 ui/sendmsg-window.ui:197
 msgid "_Language"
 msgstr "_Hizkuntza"
 
@@ -7288,176 +7529,183 @@ msgstr "Erantzun\n"
 "taldeari"
 
 #: src/toolbar-factory.c:123
+msgid ""
+"New to\n"
+"sender"
+msgstr "Berria\n"
+"bidaltzaileari"
+
+#: src/toolbar-factory.c:124
 msgid "Forward"
 msgstr "Birbidali"
 
-#: src/toolbar-factory.c:126
+#: src/toolbar-factory.c:127
 msgid ""
 "Next\n"
 "unread"
 msgstr "Irakurri gabeko\n"
 "hurrengoa"
 
-#: src/toolbar-factory.c:127
+#: src/toolbar-factory.c:128
 msgid ""
 "Next\n"
 "flagged"
 msgstr "Bandera duen\n"
 "hurrengoa"
 
-#: src/toolbar-factory.c:128
+#: src/toolbar-factory.c:129
 msgid ""
 "Previous\n"
 "part"
 msgstr "Aurreko\n"
 "zatia"
 
-#: src/toolbar-factory.c:129
+#: src/toolbar-factory.c:130
 msgid ""
 "Next\n"
 "part"
 msgstr "Hurrengo\n"
 "zatia"
 
-#: src/toolbar-factory.c:130
+#: src/toolbar-factory.c:131
 msgid ""
 "Trash /\n"
 "Delete"
 msgstr "Zakarrontzia /\n"
 "Ezabatu"
 
-#: src/toolbar-factory.c:131 ui/sendmsg-window.ui:41
+#: src/toolbar-factory.c:132 ui/sendmsg-window.ui:41
 msgid "Postpone"
 msgstr "Geroratu"
 
-#: src/toolbar-factory.c:132
+#: src/toolbar-factory.c:133
 msgid "Print"
 msgstr "Inprimatu"
 
-#: src/toolbar-factory.c:133
+#: src/toolbar-factory.c:134
 msgid ""
 "Request\n"
 "MDN"
 msgstr "Eskaera\n"
 "MDN"
 
-#: src/toolbar-factory.c:134 ui/sendmsg-window.ui:30
+#: src/toolbar-factory.c:135 ui/sendmsg-window.ui:30
 msgid "Send"
 msgstr "Bidali"
 
-#: src/toolbar-factory.c:135
+#: src/toolbar-factory.c:136
 msgid "Send queued"
 msgstr "Bidali ilarakoa"
 
-#: src/toolbar-factory.c:136
+#: src/toolbar-factory.c:137
 msgid "Exchange"
 msgstr "Trukatu"
 
-#: src/toolbar-factory.c:137 src/toolbar-factory.c:167 ui/sendmsg-window.ui:36
+#: src/toolbar-factory.c:138 src/toolbar-factory.c:168 ui/sendmsg-window.ui:36
 msgid "Queue"
 msgstr "Jarri ilaran"
 
-#: src/toolbar-factory.c:138
+#: src/toolbar-factory.c:139
 msgid "Attach"
 msgstr "Erantsi"
 
-#: src/toolbar-factory.c:139
+#: src/toolbar-factory.c:140
 msgid "Save"
 msgstr "Gorde"
 
-#: src/toolbar-factory.c:140
+#: src/toolbar-factory.c:141
 msgid "Identity"
 msgstr "Identitatea"
 
-#: src/toolbar-factory.c:143
+#: src/toolbar-factory.c:144
 msgid ""
 "Toggle\n"
 "new"
 msgstr "Aktibatu/desaktibatu\n"
 "berria"
 
-#: src/toolbar-factory.c:144
+#: src/toolbar-factory.c:145
 msgid "Mark all"
 msgstr "Markatu denak"
 
-#: src/toolbar-factory.c:145
+#: src/toolbar-factory.c:146
 msgid ""
 "All\n"
 "headers"
 msgstr "Goiburu\n"
 "guztiak"
 
-#: src/toolbar-factory.c:146
+#: src/toolbar-factory.c:147
 msgid ""
 "Recheck\n"
 "cryptography"
 msgstr "Egiaztatu berriro\n"
 "zifratzea"
 
-#: src/toolbar-factory.c:147
+#: src/toolbar-factory.c:148
 msgid ""
 "Reset\n"
 "Filter"
 msgstr "Berrezarri\n"
 "Iragazkia"
 
-#: src/toolbar-factory.c:148
+#: src/toolbar-factory.c:149
 msgid "Message Preview"
 msgstr "Mezuaren aurrebista"
 
-#: src/toolbar-factory.c:149
+#: src/toolbar-factory.c:150
 msgid "Sign"
 msgstr "Sinatu"
 
-#: src/toolbar-factory.c:150
+#: src/toolbar-factory.c:151
 msgid "Encrypt"
 msgstr "Zifratu"
 
-#: src/toolbar-factory.c:151 ui/sendmsg-window.ui:78
+#: src/toolbar-factory.c:152 ui/sendmsg-window.ui:78
 msgid "Undo"
 msgstr "Desegin"
 
-#: src/toolbar-factory.c:152 ui/sendmsg-window.ui:84
+#: src/toolbar-factory.c:153 ui/sendmsg-window.ui:84
 msgid "Redo"
 msgstr "Berregin"
 
-#: src/toolbar-factory.c:153
+#: src/toolbar-factory.c:154
 msgid "Expunge"
 msgstr "Ezabatu betiko"
 
-#: src/toolbar-factory.c:154
+#: src/toolbar-factory.c:155
 msgid ""
 "Empty\n"
 "Trash"
 msgstr "Hustu\n"
 "Zakarrontzia"
 
-#: src/toolbar-factory.c:476
+#: src/toolbar-factory.c:477
 msgid "Queue this message for sending"
 msgstr "Jarri mezua bidaltzeko ilaran"
 
-#: src/toolbar-factory.c:488
+#: src/toolbar-factory.c:489
 msgid "Text Be_low Icons"
 msgstr "Testua ikonoen _azpian"
 
-#: src/toolbar-factory.c:489
+#: src/toolbar-factory.c:490
 msgid "Priority Text Be_side Icons"
 msgstr "Lehentasuna testua ikonoen _ondoan"
 
-#: src/toolbar-factory.c:491
+#: src/toolbar-factory.c:492
 msgid "_Icons Only"
 msgstr "_Ikonoak soilik"
 
-#: src/toolbar-factory.c:492
+#: src/toolbar-factory.c:493
 msgid "_Text Only"
 msgstr "_Testua soilik"
 
-#: src/toolbar-factory.c:717
+#: src/toolbar-factory.c:718
 #, c-format
 msgid "Use Desktop _Default (%s)"
 msgstr "Erabili mahaigain lehenetsia (%s)"
 
-#: src/toolbar-factory.c:743
+#: src/toolbar-factory.c:744
 msgid "_Customize Toolbars…"
 msgstr "_Pertsonalizatu tresna-barrak…"
 
@@ -7519,6 +7767,58 @@ msgstr "Gehitu hautatutako elementua tresna-barrari"
 #: src/toolbar-prefs.c:492
 msgid "Move selected item down"
 msgstr "Eraman hautatutako elementua behera"
+
+#: src/xdg-folders.c:257
+msgid "Balsa files migrated"
+msgstr "Balsa fitxategiak migratu dira"
+
+#. Translators: #1 and #2 folder names returned by g_get_user_*_dir()
+#: src/xdg-folders.c:261
+#, c-format
+msgid ""
+"Your personal Balsa files have been migrated into the XDG standard folders "
+"“%s/balsa” and “%s/balsa”.\n"
+msgstr "Zure Balsa fitxategi pertsonalak  “%s/balsa” eta “%s/balsa” XDG karpeta estandarretara migratu dira.\n"
+
+#. Translators: #1 folder name returned by g_get_home_dir()
+#: src/xdg-folders.c:266
+#, c-format
+msgid ""
+"Please double-check the configuration. You may then erase the old Balsa "
+"folder “%s/.balsa”."
+msgstr "Egiaztatu konfigurazioa ondo dagoela. Ondoren, Balsaren “%s/.balsa” karpeta zaharra ezabatu dezakezu."
+
+#. Translators: #1 folder name returned by g_get_home_dir()
+#: src/xdg-folders.c:272
+#, c-format
+msgid ""
+"However, the following non-standard folders were detected in “%s/.balsa” and "
+"have not been moved:\n"
+msgstr "Hala ere, estandarrak ez diren karpeta batzuk detektatu dira “%s/.balsa” karpetan eta ez dira lekuz aldatu:\n"
+
+#. Translators: #1 folder name returned by g_get_home_dir()
+#: src/xdg-folders.c:279
+#, c-format
+msgid ""
+"Please check and move them manually to appropriate locations before erasing "
+"the old Balsa folder “%s/.balsa”."
+msgstr "Begiratu itzazu eta mugitu itzazu eskuz kokaleku egokietara, “%s/.balsa” karpeta zaharra ezabatu baino lehen."
+
+#: src/xdg-folders.c:286
+msgid "Error migrating Balsa files"
+msgstr "Errorea Balsa fitxategiak migratzean"
+
+#. Translators: #1 and #2 folder names returned by g_get_user_*_dir(); #3 error message
+#: src/xdg-folders.c:289
+#, c-format
+msgid ""
+"Migrating your personal Balsa files to the XDG standard folders “%s/balsa” "
+"and “%s/balsa” failed:\n"
+"%s\n"
+"Balsa will be terminated. Please check and fix the reason, and try again."
+msgstr "Zure Balsa fitxategi pertsonalak “%s/balsa” eta “%s/balsa” XDG karpeta estandarretara migratzeak hts egin du:\n"
+"%s\n"
+"Balsa itxi egingo da. Begiratu zein izan daitekeen arrazoia eta saiatu berriro."
 
 #: ui/ab-main.ui:4 ui/main-window.ui:4 ui/message-window.ui:4
 #: ui/sendmsg-window.ui:4 ui/source-viewer.ui:4
@@ -7593,6 +7893,10 @@ msgstr "Maildir postontzi lokala…"
 msgid "Local MH mailbox…"
 msgstr "MH postontzi lokala…"
 
+#: ui/main-window.ui:28
+msgid "Remote IMAP folder…"
+msgstr "Urruneko IMAP karpeta…"
+
 #: ui/main-window.ui:33
 msgid "Remote IMAP subfolder…"
 msgstr "Urruneko IMAP azpikarpeta…"
@@ -7633,7 +7937,7 @@ msgstr "A_utocrypt datu-basea"
 msgid "Empty _Trash"
 msgstr "Hustu _zakarrontzia"
 
-#: ui/main-window.ui:113 ui/main-window.ui:460 ui/message-window.ui:32
+#: ui/main-window.ui:113 ui/main-window.ui:465 ui/message-window.ui:32
 #: ui/sendmsg-window.ui:98 ui/source-viewer.ui:19
 msgid "_Copy"
 msgstr "_Kopiatu"
@@ -7750,7 +8054,7 @@ msgstr "Post_ontzia"
 msgid "_Hide Messages"
 msgstr "_Ezkutatu mezuak"
 
-#: ui/main-window.ui:288 ui/main-window.ui:488
+#: ui/main-window.ui:288 ui/main-window.ui:493
 msgid "_Deleted"
 msgstr "_Ezabatuta"
 
@@ -7770,7 +8074,7 @@ msgstr "Ira_kurri gabe"
 msgid "Un_flagged"
 msgstr "Banderarik gabe"
 
-#: ui/main-window.ui:318 ui/main-window.ui:500
+#: ui/main-window.ui:318 ui/main-window.ui:505
 msgid "_Answered"
 msgstr "_Erantzunda"
 
@@ -7810,67 +8114,71 @@ msgstr "Erantzun g_uztiei…"
 msgid "Reply to _Group…"
 msgstr "Erantzun _taldeari…"
 
-#: ui/main-window.ui:428 ui/message-window.ui:147
+#: ui/main-window.ui:408 ui/message-window.ui:134
+msgid "New to _Sender…"
+msgstr "Berria b_idaltzaileari…"
+
+#: ui/main-window.ui:433 ui/message-window.ui:152
 msgid "_Next Part"
 msgstr "_Hurrengo zatia"
 
-#: ui/main-window.ui:434 ui/message-window.ui:153
+#: ui/main-window.ui:439 ui/message-window.ui:158
 msgid "_Previous Part"
 msgstr "_Aurreko zatia"
 
-#: ui/main-window.ui:440 ui/message-window.ui:159
+#: ui/main-window.ui:445 ui/message-window.ui:164
 msgid "Save Current Part…"
 msgstr "Gorde uneko zatia…"
 
-#: ui/main-window.ui:446 ui/message-window.ui:165
+#: ui/main-window.ui:451 ui/message-window.ui:170
 msgid "_View Source…"
 msgstr "_Ikusi iturburua…"
 
-#: ui/main-window.ui:452 ui/message-window.ui:171
+#: ui/main-window.ui:457 ui/message-window.ui:176
 msgid "Decrypt and check signatures"
 msgstr "Deszifratu eta egiaztatu sinadurak"
 
-#: ui/main-window.ui:466 ui/source-viewer.ui:27
+#: ui/main-window.ui:471 ui/source-viewer.ui:27
 msgid "_Select Text"
 msgstr "_Hautatu testua"
 
-#: ui/main-window.ui:473 ui/message-window.ui:205
+#: ui/main-window.ui:478 ui/message-window.ui:210
 msgid "_Move to Trash"
 msgstr "_Bota zakarrontzira"
 
-#: ui/main-window.ui:479
+#: ui/main-window.ui:484
 msgid "_Toggle Flag"
 msgstr "_Jarri/kendu bandera"
 
-#: ui/main-window.ui:494
+#: ui/main-window.ui:499
 msgid "_New"
 msgstr "_Berria"
 
-#: ui/main-window.ui:514
+#: ui/main-window.ui:519
 msgid "_Go"
 msgstr "_Joan"
 
-#: ui/main-window.ui:518 ui/message-window.ui:179
+#: ui/main-window.ui:523 ui/message-window.ui:184
 msgid "Next Message"
 msgstr "Hurrengo mezua"
 
-#: ui/main-window.ui:524 ui/message-window.ui:185
+#: ui/main-window.ui:529 ui/message-window.ui:190
 msgid "Previous Message"
 msgstr "Aurreko mezua"
 
-#: ui/main-window.ui:530 ui/message-window.ui:191
+#: ui/main-window.ui:535 ui/message-window.ui:196
 msgid "Next Unread Message"
 msgstr "Irakurri gabeko hurrengo mezua"
 
-#: ui/main-window.ui:536 ui/message-window.ui:197
+#: ui/main-window.ui:541 ui/message-window.ui:202
 msgid "Next Flagged Message"
 msgstr "Bandera duen hurrengo mezua"
 
-#: ui/main-window.ui:546
+#: ui/main-window.ui:551
 msgid "_Contents"
 msgstr "_Edukia"
 
-#: ui/main-window.ui:550
+#: ui/main-window.ui:555
 msgid "_About Balsa"
 msgstr "Balsa aplikazioari _buruz"
 
@@ -8001,6 +8309,113 @@ msgstr "Erantsi GnuPG gako _publikoa"
 #: ui/source-viewer.ui:38
 msgid "_Escape Special Characters"
 msgstr "_Erabili ihes-karaktereak karaktere berezientzat"
+
+#, c-format
+#~ msgid "Error saving LDAP credentials for address book %s: %s"
+#~ msgstr "Errorea LDAP kredentzialak gordetzen %s helbide-libururako: %s"
+
+#, c-format
+#~ msgid "Error loading LDAP credentials for address book %s: %s"
+#~ msgstr "Errorea LDAP kredentzialak kargatzen %s helbide-libururako: %s"
+
+#~ msgid "Your Balsa configuration is now stored in “~/.balsa/config”."
+#~ msgstr "Zure Balsa konfigurazioa “~/.balsa/config” direktorioan gorde da."
+
+#~ msgid "Enter Passphrase"
+#~ msgstr "Sartu pasaesaldia"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "The passphrase for this key was bad, please try again!\n"
+#~ "\n"
+#~ "Key: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Gako honen pasaesaldia okerra da, saiatu berriro!\n"
+#~ "\n"
+#~ "Gakoa: %s"
+
+#, c-format
+#~ msgid ""
+#~ "%s\n"
+#~ "Please enter the passphrase for the secret key!\n"
+#~ "\n"
+#~ "Key: %s"
+#~ msgstr ""
+#~ "%s\n"
+#~ "Sartu gako sekretuaren pasaesaldia!\n"
+#~ "\n"
+#~ "Gakoa: %s"
+
+#, c-format
+#~ msgid "Error storing password for %s@%s:%s: %s"
+#~ msgstr "Errorea pasahitza gordetzean honetarako: %s@%s:%s: %s"
+
+#, c-format
+#~ msgid "Error looking up password for %s@%s:%s: %s"
+#~ msgstr "Errorea pasahitza kontsultatzen honetarako: %s@%s:%s: %s"
+
+#~ msgid "loaded fallback password from private config file"
+#~ msgstr "ordezko pasahitza kargatu da konfigurazio-fitxategi pribatutik"
+
+#, c-format
+#~ msgid ""
+#~ "Couldn’t create a directory: mkdir() failed on pathname “%s”, with error "
+#~ "“%s”."
+#~ msgstr ""
+#~ "Ezin da direktorioa sortu: mkdir() funtzioak huts egin du “%s” bide-"
+#~ "izenean, errorea:“%s”."
+
+#, c-format
+#~ msgid "The file with pathname “%s” is not a directory."
+#~ msgstr "“%s” bide-izena duen fitxategia ez da direktorioa."
+
+#, c-format
+#~ msgid "Couldn’t create a directory: mkdir() failed on pathname “%s”."
+#~ msgstr ""
+#~ "Ezin da direktorioa sortu: mkdir() funtzioak huts egin du “%s” bide-"
+#~ "izenean."
+
+#, c-format
+#~ msgid ""
+#~ "The pathname “%s” must be specified canonically — it must start with a "
+#~ "“/”."
+#~ msgstr ""
+#~ "\"%s\" bide-izena arauen arabera zehaztu behar da. Honela hasi behar du: "
+#~ "“/”."
+
+#, c-format
+#~ msgid "The mailbox “%s” does not appear to be valid."
+#~ msgstr "“%s” postontziak ez dirudi baliozkoa denik."
+
+#~ msgid "Modify Osmo Address Book"
+#~ msgstr "Aldatu Osmo helbide-liburua"
+
+#~ msgid "Add Osmo Address Book"
+#~ msgstr "Gehitu Osmo helbide-liburua"
+
+#, c-format
+#~ msgid "Password for %s@%s (%s)"
+#~ msgstr "Pasahitza honetarako: %s@%s (%s)"
+
+#~ msgid "_Update"
+#~ msgstr "_Eguneratu"
+
+#~ msgid "C_reate"
+#~ msgstr "_Sortu"
+
+#~ msgid "While retrieving messages"
+#~ msgstr "Mezuak hartzean"
+
+#~ msgid "Until closed"
+#~ msgstr "Itxi arte"
+
+#~ msgid "Flat"
+#~ msgstr "Laua"
+
+#~ msgid "JWZ"
+#~ msgstr "JWZ"
 
 #~ msgid "No path found. Do you want to give one?"
 #~ msgstr "Ez da biderik aurkitu.  Bat eman nahi duzu?"
@@ -8288,9 +8703,6 @@ msgstr "_Erabili ihes-karaktereak karaktere berezientzat"
 #~ msgid "Enter passphrase to decrypt message"
 #~ msgstr "Sartu pasaesaldia, mezua desenkriptatzeko"
 
-#~ msgid "S/MIME signature: "
-#~ msgstr "S/MIME sinadura: "
-
 #~ msgid "(unknown protocol) "
 #~ msgstr "(protokolo ezezaguna) "
 
@@ -8314,20 +8726,6 @@ msgstr "_Erabili ihes-karaktereak karaktere berezientzat"
 #~ msgstr ""
 #~ "\n"
 #~ "Helbide elektronikoa: %s"
-
-#~ msgid ""
-#~ "\n"
-#~ "Subkey created on: %s"
-#~ msgstr ""
-#~ "\n"
-#~ "Azpigakoaren sortze-data: %s"
-
-#~ msgid ""
-#~ "\n"
-#~ "Subkey expires on: %s"
-#~ msgstr ""
-#~ "\n"
-#~ "Azpigakoaren iraungitze-data: %s"
 
 #~ msgid ""
 #~ "\n"
@@ -8542,9 +8940,6 @@ msgstr "_Erabili ihes-karaktereak karaktere berezientzat"
 
 #~ msgid "Balsa Filters"
 #~ msgstr "Balsa iragazkiak"
-
-#~ msgid "Balsa Filters Export"
-#~ msgstr "Balsa iragazkiak esportatzea"
 
 #~ msgid "_Up"
 #~ msgstr "_Gora"
